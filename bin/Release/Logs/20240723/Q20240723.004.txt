@@ -1,0 +1,37 @@
+[18:07:13:542] Created By AutoTradeQuoteMgr
+[18:07:13:542] PushClient[202004XX.X]
+[18:07:13:543] QuoteCom 元件啟動1.4.1.0 [20220401]
+[18:07:13:545] P:Call Connect [Connecting:False,ConnectReady:False]
+[18:07:13:545] P:Call Connect finished
+[18:07:15:236] P:195160124
+[18:07:15:240] P:*195160124
+[18:07:15:242] P:Send<195>Subscribe:UN00433
+[18:07:15:242] Q:MT_CONNECT_READY quoteapi.kgi.com.tw:443
+[18:07:15:247] P:Send:1502
+[18:07:15:248] P:HBThread Start
+[18:07:15:248] P:FeedPkgThreadHB Start
+[18:07:15:249] P:**195160124
+[18:07:15:251] P:MT_SUBSCRIBE Msg = UN00433
+[18:07:15:316] P:Send<195>Subscribe:NoticeWebQ
+[18:07:15:316] P:Send<195>Subscribe:TW.INFO
+[18:07:15:317] QuoteCom Login:[G122311116] LOGIN_READY
+[18:07:15:317] 可註冊數[1503]:2500
+[18:07:15:319] P:MT_SUBSCRIBE Msg = NoticeWebQ
+[18:07:15:333] CBOE,CBOT,CFE,CME,COMEX,ENXT,EURX,HKEX,ICE_SG,ICE_EU,JPX,KRX,LME,NSE,NYMEX,NYBOT,SGX,TFEX,TOCOM,
+[18:07:15:368] P:MT_SUBSCRIBE Msg = TW.INFO
+[18:07:15:370] P:Send<195>Subscribe:TW.TXFH4
+[18:07:15:372] P:MT_SUBSCRIBE Msg = TW.TXFH4
+[18:07:15:374] P:Send<195>Subscribe:IDC.DT.1.TWN-N24
+[18:07:15:374] P:Send<195>Subscribe:IDC.INDEX.1.TWN
+[18:07:15:376] P:MT_SUBSCRIBE Msg = IDC.DT.1.TWN-N24
+[18:07:15:430] P:MT_SUBSCRIBE Msg = IDC.INDEX.1.TWN
+[05:00:02:422] 0|[50005]|F|TXFH4|20552|25118|22835|10|1|3|1450|1500|0500|
+[05:35:03:207] Disconnect Enter:Server 斷線 outputStream rcvLen= 0socket.conneted=True
+[05:35:03:207] P:Disconnect : Server 斷線 outputStream rcvLen= 0socket.conneted=True [HB05:35:03:135;05:35:03:137]
+[05:35:03:207] Q:MT_DISCONNECTED: Server 斷線 outputStream rcvLen= 0socket.conneted=True
+[05:35:03:212] P:PushClient FeedPkgThreadHB Triger_Queue1 Exception 執行緒已經從等候狀態中斷。
+[05:35:03:218] P:PushClient FeedPkgThread Triger_Queue1 Exception
+[05:35:03:227] QuoteCom OnStatus Exception MT_DISCONNECTED執行緒已經從等候狀態中斷。
+[05:35:03:227] P:Disconnect Exit :Server 斷線 outputStream rcvLen= 0socket.conneted=True
+[05:35:03:232] P:HEARTBEAT_INTERVAL Sleep Exception :執行緒已經從等候狀態中斷。
+[07:50:00:628] QuoteCom : Logout

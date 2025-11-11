@@ -1,0 +1,21 @@
+[06:47:26:100] Created By AutoTradeQuoteMgr
+[06:47:26:100] PushClient[202004XX.X]
+[06:47:26:100] QuoteCom 元件啟動1.4.1.0 [20220401]
+[06:47:26:100] P:Call Connect [Connecting:False,ConnectReady:False]
+[06:47:26:100] P:Call Connect finished
+[06:47:42:305] P:110136160
+[06:47:42:305] P:*110136160
+[06:47:42:305] P:Send<110>Subscribe:UN00094
+[06:47:42:305] Q:MT_CONNECT_READY iquotetest.kgi.com.tw:8000
+[06:47:42:305] P:Send:1502
+[06:47:42:305] P:HBThread Start
+[06:47:42:305] P:**110136160
+[06:47:42:305] P:FeedPkgThreadHB Start
+[06:47:42:305] Disconnect Enter:Server 斷線 outputStream rcvLen= 0socket.conneted=True
+[06:47:42:305] P:PushClient FeedPkgThread Triger_Queue1 Exception
+[06:47:42:305] P:Disconnect : Server 斷線 outputStream rcvLen= 0socket.conneted=True [HB00:00:00:000;00:00:00:000]
+[06:47:42:305] Q:MT_DISCONNECTED: Server 斷線 outputStream rcvLen= 0socket.conneted=True
+[06:47:42:305] P:PushClient FeedPkgThreadHB Triger_Queue1 Exception 執行緒已經從等候狀態中斷。
+[06:47:42:305] QuoteCom OnStatus Exception MT_DISCONNECTED執行緒已經從等候狀態中斷。
+[06:47:42:305] P:Disconnect Exit :Server 斷線 outputStream rcvLen= 0socket.conneted=True
+[06:48:00:383] QuoteCom : Logout

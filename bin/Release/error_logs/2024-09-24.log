@@ -1,0 +1,13 @@
+2024-09-24 08:33:28.3404 INFO System started
+2024-09-24 08:33:38.3970 INFO Loading Pre File: D:\Allen\FTSE_BBG_Version\FTCRTWRPNU as of Sep 23 20241.xlsx
+2024-09-24 08:33:39.3966 INFO Pre File rowCount: 123, colCount: 6
+2024-09-24 08:33:39.3966 INFO Row 2: StkCode = 2330 TT Equity, Split Length = 3
+2024-09-24 08:33:39.3966 INFO Row 2: YesterdayShares = 10276.786039
+2024-09-24 08:33:39.4016 INFO Row 2: YesterdayChangedMarketCap = 
+2024-09-24 08:33:39.4016 INFO Exception: 輸入字串格式不正確。
+2024-09-24 08:34:51.9312 INFO Loading Pre File: D:\Allen\FTSE_BBG_Version\FTCRTWRPNU as of Sep 24 20241.xlsx
+2024-09-24 08:34:52.9881 INFO Pre File rowCount: 129, colCount: 6
+2024-09-24 08:34:52.9881 INFO Row 2: StkCode = 2330 TT Equity, Split Length = 3
+2024-09-24 08:34:52.9881 INFO Row 2: YesterdayShares = 9908.801863
+2024-09-24 08:34:52.9941 INFO Row 2: YesterdayChangedMarketCap = 
+2024-09-24 08:34:52.9941 INFO Exception: 輸入字串格式不正確。

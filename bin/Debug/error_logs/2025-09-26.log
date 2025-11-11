@@ -1,0 +1,13 @@
+2025-09-26 14:27:01.6192 INFO 閃電下單面板初始化完成。
+2025-09-26 14:27:01.8516 INFO 成功取得昨日台指收盤價: 26023.85
+2025-09-26 14:27:01.8516 INFO --- Loading TXS Weights (Precise Base Value Method) ---
+2025-09-26 14:27:01.8516 WARN File not found: D:\TaiexWeights\B06_TWTAPU_TAI-20250925-C.XLS
+2025-09-26 14:27:01.8516 WARN File not found: D:\TaiexWeights\B06_TWTANU_TAI-20250925-C.XLS
+2025-09-26 14:27:01.8516 WARN File not found: D:\TaiexWeights\B06_TWTAJU_TAI-20250925-C.XLS
+2025-09-26 14:27:01.8516 ERROR Failed to load required weight files
+2025-09-26 14:27:01.8516 INFO 警告: 台指權重檔案載入失敗，將使用模擬模式
+2025-09-26 14:27:01.8596 INFO 系統啟動。請設定KGI連線資訊並載入股票清單。
+2025-09-26 14:27:07.8929 INFO 成功從 short_predictions_20250926.csv 載入 30 檔股票。
+2025-09-26 14:27:07.8929 INFO 已載入各股票的資金設定。
+2025-09-26 14:27:07.8929 INFO 已從INI檔案載入 0 個在倉部位。
+2025-09-26 14:38:31.5589 INFO 已將目前所有在倉部位儲存至INI檔案。

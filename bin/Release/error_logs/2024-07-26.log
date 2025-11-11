@@ -1,0 +1,214 @@
+2024-07-26 07:55:57.9535 INFO System started
+2024-07-26 09:01:00.0072 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:01:00.0202 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:02:00.0021 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:02:00.0021 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:03:00.0100 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:03:00.0100 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:04:00.0014 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:04:00.0014 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:05:00.0121 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:05:00.0181 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:06:00.0016 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:06:00.0016 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:07:00.0099 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:07:00.0099 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:08:00.0284 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:08:00.0284 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:09:00.0226 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:09:00.0226 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:10:00.0267 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:10:00.0267 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:11:00.0214 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:11:00.0214 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:12:00.0042 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:12:00.0042 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:13:00.0286 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:13:00.0306 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:14:00.0054 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:14:00.0054 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:15:00.0090 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:15:00.0090 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:16:00.0207 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:16:00.0207 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:17:00.0113 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:17:00.0573 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:18:00.0058 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:18:00.0058 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:19:00.0062 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:19:00.0361 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:20:00.0078 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:20:00.0078 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:21:00.0367 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:21:00.0367 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:22:00.0025 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:22:00.0324 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:23:00.0049 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:23:00.0049 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:24:00.0235 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:24:00.0235 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:25:00.0039 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:25:00.0039 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:26:00.0366 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:26:00.0666 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:27:00.0333 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:27:00.0333 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:28:00.0075 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:28:00.0075 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:29:00.0118 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:29:00.0150 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:30:00.0283 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:30:00.0283 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:31:00.0251 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:31:00.0251 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:32:00.0272 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:32:00.0272 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:33:00.0267 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:33:00.0566 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:34:00.0041 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:34:00.0041 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:35:00.0138 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:35:00.0885 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:36:00.0515 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:36:00.0515 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:37:00.0441 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:37:00.0461 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:38:00.0082 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:38:00.0082 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:39:00.0233 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:39:00.1293 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:40:00.0017 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:40:00.0017 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:41:00.0021 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:41:00.0021 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:42:00.0068 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:42:00.0068 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:43:00.0046 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:43:00.0341 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:44:00.0354 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:44:00.0354 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:45:00.0093 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:45:00.0093 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:46:00.0368 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:46:00.0368 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:47:00.0311 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:47:00.1225 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:48:00.0644 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:48:00.1556 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:49:00.0070 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:49:00.0389 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:50:00.0203 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:50:00.0203 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:51:00.0016 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:51:00.0016 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TWNI'。
+陳述式已經結束。
+2024-07-26 09:52:00.0316 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 09:52:00.0316 INFO 由於另一個處理序正在使用檔案 'C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Release\20240726.log'，所以無法存取該檔案。
+2024-07-26 12:07:38.6705 INFO System started
+2024-07-26 13:27:00.0212 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 13:27:00.0342 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-07-26 14:16:44.8434 INFO System started

@@ -1,0 +1,16 @@
+[08:14:48:715] Created By DayTradingSystem
+[08:14:48:721] PushClient[202004XX.X]
+[08:14:48:727] QuoteCom ¤¸¥ó±Ò°Ê1.4.1.0 [20220401]
+[08:14:48:727] P:Call Connect [Connecting:False,ConnectReady:False]
+[08:14:48:728] P:Call Connect finished
+[08:14:49:224] P:24219391
+[08:14:49:226] P:*24219391
+[08:14:49:227] P:Send<242>Subscribe:UN00164
+[08:14:49:227] Q:MT_CONNECT_READY quoteapi.kgi.com.tw:443
+[08:14:49:362] P:Send:1502
+[08:14:49:362] P:HBThread Start
+[08:14:49:366] P:FeedPkgThreadHB Start
+[08:14:49:367] P:MT_SUBSCRIBE Msg = UN00164
+[08:14:49:368] P:**24219391
+[08:14:49:371] QuoteCom Login:[G1223111116] LOGIN_FAIL:78
+[08:14:49:411] 

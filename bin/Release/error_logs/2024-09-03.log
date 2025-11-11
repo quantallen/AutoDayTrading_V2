@@ -1,0 +1,5 @@
+2024-09-03 08:15:10.4207 INFO System started
+2024-09-03 13:27:00.0043 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-09-03 13:27:00.2469 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。

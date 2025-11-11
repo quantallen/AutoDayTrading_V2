@@ -1,0 +1,80 @@
+[2025-08-20 19:19:49] System.ArgumentNullException: 值不能為 null。
+參數名稱: key
+   於 System.ThrowHelper.ThrowArgumentNullException(ExceptionArgument argument)
+   於 System.Collections.Generic.Dictionary`2.FindEntry(TKey key)
+   於 System.Collections.Generic.Dictionary`2.ContainsKey(TKey key)
+   於 DayTradingSystem.Form1.TimerUI_Tick(Object sender, EventArgs e) 於 C:\Users\FinLab615_82\AutoDayTradingMgr\Form1.cs: 行 506
+   於 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   於 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   於 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+
+[2025-08-20 19:19:53] System.ArgumentNullException: 值不能為 null。
+參數名稱: key
+   於 System.ThrowHelper.ThrowArgumentNullException(ExceptionArgument argument)
+   於 System.Collections.Generic.Dictionary`2.FindEntry(TKey key)
+   於 System.Collections.Generic.Dictionary`2.ContainsKey(TKey key)
+   於 DayTradingSystem.Form1.TimerUI_Tick(Object sender, EventArgs e) 於 C:\Users\FinLab615_82\AutoDayTradingMgr\Form1.cs: 行 506
+   於 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   於 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   於 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+
+[2025-08-20 19:19:54] System.ArgumentNullException: 值不能為 null。
+參數名稱: key
+   於 System.ThrowHelper.ThrowArgumentNullException(ExceptionArgument argument)
+   於 System.Collections.Generic.Dictionary`2.FindEntry(TKey key)
+   於 System.Collections.Generic.Dictionary`2.ContainsKey(TKey key)
+   於 DayTradingSystem.Form1.TimerUI_Tick(Object sender, EventArgs e) 於 C:\Users\FinLab615_82\AutoDayTradingMgr\Form1.cs: 行 506
+   於 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   於 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   於 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+
+[2025-08-20 19:19:55] System.ArgumentNullException: 值不能為 null。
+參數名稱: key
+   於 System.ThrowHelper.ThrowArgumentNullException(ExceptionArgument argument)
+   於 System.Collections.Generic.Dictionary`2.FindEntry(TKey key)
+   於 System.Collections.Generic.Dictionary`2.ContainsKey(TKey key)
+   於 DayTradingSystem.Form1.TimerUI_Tick(Object sender, EventArgs e) 於 C:\Users\FinLab615_82\AutoDayTradingMgr\Form1.cs: 行 506
+   於 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   於 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   於 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+
+[2025-08-20 19:19:56] System.ArgumentNullException: 值不能為 null。
+參數名稱: key
+   於 System.ThrowHelper.ThrowArgumentNullException(ExceptionArgument argument)
+   於 System.Collections.Generic.Dictionary`2.FindEntry(TKey key)
+   於 System.Collections.Generic.Dictionary`2.ContainsKey(TKey key)
+   於 DayTradingSystem.Form1.TimerUI_Tick(Object sender, EventArgs e) 於 C:\Users\FinLab615_82\AutoDayTradingMgr\Form1.cs: 行 506
+   於 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   於 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   於 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+
+[2025-08-20 19:19:56] System.ArgumentNullException: 值不能為 null。
+參數名稱: key
+   於 System.ThrowHelper.ThrowArgumentNullException(ExceptionArgument argument)
+   於 System.Collections.Generic.Dictionary`2.FindEntry(TKey key)
+   於 System.Collections.Generic.Dictionary`2.ContainsKey(TKey key)
+   於 DayTradingSystem.Form1.TimerUI_Tick(Object sender, EventArgs e) 於 C:\Users\FinLab615_82\AutoDayTradingMgr\Form1.cs: 行 506
+   於 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   於 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   於 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+
+[2025-08-20 19:19:57] System.ArgumentNullException: 值不能為 null。
+參數名稱: key
+   於 System.ThrowHelper.ThrowArgumentNullException(ExceptionArgument argument)
+   於 System.Collections.Generic.Dictionary`2.FindEntry(TKey key)
+   於 System.Collections.Generic.Dictionary`2.ContainsKey(TKey key)
+   於 DayTradingSystem.Form1.TimerUI_Tick(Object sender, EventArgs e) 於 C:\Users\FinLab615_82\AutoDayTradingMgr\Form1.cs: 行 506
+   於 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   於 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   於 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+
+[2025-08-20 21:36:49] System.ArgumentNullException: 值不能為 null。
+參數名稱: key
+   於 System.ThrowHelper.ThrowArgumentNullException(ExceptionArgument argument)
+   於 System.Collections.Generic.Dictionary`2.FindEntry(TKey key)
+   於 System.Collections.Generic.Dictionary`2.ContainsKey(TKey key)
+   於 DayTradingSystem.Form1.TimerUI_Tick(Object sender, EventArgs e) 於 C:\Users\FinLab615_82\AutoDayTradingMgr\Form1.cs: 行 506
+   於 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   於 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   於 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+

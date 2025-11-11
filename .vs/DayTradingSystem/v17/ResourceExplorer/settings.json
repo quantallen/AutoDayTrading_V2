@@ -1,0 +1,22 @@
+{
+  "ShowEmptyProjects": false,
+  "SelectedGroups": [
+    "C:\\Users\\FinLab615_82\\AutoDayTradingMgr_V2\\Form1.resx",
+    "C:\\Users\\FinLab615_82\\AutoDayTradingMgr_V2\\Properties\\Resources.resx",
+    "C:\\Users\\FinLab615_82\\AutoDayTradingMgr_V2\\frmWaiting.resx"
+  ],
+  "ExpandedProjects": [],
+  "EnableSpellChecker": true,
+  "ColumnOrder": [
+    "name",
+    "type",
+    "neutral-value",
+    "neutral-comment",
+    "file-path",
+    "file-name"
+  ],
+  "VisibleColumnKeys": [
+    "name",
+    "neutral-value"
+  ]
+}

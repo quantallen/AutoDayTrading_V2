@@ -1,0 +1,38 @@
+[13:52:45:398] Created By AutoTradeQuoteMgr
+[13:52:45:398] PushClient[202004XX.X]
+[13:52:45:400] QuoteCom 元件啟動1.4.1.0 [20220401]
+[13:52:45:401] P:Call Connect [Connecting:False,ConnectReady:False]
+[13:52:45:401] P:Call Connect finished
+[13:52:47:340] P:11522176
+[13:52:47:346] P:*11522176
+[13:52:47:348] P:Send<115>Subscribe:UN00476
+[13:52:47:348] Q:MT_CONNECT_READY quoteapi.kgi.com.tw:443
+[13:52:47:354] P:Send:1502
+[13:52:47:354] P:HBThread Start
+[13:52:47:354] P:FeedPkgThreadHB Start
+[13:52:47:355] P:**11522176
+[13:52:47:366] P:MT_SUBSCRIBE Msg = UN00476
+[13:52:47:439] P:Send<115>Subscribe:NoticeWebQ
+[13:52:47:439] P:Send<115>Subscribe:TW.INFO
+[13:52:47:439] QuoteCom Login:[G122311116] LOGIN_READY
+[13:52:47:439] 可註冊數[1503]:10000
+[13:52:47:450] P:MT_SUBSCRIBE Msg = NoticeWebQ
+[13:52:47:462] CBOE,CBOT,CFE,CME,COMEX,ENXT,EURX,HKEX,ICE_SG,ICE_EU,JPX,KRX,LME,NSE,NYMEX,NYBOT,SGX,TFEX,TOCOM,
+[13:52:47:512] P:MT_SUBSCRIBE Msg = TW.INFO
+[13:52:47:516] P:Send<115>Subscribe:TW.TXFI4
+[13:52:47:524] P:MT_SUBSCRIBE Msg = TW.TXFI4
+[13:52:47:527] P:Send<115>Subscribe:IDC.DT.1.TWN-U24
+[13:52:47:527] P:Send<115>Subscribe:IDC.INDEX.1.TWN
+[13:52:47:531] P:MT_SUBSCRIBE Msg = IDC.DT.1.TWN-U24
+[13:52:47:538] P:MT_SUBSCRIBE Msg = IDC.INDEX.1.TWN
+[14:49:01:035] 0|[50005]|F|TXFI4|20165|24645|22405|10|1|1|1450|1500|0500|
+[15:00:01:072] 0|[50005]|F|TXFI4|20165|24645|22405|10|1|2|1450|1500|0500|
+[05:35:01:453] Disconnect Enter:Server 斷線 outputStream rcvLen= 0socket.conneted=True
+[05:35:01:453] P:Disconnect : Server 斷線 outputStream rcvLen= 0socket.conneted=True [HB05:34:48:738;05:34:48:743]
+[05:35:01:453] Q:MT_DISCONNECTED: Server 斷線 outputStream rcvLen= 0socket.conneted=True
+[05:35:01:453] P:PushClient FeedPkgThread Triger_Queue1 Exception
+[05:35:01:453] P:HEARTBEAT_INTERVAL Sleep Exception :執行緒已經從等候狀態中斷。
+[05:35:01:453] QuoteCom OnStatus Exception MT_DISCONNECTED執行緒已經從等候狀態中斷。
+[05:35:01:453] P:Disconnect Exit :Server 斷線 outputStream rcvLen= 0socket.conneted=True
+[05:35:01:455] P:PushClient FeedPkgThreadHB Triger_Queue1 Exception 執行緒已經從等候狀態中斷。
+[07:50:00:372] QuoteCom : Logout

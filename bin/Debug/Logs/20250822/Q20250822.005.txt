@@ -1,0 +1,49 @@
+[11:09:42:991] Created By DayTradingSystem
+[11:09:42:991] PushClient[202004XX.X]
+[11:09:42:992] QuoteCom 元件啟動1.4.1.0 [20220401]
+[11:09:42:992] P:Call Connect [Connecting:False,ConnectReady:False]
+[11:09:42:993] P:Call Connect finished
+[11:09:44:085] P:371817
+[11:09:44:085] P:*371817
+[11:09:44:085] P:Send<37>Subscribe:UN00224
+[11:09:44:085] Q:MT_CONNECT_READY quoteapi.kgi.com.tw:8000
+[11:09:44:089] P:Send:1502
+[11:09:44:090] P:HBThread Start
+[11:09:44:090] P:FeedPkgThreadHB Start
+[11:09:44:119] P:MT_SUBSCRIBE Msg = UN00224
+[11:09:44:120] P:**371817
+[11:09:44:183] P:Send<37>Subscribe:NoticeWebQ
+[11:09:44:183] P:Send<37>Subscribe:TW.INFO
+[11:09:44:184] QuoteCom Login:[G122311116] LOGIN_READY
+[11:09:44:184] 可註冊數[1503]:10000
+[11:09:44:186] P:MT_SUBSCRIBE Msg = NoticeWebQ
+[11:09:44:189] CBOE,CBOT,CFE,CME,COMEX,ENXT,EURX,HKEX,ICE_EU,ICE_SG,JPX,KRX,LME,NSE,NYBOT,NYMEX,SGX,TFEX,TOCOM,
+[11:09:44:228] P:MT_SUBSCRIBE Msg = TW.INFO
+[11:09:46:414] Q:DownloadFile T30.xml
+[11:09:46:633] T30.xml:2025-08-22 08:30:02
+[11:09:46:726] Q:DownloadFile OT30.xml
+[11:09:46:804] OT30.xml:2025-08-22 08:30:04
+[11:09:46:859] P:Send:30025
+[11:09:46:859] P:Send:30025
+[11:09:46:862] P:Send<37>Subscribe:TW.MATCH.1609
+[11:09:46:863] P:Send<37>Subscribe:TW.MATCH.1708
+[11:09:46:863] P:Send<37>Subscribe:TW.DEPTH.1609
+[11:09:46:863] P:Send<37>Subscribe:TW.DEPTH.1708
+[11:09:46:867] P:MT_SUBSCRIBE Msg = TW.MATCH.1609
+[11:09:46:915] P:MT_SUBSCRIBE Msg = TW.MATCH.1708
+[11:09:46:921] P:MT_SUBSCRIBE Msg = TW.DEPTH.1609
+[11:09:46:923] P:MT_SUBSCRIBE Msg = TW.DEPTH.1708
+[11:33:12:435] P:Send:UnsubscribeTW.MATCH.1609
+[11:33:12:435] P:Send:UnsubscribeTW.MATCH.1708
+[11:33:12:436] P:Send:UnsubscribeTW.DEPTH.1609
+[11:33:12:436] P:Send:UnsubscribeTW.DEPTH.1708
+[11:33:12:437] P:Remove Channel 完成
+[11:33:12:456] QuoteCom : Logout
+[11:33:12:456] Disconnect Enter:
+[11:33:12:456] P:Disconnect :  [HB11:33:09:509;11:33:09:511]
+[11:33:12:456] Q:MT_DISCONNECTED: 
+[11:33:12:469] P:HEARTBEAT_INTERVAL Sleep Exception :執行緒已經從等候狀態中斷。
+[11:33:12:473] P:PushClient FeedPkgThreadHB Triger_Queue1 Exception 執行緒已經從等候狀態中斷。
+[11:33:12:476] QuoteCom OnStatus Exception MT_UNSUBSCRIBE執行緒已經從等候狀態中斷。
+[11:33:12:481] P:PushClient FeedPkgThread Triger_Queue1 Exception
+[11:33:12:482] P:Disconnect Exit :

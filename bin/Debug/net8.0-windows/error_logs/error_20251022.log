@@ -1,0 +1,51 @@
+[2025-10-22 11:56:23] System.IO.FileNotFoundException: Could not load file or assembly 'Package, Version=1.4.2.4, Culture=neutral, PublicKeyToken=null'. 系統找不到指定的檔案。
+File name: 'Package, Version=1.4.2.4, Culture=neutral, PublicKeyToken=null'
+   at DayTradingSystem.TradingService.ConnectAndLogin()
+   at DayTradingSystem.AutoTradingMainForm.BtnConnectTrade_Click(Object sender, EventArgs e) in C:\Users\FinLab615_82\AutoDayTradingMgr_V2\Form1.cs:line 511
+   at System.Windows.Forms.Button.OnClick(EventArgs e)
+   at System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   at System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   at System.Windows.Forms.Control.WndProc(Message& m)
+   at System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   at System.Windows.Forms.NativeWindow.Callback(HWND hWnd, MessageId msg, WPARAM wparam, LPARAM lparam)
+
+[2025-10-22 11:56:42] System.IO.FileNotFoundException: Could not load file or assembly 'Package, Version=1.4.2.4, Culture=neutral, PublicKeyToken=null'. 系統找不到指定的檔案。
+File name: 'Package, Version=1.4.2.4, Culture=neutral, PublicKeyToken=null'
+   at DayTradingSystem.TradingService.ConnectAndLogin()
+   at DayTradingSystem.AutoTradingMainForm.BtnConnectTrade_Click(Object sender, EventArgs e) in C:\Users\FinLab615_82\AutoDayTradingMgr_V2\Form1.cs:line 511
+   at System.Windows.Forms.Button.OnClick(EventArgs e)
+   at System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   at System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   at System.Windows.Forms.Control.WndProc(Message& m)
+   at System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   at System.Windows.Forms.NativeWindow.Callback(HWND hWnd, MessageId msg, WPARAM wparam, LPARAM lparam)
+
+[2025-10-22 12:00:25] System.IO.FileNotFoundException: Could not load file or assembly 'Package, Version=1.4.2.4, Culture=neutral, PublicKeyToken=null'. 系統找不到指定的檔案。
+File name: 'Package, Version=1.4.2.4, Culture=neutral, PublicKeyToken=null'
+   at DayTradingSystem.TradingService.ConnectAndLogin()
+   at DayTradingSystem.AutoTradingMainForm.BtnConnectTrade_Click(Object sender, EventArgs e) in C:\Users\FinLab615_82\AutoDayTradingMgr_V2\Form1.cs:line 511
+   at System.Windows.Forms.Button.OnClick(EventArgs e)
+   at System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   at System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   at System.Windows.Forms.Control.WndProc(Message& m)
+   at System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   at System.Windows.Forms.NativeWindow.Callback(HWND hWnd, MessageId msg, WPARAM wparam, LPARAM lparam)
+
+[2025-10-22 12:00:34] System.IO.FileNotFoundException: Could not load file or assembly 'Package, Version=1.4.2.4, Culture=neutral, PublicKeyToken=null'. 系統找不到指定的檔案。
+File name: 'Package, Version=1.4.2.4, Culture=neutral, PublicKeyToken=null'
+   at DayTradingSystem.TradingService.Logout()
+   at DayTradingSystem.AutoTradingMainForm.StopAllSystems() in C:\Users\FinLab615_82\AutoDayTradingMgr_V2\Form1.cs:line 408
+   at DayTradingSystem.AutoTradingMainForm.AutoTradingMainForm_FormClosing(Object sender, FormClosingEventArgs e) in C:\Users\FinLab615_82\AutoDayTradingMgr_V2\Form1.cs:line 391
+   at System.Windows.Forms.Form.WmClose(Message& m)
+   at System.Windows.Forms.Form.WndProc(Message& m)
+   at System.Windows.Forms.NativeWindow.Callback(HWND hWnd, MessageId msg, WPARAM wparam, LPARAM lparam)
+
+[2025-10-22 12:00:38] System.IO.FileNotFoundException: Could not load file or assembly 'Package, Version=1.4.2.4, Culture=neutral, PublicKeyToken=null'. 系統找不到指定的檔案。
+File name: 'Package, Version=1.4.2.4, Culture=neutral, PublicKeyToken=null'
+   at DayTradingSystem.TradingService.Logout()
+   at DayTradingSystem.AutoTradingMainForm.StopAllSystems() in C:\Users\FinLab615_82\AutoDayTradingMgr_V2\Form1.cs:line 408
+   at DayTradingSystem.AutoTradingMainForm.AutoTradingMainForm_FormClosing(Object sender, FormClosingEventArgs e) in C:\Users\FinLab615_82\AutoDayTradingMgr_V2\Form1.cs:line 391
+   at System.Windows.Forms.Form.WmClose(Message& m)
+   at System.Windows.Forms.Form.WndProc(Message& m)
+   at System.Windows.Forms.NativeWindow.Callback(HWND hWnd, MessageId msg, WPARAM wparam, LPARAM lparam)
+

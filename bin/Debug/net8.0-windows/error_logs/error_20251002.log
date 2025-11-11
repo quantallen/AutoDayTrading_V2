@@ -1,0 +1,6 @@
+[2025-10-02 14:57:28] System.ArgumentException: 'big5' is not a supported encoding name. For information on defining a custom encoding, see the documentation for the Encoding.RegisterProvider method. (Parameter 'name')
+   at System.Text.EncodingTable.InternalGetCodePageFromName(String name)
+   at System.Text.EncodingTable.GetCodePageFromName(String name)
+   at System.Text.Encoding.GetEncoding(String name)
+   at Intelligence.LogWriter.DoWork()
+

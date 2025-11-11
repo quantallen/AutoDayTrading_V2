@@ -1,0 +1,36 @@
+[01:22:32:283] Created By AutoTradeQuoteMgr
+[01:22:32:283] PushClient[202004XX.X]
+[01:22:32:286] QuoteCom 元件啟動1.4.1.0 [20220401]
+[01:22:32:287] P:Call Connect [Connecting:False,ConnectReady:False]
+[01:22:32:288] P:Call Connect finished
+[01:22:33:522] P:27217192
+[01:22:33:525] P:*27217192
+[01:22:33:527] P:Send<27>Subscribe:UN00294
+[01:22:33:527] Q:MT_CONNECT_READY iquotetest.kgi.com.tw:8000
+[01:22:33:531] P:Send:1502
+[01:22:33:532] P:HBThread Start
+[01:22:33:532] P:FeedPkgThreadHB Start
+[01:22:33:532] P:**27217192
+[01:22:33:589] P:MT_SUBSCRIBE Msg = UN00294
+[01:22:33:603] P:Send<27>Subscribe:NoticeWebQ
+[01:22:33:603] P:Send<27>Subscribe:TW.INFO
+[01:22:33:603] QuoteCom Login:[G122311116] LOGIN_READY
+[01:22:33:603] 可註冊數[1503]:2000
+[01:22:33:630] P:MT_SUBSCRIBE Msg = NoticeWebQ
+[01:22:33:659] CBOE,CBOT,CME,CFE,COMEX,ENXT,EURX,HKEX,ICE_EU,ICE_SG,JPX,KRX,NSE,NYMEX,NYBOT,SGX,TOCOM,TFEX,
+[01:22:33:665] P:MT_SUBSCRIBE Msg = TW.INFO
+[01:22:33:667] P:Send<27>Subscribe:TW.TXFB4
+[01:22:33:701] P:MT_SUBSCRIBE Msg = TW.TXFB4
+[01:22:33:703] P:Send<27>Subscribe:IDC.DT.1.TWN-F24
+[01:22:33:703] P:Send<27>Subscribe:IDC.INDEX.1.TWN
+[01:22:33:730] P:MT_SUBSCRIBE Msg = IDC.DT.1.TWN-F24
+[01:22:33:759] P:MT_SUBSCRIBE Msg = IDC.INDEX.1.TWN
+[06:38:16:856] Disconnect Enter:P:ReceiveThread_EntryPoint CALL :無法從傳輸連接讀取資料: 遠端主機已強制關閉一個現存的連線。。
+[06:38:16:857] P:Disconnect : P:ReceiveThread_EntryPoint CALL :無法從傳輸連接讀取資料: 遠端主機已強制關閉一個現存的連線。。 [HB03:32:15:977;03:32:16:009]
+[06:38:16:858] Q:MT_DISCONNECTED: P:ReceiveThread_EntryPoint CALL :無法從傳輸連接讀取資料: 遠端主機已強制關閉一個現存的連線。。
+[06:38:16:860] P:PushClient FeedPkgThread Triger_Queue1 Exception
+[06:38:16:863] P:PushClient FeedPkgThreadHB Triger_Queue1 Exception 執行緒已經從等候狀態中斷。
+[06:38:16:863] P:HEARTBEAT_INTERVAL Sleep Exception :執行緒已經從等候狀態中斷。
+[06:38:16:863] P:Disconnect Exit :P:ReceiveThread_EntryPoint CALL :無法從傳輸連接讀取資料: 遠端主機已強制關閉一個現存的連線。。
+[06:38:16:863] P:ReceiveThread_EntryPoint Disconnect:無法從傳輸連接讀取資料: 遠端主機已強制關閉一個現存的連線。。
+[06:46:16:603] QuoteCom : Logout

@@ -1,0 +1,35 @@
+[19:44:45:267] Created By AutoTradeQuoteMgr
+[19:44:45:267] PushClient[202004XX.X]
+[19:44:45:268] QuoteCom 元件啟動1.4.1.0 [20220401]
+[19:44:45:268] P:Call Connect [Connecting:False,ConnectReady:False]
+[19:44:45:268] P:Call Connect finished
+[19:44:45:661] P:20011764
+[19:44:45:661] P:*20011764
+[19:44:45:661] P:Send<200>Subscribe:UN00477
+[19:44:45:661] Q:MT_CONNECT_READY quoteapi.kgi.com.tw:443
+[19:44:45:661] P:Send:1502
+[19:44:45:661] P:HBThread Start
+[19:44:45:661] P:**20011764
+[19:44:45:661] P:FeedPkgThreadHB Start
+[19:44:45:710] P:MT_SUBSCRIBE Msg = UN00477
+[19:44:45:755] P:Send<200>Subscribe:NoticeWebQ
+[19:44:45:755] P:Send<200>Subscribe:TW.INFO
+[19:44:45:756] QuoteCom Login:[G122311116] LOGIN_READY
+[19:44:45:756] 可註冊數[1503]:10000
+[19:44:45:758] P:MT_SUBSCRIBE Msg = NoticeWebQ
+[19:44:45:801] P:MT_SUBSCRIBE Msg = TW.INFO
+[19:44:45:801] CBOE,CBOT,CFE,CME,COMEX,ENXT,EURX,HKEX,ICE_SG,ICE_EU,JPX,KRX,LME,NSE,NYMEX,NYBOT,SGX,TFEX,TOCOM,
+[19:44:45:802] P:Send<200>Subscribe:TW.TXFH4
+[19:44:45:804] P:MT_SUBSCRIBE Msg = TW.TXFH4
+[19:44:45:805] P:Send<200>Subscribe:IDC.DT.1.TWN-Q24
+[19:44:45:805] P:Send<200>Subscribe:IDC.INDEX.1.TWN
+[19:44:45:807] P:MT_SUBSCRIBE Msg = IDC.DT.1.TWN-Q24
+[19:44:45:861] P:MT_SUBSCRIBE Msg = IDC.INDEX.1.TWN
+[05:35:02:051] Disconnect Enter:Server 斷線 outputStream rcvLen= 0socket.conneted=True
+[05:35:02:051] P:Disconnect : Server 斷線 outputStream rcvLen= 0socket.conneted=True [HB05:35:00:226;05:35:00:228]
+[05:35:02:051] Q:MT_DISCONNECTED: Server 斷線 outputStream rcvLen= 0socket.conneted=True
+[05:35:02:051] P:HEARTBEAT_INTERVAL Sleep Exception :執行緒已經從等候狀態中斷。
+[05:35:02:051] P:PushClient FeedPkgThreadHB Triger_Queue1 Exception 執行緒已經從等候狀態中斷。
+[05:35:02:051] P:PushClient FeedPkgThread Triger_Queue1 Exception
+[05:35:02:051] QuoteCom OnStatus Exception MT_DISCONNECTED執行緒已經從等候狀態中斷。
+[05:35:02:051] P:Disconnect Exit :Server 斷線 outputStream rcvLen= 0socket.conneted=True

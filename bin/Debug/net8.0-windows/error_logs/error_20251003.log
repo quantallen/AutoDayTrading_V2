@@ -1,0 +1,5 @@
+[2025-10-03 12:38:39] System.NullReferenceException: Object reference not set to an instance of an object.
+   at DayTradingSystem.AutoTradingMainForm.InitializeComponent() in C:\Users\FinLab615_82\AutoDayTradingMgr\Form1.Designer.cs:line 91
+   at DayTradingSystem.AutoTradingMainForm..ctor() in C:\Users\FinLab615_82\AutoDayTradingMgr\Form1.cs:line 93
+   at DayTradingSystem.Program.Main() in C:\Users\FinLab615_82\AutoDayTradingMgr\Program.cs:line 38
+

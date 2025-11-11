@@ -1,0 +1,1841 @@
+[08:24:17.710] [Warning] 執行緊急停止
+[08:24:17.711] [Info] 所有系統已停止
+[08:24:25.087] [Info] 讀取選股檔案: short_predictions_20251001.csv
+[08:24:25.087] [Info] 從CSV載入 29 檔股票
+[08:24:25.088] [Info] 成功載入 29 檔股票的選股清單
+[08:24:25.088] [Info] 初始化選股清單顯示
+[08:24:25.109] [Info] 選股清單顯示初始化完成，共 29 檔股票
+[08:24:25.110] [Info] 未連線狀態，僅顯示基本股票清單，連線後將自動載入詳細資料
+[08:24:33.410] [Info] 正在連線至 KGI Server...
+[08:24:35.463] [Info] KGI Status: CONNECT_READY, Msg: ?????
+[08:24:35.467] [Info] KGI Status: SUBSCRIBE, Msg: UN00169
+[08:24:35.561] [Info] KGI Status: LOGIN_READY, Msg: ?餃??
+[08:24:35.563] [Info] 連線成功，開始載入選股資料
+[08:24:35.564] [Info] 載入股票基本資料和歷史數據
+[08:24:35.565] [Info] KGI Status: SUBSCRIBE, Msg: NoticeWebQ
+[08:24:35.567] [Info] 正在下載上市商品檔...
+[08:24:35.568] [Info] 回補狀態: T30.xml - RS_BEGIN - 0
+[08:24:35.606] [Info] KGI Status: SUBSCRIBE, Msg: TW.INFO
+[08:24:36.251] [Info] 回補狀態: T30.xml - RS_DONE - 33177
+[08:24:36.251] [Info] 正在下載上櫃商品檔...
+[08:24:36.251] [Info] 回補狀態: OT30.xml - RS_BEGIN - 0
+[08:24:36.475] [Info] 回補狀態: OT30.xml - RS_DONE - 12336
+[08:24:39.034] [Info] 啟動行情監控系統
+[08:24:39.038] [Info] 初始化交易策略
+[08:24:39.041] [Info] 正在載入股票基本資料...
+[08:24:39.042] [Info] 回補狀態: T30.xml - RS_BEGIN - 0
+[08:24:39.481] [Info] 開始載入股票最後交易價格和五檔資料
+[08:24:39.482] [Debug] 請求 6558 的最後價格資料
+[08:24:39.549] [Info] 回補狀態: T30.xml - RS_DONE - 33177
+[08:24:39.550] [Info] 回補狀態: OT30.xml - RS_BEGIN - 0
+[08:24:39.703] [Debug] 請求 2614 的最後價格資料
+[08:24:39.714] [Info] 回補狀態: OT30.xml - RS_DONE - 12336
+[08:24:39.919] [Debug] 請求 3645 的最後價格資料
+[08:24:40.130] [Debug] 請求 3691 的最後價格資料
+[08:24:40.344] [Debug] 請求 8033 的最後價格資料
+[08:24:40.554] [Debug] 請求 4977 的最後價格資料
+[08:24:40.770] [Debug] 請求 8038 的最後價格資料
+[08:24:40.978] [Debug] 請求 6451 的最後價格資料
+[08:24:41.191] [Debug] 請求 6591 的最後價格資料
+[08:24:41.403] [Debug] 請求 2369 的最後價格資料
+[08:24:41.614] [Debug] 請求 4971 的最後價格資料
+[08:24:41.935] [Info] 策略初始化完成，共載入 29 個策略實例
+[08:24:41.936] [Info] 開始訂閱市場數據
+[08:24:41.936] [Debug] 請求 8249 的最後價格資料
+[08:24:41.937] [Info] 回補狀態: T30.xml - RS_BEGIN - 0
+[08:24:42.144] [Debug] 請求 4939 的最後價格資料
+[08:24:42.358] [Debug] 請求 6173 的最後價格資料
+[08:24:42.411] [Info] 回補狀態: T30.xml - RS_DONE - 33177
+[08:24:42.411] [Info] 回補狀態: OT30.xml - RS_BEGIN - 0
+[08:24:42.564] [Debug] 請求 6215 的最後價格資料
+[08:24:42.606] [Info] 回補狀態: OT30.xml - RS_DONE - 12336
+[08:24:42.608] [Info] 已訂閱 29 檔股票的市場數據
+[08:24:42.609] [Info] 行情監控系統啟動完成
+[08:24:42.609] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6558
+[08:24:42.612] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2614
+[08:24:42.657] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3645
+[08:24:42.658] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3691
+[08:24:42.658] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8033
+[08:24:42.659] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4977
+[08:24:42.659] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8038
+[08:24:42.659] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6451
+[08:24:42.660] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6591
+[08:24:42.660] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2369
+[08:24:42.660] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4971
+[08:24:42.661] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8249
+[08:24:42.661] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4939
+[08:24:42.661] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6173
+[08:24:42.662] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6215
+[08:24:42.662] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8222
+[08:24:42.662] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2630
+[08:24:42.663] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2375
+[08:24:42.663] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6477
+[08:24:42.663] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6148
+[08:24:42.664] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3362
+[08:24:42.664] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6217
+[08:24:42.664] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3013
+[08:24:42.665] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2402
+[08:24:42.665] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.1733
+[08:24:42.665] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3163
+[08:24:42.666] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.5251
+[08:24:42.666] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6235
+[08:24:42.666] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3257
+[08:24:42.667] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6558
+[08:24:42.667] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2614
+[08:24:42.667] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3645
+[08:24:42.668] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3691
+[08:24:42.668] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8033
+[08:24:42.668] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4977
+[08:24:42.669] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8038
+[08:24:42.669] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6451
+[08:24:42.669] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6591
+[08:24:42.670] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2369
+[08:24:42.670] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4971
+[08:24:42.671] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8249
+[08:24:42.671] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4939
+[08:24:42.672] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6173
+[08:24:42.672] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6215
+[08:24:42.672] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8222
+[08:24:42.673] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2630
+[08:24:42.673] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2375
+[08:24:42.673] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6477
+[08:24:42.674] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6148
+[08:24:42.674] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3362
+[08:24:42.674] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6217
+[08:24:42.675] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3013
+[08:24:42.675] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2402
+[08:24:42.675] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.1733
+[08:24:42.676] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3163
+[08:24:42.676] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.5251
+[08:24:42.676] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6235
+[08:24:42.677] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3257
+[08:24:42.778] [Debug] 請求 8222 的最後價格資料
+[08:24:42.991] [Debug] 請求 2630 的最後價格資料
+[08:24:43.203] [Debug] 請求 2375 的最後價格資料
+[08:24:43.419] [Debug] 請求 6477 的最後價格資料
+[08:24:43.632] [Debug] 請求 6148 的最後價格資料
+[08:24:43.846] [Debug] 請求 3362 的最後價格資料
+[08:24:44.061] [Debug] 請求 6217 的最後價格資料
+[08:24:44.273] [Debug] 請求 3013 的最後價格資料
+[08:24:44.487] [Debug] 請求 2402 的最後價格資料
+[08:24:44.767] [Debug] 請求 1733 的最後價格資料
+[08:24:44.976] [Debug] 請求 3163 的最後價格資料
+[08:24:45.185] [Debug] 請求 5251 的最後價格資料
+[08:24:45.396] [Debug] 請求 6235 的最後價格資料
+[08:24:45.625] [Debug] 請求 3257 的最後價格資料
+[09:12:02.896] [Info] 停止行情監控系統
+[09:12:02.898] [Info] 已取消市場數據訂閱
+[09:12:02.909] [Info] 行情監控系統已停止
+[09:12:02.909] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.6558
+[09:12:02.954] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.2614
+[09:12:02.955] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.3645
+[09:12:02.956] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.3691
+[09:12:02.957] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.8033
+[09:12:02.958] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.4977
+[09:12:02.959] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.8038
+[09:12:02.960] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.6451
+[09:12:02.961] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.6591
+[09:12:02.962] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.2369
+[09:12:02.963] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.4971
+[09:12:02.963] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.8249
+[09:12:02.964] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.4939
+[09:12:02.965] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.6173
+[09:12:02.968] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.6215
+[09:12:02.971] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.8222
+[09:12:02.973] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.2630
+[09:12:02.975] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.2375
+[09:12:02.976] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.6477
+[09:12:02.978] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.6148
+[09:12:02.980] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.3362
+[09:12:02.984] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.6217
+[09:12:02.986] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.3013
+[09:12:02.987] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.2402
+[09:12:02.988] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.1733
+[09:12:02.990] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.3163
+[09:12:02.992] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.5251
+[09:12:02.993] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.6235
+[09:12:02.995] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.3257
+[09:12:02.998] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.6558
+[09:12:03.000] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.2614
+[09:12:03.001] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.3645
+[09:12:03.001] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.3691
+[09:12:03.002] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.8033
+[09:12:03.002] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.4977
+[09:12:03.003] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.8038
+[09:12:03.005] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.6451
+[09:12:03.006] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.6591
+[09:12:03.007] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.2369
+[09:12:03.008] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.4971
+[09:12:03.009] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.8249
+[09:12:03.010] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.4939
+[09:12:03.012] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.6173
+[09:12:03.014] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.6215
+[09:12:03.015] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.8222
+[09:12:03.015] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.2630
+[09:12:03.017] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.2375
+[09:12:03.018] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.6477
+[09:12:03.018] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.6148
+[09:12:03.019] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.3362
+[09:12:03.020] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.6217
+[09:12:03.020] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.3013
+[09:12:03.022] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.2402
+[09:12:03.024] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.1733
+[09:12:03.026] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.3163
+[09:12:03.028] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.5251
+[09:12:03.030] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.6235
+[09:12:03.030] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.3257
+[09:12:03.789] [Info] 啟動行情監控系統
+[09:12:03.798] [Info] 初始化交易策略
+[09:12:03.808] [Info] 正在載入股票基本資料...
+[09:12:03.810] [Info] 回補狀態: T30.xml - RS_BEGIN - 0
+[09:12:04.360] [Info] 回補狀態: T30.xml - RS_DONE - 33177
+[09:12:04.361] [Info] 回補狀態: OT30.xml - RS_BEGIN - 0
+[09:12:04.561] [Info] 回補狀態: OT30.xml - RS_DONE - 12336
+[09:12:06.887] [Info] 策略初始化完成，共載入 29 個策略實例
+[09:12:06.889] [Info] 開始訂閱市場數據
+[09:12:06.890] [Info] 回補狀態: T30.xml - RS_BEGIN - 0
+[09:12:07.481] [Info] 回補狀態: T30.xml - RS_DONE - 33177
+[09:12:07.482] [Info] 回補狀態: OT30.xml - RS_BEGIN - 0
+[09:12:07.720] [Info] 回補狀態: OT30.xml - RS_DONE - 12336
+[09:12:07.723] [Info] 已訂閱 29 檔股票的市場數據
+[09:12:07.724] [Info] 行情監控系統啟動完成
+[09:12:07.725] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6558
+[09:12:07.726] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2614
+[09:12:07.779] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3645
+[09:12:07.780] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3691
+[09:12:07.781] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8033
+[09:12:07.783] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4977
+[09:12:07.784] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8038
+[09:12:07.785] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6451
+[09:12:07.786] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6591
+[09:12:07.787] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2369
+[09:12:07.788] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4971
+[09:12:07.788] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8249
+[09:12:07.789] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4939
+[09:12:07.792] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6173
+[09:12:07.794] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6215
+[09:12:07.795] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8222
+[09:12:07.796] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2630
+[09:12:07.797] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2375
+[09:12:07.797] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6477
+[09:12:07.798] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6148
+[09:12:07.799] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3362
+[09:12:07.799] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6217
+[09:12:07.800] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3013
+[09:12:07.800] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2402
+[09:12:07.801] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.1733
+[09:12:07.801] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3163
+[09:12:07.802] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.5251
+[09:12:07.803] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6235
+[09:12:07.803] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3257
+[09:12:07.804] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6558
+[09:12:07.804] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2614
+[09:12:07.806] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3645
+[09:12:07.808] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3691
+[09:12:07.810] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8033
+[09:12:07.811] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4977
+[09:12:07.812] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8038
+[09:12:07.813] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6451
+[09:12:07.813] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6591
+[09:12:07.813] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2369
+[09:12:07.814] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4971
+[09:12:07.815] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8249
+[09:12:07.815] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4939
+[09:12:07.816] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6173
+[09:12:07.816] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6215
+[09:12:07.817] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8222
+[09:12:07.817] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2630
+[09:12:07.818] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2375
+[09:12:07.818] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6477
+[09:12:07.819] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6148
+[09:12:07.820] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3362
+[09:12:07.822] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6217
+[09:12:07.823] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3013
+[09:12:07.823] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2402
+[09:12:07.824] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.1733
+[09:12:07.825] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3163
+[09:12:07.825] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.5251
+[09:12:07.826] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6235
+[09:12:07.827] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3257
+[09:12:14.501] [Info] 交易策略已啟動
+[09:12:16.460] [Info] 交易策略已停止
+[09:47:52.347] [Info] 配置載入完成 - Gateway: quoteapi.kgi.com.tw:443
+[09:47:52.371] [Info] 初始化 Gateway 連接模組 - quoteapi.kgi.com.tw:443
+[09:47:52.372] [Info] 自動交易系統啟動
+[09:47:52.372] [Info] 請先載入選股清單，再進行連線
+[09:47:58.029] [Info] 讀取選股檔案: short_predictions_20251001.csv
+[09:47:58.031] [Info] 從CSV載入 29 檔股票
+[09:47:58.031] [Info] 成功載入 29 檔股票的選股清單
+[09:47:58.033] [Info] 初始化選股清單顯示
+[09:47:58.060] [Info] 選股清單顯示初始化完成，共 29 檔股票
+[09:47:58.060] [Info] 未連線狀態，僅顯示基本股票清單，連線後將自動載入詳細資料
+[09:47:59.566] [Info] 正在連線至 KGI Server...
+[09:48:00.352] [Info] KGI Status: CONNECT_READY, Msg: ?????
+[09:48:00.357] [Info] KGI Status: SUBSCRIBE, Msg: UN00261
+[09:48:00.466] [Info] KGI Status: LOGIN_READY, Msg: ?餃??
+[09:48:00.471] [Info] 連線成功，開始載入選股資料
+[09:48:00.473] [Info] 載入股票基本資料和歷史數據
+[09:48:00.488] [Info] KGI Status: SUBSCRIBE, Msg: NoticeWebQ
+[09:48:00.489] [Info] 正在下載上市商品檔...
+[09:48:00.492] [Info] 回補狀態: T30.xml - RS_BEGIN - 0
+[09:48:00.516] [Info] KGI Status: SUBSCRIBE, Msg: TW.INFO
+[09:48:01.094] [Info] 回補狀態: T30.xml - RS_DONE - 33177
+[09:48:01.095] [Info] 正在下載上櫃商品檔...
+[09:48:01.097] [Info] 回補狀態: OT30.xml - RS_BEGIN - 0
+[09:48:01.290] [Info] 回補狀態: OT30.xml - RS_DONE - 12336
+[09:48:03.645] [Info] 啟動行情監控系統
+[09:48:03.654] [Info] 開始訂閱市場數據
+[09:48:03.655] [Info] 等待商品檔載入完成...
+[09:48:04.317] [Debug] 已載入 6558 - 興能高 參考價: 489000
+[09:48:04.325] [Debug] 已載入 2614 - 東　森 參考價: 221000
+[09:48:04.334] [Debug] 已載入 3645 - 達　邁 參考價: 689000
+[09:48:04.345] [Debug] 已載入 3691 - 碩　禾 參考價: 768000
+[09:48:04.354] [Debug] 已載入 8033 - 雷　虎 參考價: 1480000
+[09:48:04.364] [Debug] 已載入 4977 - 眾達-KY 參考價: 1215000
+[09:48:04.375] [Debug] 已載入 8038 - 長園科 參考價: 500000
+[09:48:04.384] [Debug] 已載入 6451 - 訊芯-KY 參考價: 1555000
+[09:48:04.392] [Debug] 已載入 6591 - 動力-KY 參考價: 818000
+[09:48:04.403] [Debug] 已載入 2369 - 菱　生 參考價: 190000
+[09:48:04.415] [Debug] 已載入 4971 - IET-KY 參考價: 1510000
+[09:48:04.428] [Debug] 已載入 8249 - 菱　光 參考價: 575000
+[09:48:04.439] [Debug] 已載入 4939 - 亞　電 參考價: 244500
+[09:48:04.451] [Debug] 已載入 6173 - 信昌電 參考價: 528000
+[09:48:04.460] [Debug] 已載入 6215 - 和　椿 參考價: 1245000
+[09:48:04.469] [Debug] 已載入 8222 - 寶　一 參考價: 484500
+[09:48:04.482] [Debug] 已載入 2630 - 亞航 參考價: 547000
+[09:48:04.491] [Debug] 已載入 2375 - 凱美 參考價: 803000
+[09:48:04.499] [Debug] 已載入 6477 - 安集 參考價: 421000
+[09:48:04.511] [Debug] 已載入 6148 - 驊宏資 參考價: 473000
+[09:48:04.522] [Debug] 已載入 3362 - 先進光 參考價: 1055000
+[09:48:04.533] [Debug] 已載入 6217 - 中探針 參考價: 446000
+[09:48:04.544] [Debug] 已載入 3013 - 晟銘電 參考價: 1180000
+[09:48:04.557] [Debug] 已載入 2402 - 毅　嘉 參考價: 520000
+[09:48:04.569] [Debug] 已載入 1733 - 五　鼎 參考價: 362500
+[09:48:04.579] [Debug] 已載入 3163 - 波若威 參考價: 2250000
+[09:48:04.589] [Debug] 已載入 5251 - 天鉞電 參考價: 445500
+[09:48:04.598] [Debug] 已載入 6235 - 華　孚 參考價: 640000
+[09:48:04.605] [Debug] 已載入 3257 - 虹冠電 參考價: 683000
+[09:48:04.606] [Info] 開始載入股票最後交易價格和五檔資料
+[09:48:04.607] [Debug] 請求 6558 的最後價格資料
+[09:48:04.614] [Debug] 收到 6558 的最後價格資料
+[09:48:04.615] [Debug] 已更新 6558 資料 - 價格: 48.6, 買價: 48.65, 賣價: 48.7
+[09:48:04.821] [Debug] 請求 2614 的最後價格資料
+[09:48:04.827] [Debug] 收到 2614 的最後價格資料
+[09:48:04.827] [Debug] 已更新 2614 資料 - 價格: 21.8, 買價: 21.8, 賣價: 21.85
+[09:48:05.035] [Debug] 請求 3645 的最後價格資料
+[09:48:05.039] [Debug] 收到 3645 的最後價格資料
+[09:48:05.039] [Debug] 已更新 3645 資料 - 價格: 69.8, 買價: 69.7, 賣價: 69.8
+[09:48:05.245] [Debug] 請求 3691 的最後價格資料
+[09:48:05.249] [Debug] 收到 3691 的最後價格資料
+[09:48:05.249] [Debug] 已更新 3691 資料 - 價格: 76.3, 買價: 76.2, 賣價: 76.6
+[09:48:05.458] [Debug] 請求 8033 的最後價格資料
+[09:48:05.462] [Debug] 收到 8033 的最後價格資料
+[09:48:05.463] [Debug] 已更新 8033 資料 - 價格: 152.5, 買價: 152, 賣價: 152.5
+[09:48:05.670] [Debug] 請求 4977 的最後價格資料
+[09:48:05.674] [Debug] 收到 4977 的最後價格資料
+[09:48:05.675] [Debug] 已更新 4977 資料 - 價格: 121, 買價: 121, 賣價: 121.5
+[09:48:05.885] [Debug] 請求 8038 的最後價格資料
+[09:48:06.176] [Debug] 收到 8038 的最後價格資料
+[09:48:06.177] [Debug] 已更新 8038 資料 - 價格: 49.5, 買價: 49.5, 賣價: 49.55
+[09:48:06.177] [Debug] 請求 6451 的最後價格資料
+[09:48:06.186] [Debug] 收到 6451 的最後價格資料
+[09:48:06.186] [Debug] 已更新 6451 資料 - 價格: 153.5, 買價: 153.5, 賣價: 154
+[09:48:06.385] [Debug] 請求 6591 的最後價格資料
+[09:48:06.388] [Debug] 收到 6591 的最後價格資料
+[09:48:06.389] [Debug] 已更新 6591 資料 - 價格: 82.8, 買價: 82.8, 賣價: 83
+[09:48:06.596] [Debug] 請求 2369 的最後價格資料
+[09:48:06.599] [Debug] 收到 2369 的最後價格資料
+[09:48:06.600] [Debug] 已更新 2369 資料 - 價格: 19.15, 買價: 19.05, 賣價: 19.15
+[09:48:06.672] [Info] 準備訂閱股票清單: 6558|2614|3645|3691|8033|4977|8038|6451|6591|2369|4971|8249|4939|6173|6215|8222|2630|2375|6477|6148|3362|6217|3013|2402|1733|3163|5251|6235|3257
+[09:48:06.675] [Info] 成交明細訂閱成功
+[09:48:06.677] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6558
+[09:48:06.679] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2614
+[09:48:06.732] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3645
+[09:48:06.733] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3691
+[09:48:06.733] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8033
+[09:48:06.733] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4977
+[09:48:06.733] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8038
+[09:48:06.734] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6451
+[09:48:06.734] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6591
+[09:48:06.734] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2369
+[09:48:06.734] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4971
+[09:48:06.735] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8249
+[09:48:06.735] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4939
+[09:48:06.735] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6173
+[09:48:06.736] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6215
+[09:48:06.736] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8222
+[09:48:06.737] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2630
+[09:48:06.737] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2375
+[09:48:06.737] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6477
+[09:48:06.738] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6148
+[09:48:06.738] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3362
+[09:48:06.738] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6217
+[09:48:06.738] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3013
+[09:48:06.739] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2402
+[09:48:06.739] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.1733
+[09:48:06.739] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3163
+[09:48:06.740] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.5251
+[09:48:06.740] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6235
+[09:48:06.740] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3257
+[09:48:06.808] [Debug] 請求 4971 的最後價格資料
+[09:48:06.811] [Debug] 收到 4971 的最後價格資料
+[09:48:06.811] [Debug] 已更新 4971 資料 - 價格: 151.5, 買價: 151, 賣價: 151.5
+[09:48:07.022] [Debug] 請求 8249 的最後價格資料
+[09:48:07.027] [Debug] 收到 8249 的最後價格資料
+[09:48:07.029] [Debug] 已更新 8249 資料 - 價格: 59.5, 買價: 59.3, 賣價: 59.5
+[09:48:07.192] [Info] 五檔報價訂閱成功
+[09:48:07.193] [Info] 市場數據訂閱完成，共訂閱 29 檔股票
+[09:48:07.193] [Info] 行情監控系統啟動完成
+[09:48:07.196] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6558
+[09:48:07.214] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2614
+[09:48:07.237] [Debug] 請求 4939 的最後價格資料
+[09:48:07.240] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3645
+[09:48:07.240] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3691
+[09:48:07.241] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8033
+[09:48:07.241] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4977
+[09:48:07.241] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8038
+[09:48:07.241] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6451
+[09:48:07.242] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6591
+[09:48:07.242] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2369
+[09:48:07.243] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4971
+[09:48:07.243] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8249
+[09:48:07.243] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4939
+[09:48:07.244] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6173
+[09:48:07.244] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6215
+[09:48:07.244] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8222
+[09:48:07.245] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2630
+[09:48:07.245] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2375
+[09:48:07.246] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6477
+[09:48:07.246] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6148
+[09:48:07.247] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3362
+[09:48:07.247] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6217
+[09:48:07.248] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3013
+[09:48:07.248] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2402
+[09:48:07.248] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.1733
+[09:48:07.249] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3163
+[09:48:07.249] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.5251
+[09:48:07.249] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6235
+[09:48:07.250] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3257
+[09:48:07.284] [Debug] 收到 4939 的最後價格資料
+[09:48:07.285] [Debug] 已更新 4939 資料 - 價格: 24.45, 買價: 24.4, 賣價: 24.5
+[09:48:07.452] [Debug] 請求 6173 的最後價格資料
+[09:48:07.468] [Debug] 收到 6173 的最後價格資料
+[09:48:07.469] [Debug] 已更新 6173 資料 - 價格: 53.1, 買價: 53.1, 賣價: 53.2
+[09:48:07.664] [Debug] 請求 6215 的最後價格資料
+[09:48:07.667] [Debug] 收到 6215 的最後價格資料
+[09:48:07.667] [Debug] 已更新 6215 資料 - 價格: 124.5, 買價: 124, 賣價: 124.5
+[09:48:07.877] [Debug] 請求 8222 的最後價格資料
+[09:48:07.880] [Debug] 收到 8222 的最後價格資料
+[09:48:07.880] [Debug] 已更新 8222 資料 - 價格: 49.25, 買價: 49.15, 賣價: 49.25
+[09:48:08.091] [Debug] 請求 2630 的最後價格資料
+[09:48:08.094] [Debug] 收到 2630 的最後價格資料
+[09:48:08.095] [Debug] 已更新 2630 資料 - 價格: 55.9, 買價: 55.9, 賣價: 56
+[09:48:08.310] [Debug] 請求 2375 的最後價格資料
+[09:48:08.365] [Debug] 收到 2375 的最後價格資料
+[09:48:08.366] [Debug] 已更新 2375 資料 - 價格: 81, 買價: 81, 賣價: 81.1
+[09:48:08.515] [Debug] 請求 6477 的最後價格資料
+[09:48:08.518] [Debug] 收到 6477 的最後價格資料
+[09:48:08.519] [Debug] 已更新 6477 資料 - 價格: 42.8, 買價: 42.8, 賣價: 42.85
+[09:48:08.726] [Debug] 請求 6148 的最後價格資料
+[09:48:08.729] [Debug] 收到 6148 的最後價格資料
+[09:48:08.729] [Debug] 已更新 6148 資料 - 價格: 47.05, 買價: 47.05, 賣價: 47.15
+[09:48:08.939] [Debug] 請求 3362 的最後價格資料
+[09:48:08.942] [Debug] 收到 3362 的最後價格資料
+[09:48:08.942] [Debug] 已更新 3362 資料 - 價格: 108.5, 買價: 108, 賣價: 108.5
+[09:48:09.153] [Debug] 請求 6217 的最後價格資料
+[09:48:09.156] [Debug] 收到 6217 的最後價格資料
+[09:48:09.156] [Debug] 已更新 6217 資料 - 價格: 45.9, 買價: 45.85, 賣價: 45.95
+[09:48:09.365] [Debug] 請求 3013 的最後價格資料
+[09:48:09.368] [Debug] 收到 3013 的最後價格資料
+[09:48:09.369] [Debug] 已更新 3013 資料 - 價格: 118.5, 買價: 118.5, 賣價: 119
+[09:48:09.579] [Debug] 請求 2402 的最後價格資料
+[09:48:09.582] [Debug] 收到 2402 的最後價格資料
+[09:48:09.584] [Debug] 已更新 2402 資料 - 價格: 53.3, 買價: 53.3, 賣價: 53.4
+[09:48:09.800] [Debug] 請求 1733 的最後價格資料
+[09:48:09.803] [Debug] 收到 1733 的最後價格資料
+[09:48:09.804] [Debug] 已更新 1733 資料 - 價格: 36.1, 買價: 36.1, 賣價: 36.2
+[09:48:10.005] [Debug] 請求 3163 的最後價格資料
+[09:48:10.009] [Debug] 收到 3163 的最後價格資料
+[09:48:10.010] [Debug] 已更新 3163 資料 - 價格: 228, 買價: 227.5, 賣價: 228
+[09:48:10.219] [Debug] 請求 5251 的最後價格資料
+[09:48:10.278] [Debug] 收到 5251 的最後價格資料
+[09:48:10.279] [Debug] 已更新 5251 資料 - 價格: 44.9, 買價: 44.85, 賣價: 44.9
+[09:48:10.428] [Debug] 請求 6235 的最後價格資料
+[09:48:10.432] [Debug] 收到 6235 的最後價格資料
+[09:48:10.432] [Debug] 已更新 6235 資料 - 價格: 64.5, 買價: 64.5, 賣價: 64.6
+[09:48:10.640] [Debug] 請求 3257 的最後價格資料
+[09:48:10.688] [Debug] 收到 3257 的最後價格資料
+[09:48:10.689] [Debug] 已更新 3257 資料 - 價格: 68.8, 買價: 68.7, 賣價: 68.8
+[10:50:44.632] [Info] 配置載入完成 - Gateway: quoteapi.kgi.com.tw:443
+[10:50:44.676] [Info] 初始化 Gateway 連接模組 - quoteapi.kgi.com.tw:443
+[10:50:44.678] [Info] 自動交易系統啟動
+[10:50:44.679] [Info] 請先載入選股清單，再進行連線
+[10:50:48.895] [Info] 讀取選股檔案: short_predictions_20251001.csv
+[10:50:48.896] [Info] 從CSV載入 29 檔股票
+[10:50:48.896] [Info] 成功載入 29 檔股票的選股清單
+[10:50:48.898] [Info] 初始化選股清單顯示
+[10:50:48.928] [Info] 選股清單顯示初始化完成，共 29 檔股票
+[10:50:48.929] [Info] 未連線狀態，僅顯示基本股票清單，連線後將自動載入詳細資料
+[10:50:50.529] [Info] 正在連線至 KGI Server...
+[10:50:51.242] [Info] KGI Status: CONNECT_READY, Msg: ?????
+[10:50:51.247] [Info] KGI Status: SUBSCRIBE, Msg: UN00269
+[10:50:51.332] [Info] KGI Status: LOGIN_READY, Msg: ?餃??
+[10:50:51.334] [Info] 連線成功，開始載入選股資料
+[10:50:51.336] [Info] 載入股票基本資料和歷史數據
+[10:50:51.347] [Info] KGI Status: SUBSCRIBE, Msg: NoticeWebQ
+[10:50:51.348] [Info] KGI Status: SUBSCRIBE, Msg: TW.INFO
+[10:50:51.348] [Info] 正在下載上市商品檔...
+[10:50:51.355] [Info] 回補狀態: T30.xml - RS_BEGIN - 0
+[10:50:52.167] [Info] 回補狀態: T30.xml - RS_DONE - 33177
+[10:50:52.168] [Info] 正在下載上櫃商品檔...
+[10:50:52.168] [Info] 回補狀態: OT30.xml - RS_BEGIN - 0
+[10:50:52.355] [Info] 回補狀態: OT30.xml - RS_DONE - 12336
+[10:50:53.138] [Info] 啟動行情監控系統
+[10:50:53.145] [Info] 開始訂閱市場數據
+[10:50:53.145] [Info] 等待商品檔載入完成...
+[10:50:55.380] [Debug] 已載入 6558 - 興能高 參考價: 489000
+[10:50:55.388] [Debug] 已載入 2614 - 東　森 參考價: 221000
+[10:50:55.394] [Debug] 已載入 3645 - 達　邁 參考價: 689000
+[10:50:55.404] [Debug] 已載入 3691 - 碩　禾 參考價: 768000
+[10:50:55.411] [Debug] 已載入 8033 - 雷　虎 參考價: 1480000
+[10:50:55.419] [Debug] 已載入 4977 - 眾達-KY 參考價: 1215000
+[10:50:55.428] [Debug] 已載入 8038 - 長園科 參考價: 500000
+[10:50:55.436] [Debug] 已載入 6451 - 訊芯-KY 參考價: 1555000
+[10:50:55.442] [Debug] 已載入 6591 - 動力-KY 參考價: 818000
+[10:50:55.453] [Debug] 已載入 2369 - 菱　生 參考價: 190000
+[10:50:55.464] [Debug] 已載入 4971 - IET-KY 參考價: 1510000
+[10:50:55.472] [Debug] 已載入 8249 - 菱　光 參考價: 575000
+[10:50:55.482] [Debug] 已載入 4939 - 亞　電 參考價: 244500
+[10:50:55.493] [Debug] 已載入 6173 - 信昌電 參考價: 528000
+[10:50:55.501] [Debug] 已載入 6215 - 和　椿 參考價: 1245000
+[10:50:55.509] [Debug] 已載入 8222 - 寶　一 參考價: 484500
+[10:50:55.516] [Debug] 已載入 2630 - 亞航 參考價: 547000
+[10:50:55.523] [Debug] 已載入 2375 - 凱美 參考價: 803000
+[10:50:55.530] [Debug] 已載入 6477 - 安集 參考價: 421000
+[10:50:55.541] [Debug] 已載入 6148 - 驊宏資 參考價: 473000
+[10:50:55.550] [Debug] 已載入 3362 - 先進光 參考價: 1055000
+[10:50:55.562] [Debug] 已載入 6217 - 中探針 參考價: 446000
+[10:50:55.572] [Debug] 已載入 3013 - 晟銘電 參考價: 1180000
+[10:50:55.580] [Debug] 已載入 2402 - 毅　嘉 參考價: 520000
+[10:50:55.589] [Debug] 已載入 1733 - 五　鼎 參考價: 362500
+[10:50:55.600] [Debug] 已載入 3163 - 波若威 參考價: 2250000
+[10:50:55.613] [Debug] 已載入 5251 - 天鉞電 參考價: 445500
+[10:50:55.623] [Debug] 已載入 6235 - 華　孚 參考價: 640000
+[10:50:55.631] [Debug] 已載入 3257 - 虹冠電 參考價: 683000
+[10:50:55.633] [Info] 開始載入股票最後交易價格和五檔資料
+[10:50:55.634] [Debug] 請求 6558 的最後價格資料
+[10:50:55.642] [Debug] 收到 6558 的最後價格資料
+[10:50:55.643] [Debug] 已更新 6558 資料 - 價格: 48.25, 買價: 48.25, 賣價: 48.35
+[10:50:55.644] [Info] 已初始化 6558 策略 - 開盤價: 48.9, 參考價: 48.9
+[10:50:55.839] [Debug] 請求 2614 的最後價格資料
+[10:50:55.843] [Debug] 收到 2614 的最後價格資料
+[10:50:55.843] [Debug] 已更新 2614 資料 - 價格: 21.9, 買價: 21.85, 賣價: 21.9
+[10:50:55.844] [Info] 已初始化 2614 策略 - 開盤價: 22.25, 參考價: 22.1
+[10:50:55.992] [Info] 交易策略已啟動
+[10:50:56.049] [Debug] 請求 3645 的最後價格資料
+[10:50:56.053] [Debug] 收到 3645 的最後價格資料
+[10:50:56.053] [Debug] 已更新 3645 資料 - 價格: 69.1, 買價: 69, 賣價: 69.2
+[10:50:56.053] [Info] 已初始化 3645 策略 - 開盤價: 68.9, 參考價: 68.9
+[10:50:56.156] [Info] 準備訂閱股票清單: 6558|2614|3645|3691|8033|4977|8038|6451|6591|2369|4971|8249|4939|6173|6215|8222|2630|2375|6477|6148|3362|6217|3013|2402|1733|3163|5251|6235|3257
+[10:50:56.159] [Info] 成交明細訂閱成功
+[10:50:56.160] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6558
+[10:50:56.163] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2614
+[10:50:56.219] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3645
+[10:50:56.219] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3691
+[10:50:56.219] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8033
+[10:50:56.220] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4977
+[10:50:56.220] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8038
+[10:50:56.220] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6451
+[10:50:56.220] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6591
+[10:50:56.221] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2369
+[10:50:56.221] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4971
+[10:50:56.221] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8249
+[10:50:56.222] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4939
+[10:50:56.222] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6173
+[10:50:56.222] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6215
+[10:50:56.223] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8222
+[10:50:56.223] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2630
+[10:50:56.224] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2375
+[10:50:56.224] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6477
+[10:50:56.224] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6148
+[10:50:56.224] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3362
+[10:50:56.225] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6217
+[10:50:56.225] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3013
+[10:50:56.225] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2402
+[10:50:56.225] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.1733
+[10:50:56.226] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3163
+[10:50:56.226] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.5251
+[10:50:56.226] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6235
+[10:50:56.227] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3257
+[10:50:56.277] [Debug] 請求 3691 的最後價格資料
+[10:50:56.280] [Debug] 收到 3691 的最後價格資料
+[10:50:56.280] [Debug] 已更新 3691 資料 - 價格: 76, 買價: 76, 賣價: 76.3
+[10:50:56.281] [Info] 已初始化 3691 策略 - 開盤價: 77.6, 參考價: 76.8
+[10:50:56.489] [Debug] 請求 8033 的最後價格資料
+[10:50:56.492] [Debug] 收到 8033 的最後價格資料
+[10:50:56.493] [Debug] 已更新 8033 資料 - 價格: 150.5, 買價: 150.5, 賣價: 151
+[10:50:56.493] [Info] 已初始化 8033 策略 - 開盤價: 148.5, 參考價: 148
+[10:50:56.672] [Info] 五檔報價訂閱成功
+[10:50:56.673] [Info] 市場數據訂閱完成，共訂閱 29 檔股票
+[10:50:56.673] [Info] 行情監控系統啟動完成
+[10:50:56.674] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6558
+[10:50:56.677] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2614
+[10:50:56.701] [Debug] 請求 4977 的最後價格資料
+[10:50:56.704] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3645
+[10:50:56.705] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3691
+[10:50:56.705] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8033
+[10:50:56.706] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4977
+[10:50:56.706] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8038
+[10:50:56.706] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6451
+[10:50:56.707] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6591
+[10:50:56.707] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2369
+[10:50:56.708] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4971
+[10:50:56.708] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8249
+[10:50:56.708] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4939
+[10:50:56.709] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6173
+[10:50:56.709] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6215
+[10:50:56.709] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8222
+[10:50:56.710] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2630
+[10:50:56.710] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2375
+[10:50:56.710] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6477
+[10:50:56.711] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6148
+[10:50:56.711] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3362
+[10:50:56.711] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6217
+[10:50:56.711] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3013
+[10:50:56.712] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2402
+[10:50:56.712] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.1733
+[10:50:56.713] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3163
+[10:50:56.713] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.5251
+[10:50:56.714] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6235
+[10:50:56.714] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3257
+[10:50:56.749] [Debug] 收到 4977 的最後價格資料
+[10:50:56.749] [Debug] 已更新 4977 資料 - 價格: 121, 買價: 121, 賣價: 121.5
+[10:50:56.749] [Info] 已初始化 4977 策略 - 開盤價: 121, 參考價: 121.5
+[10:50:56.913] [Debug] 請求 8038 的最後價格資料
+[10:50:56.917] [Debug] 收到 8038 的最後價格資料
+[10:50:56.917] [Debug] 已更新 8038 資料 - 價格: 49.5, 買價: 49.5, 賣價: 49.7
+[10:50:56.918] [Info] 已初始化 8038 策略 - 開盤價: 50.3, 參考價: 50
+[10:50:57.127] [Debug] 請求 6451 的最後價格資料
+[10:50:57.131] [Debug] 收到 6451 的最後價格資料
+[10:50:57.131] [Debug] 已更新 6451 資料 - 價格: 153.5, 買價: 153, 賣價: 153.5
+[10:50:57.132] [Info] 已初始化 6451 策略 - 開盤價: 155.5, 參考價: 155.5
+[10:50:57.340] [Debug] 請求 6591 的最後價格資料
+[10:50:57.346] [Debug] 收到 6591 的最後價格資料
+[10:50:57.346] [Debug] 已更新 6591 資料 - 價格: 83.3, 買價: 83.2, 賣價: 83.4
+[10:50:57.347] [Info] 已初始化 6591 策略 - 開盤價: 82, 參考價: 81.8
+[10:50:57.552] [Debug] 請求 2369 的最後價格資料
+[10:50:57.556] [Debug] 收到 2369 的最後價格資料
+[10:50:57.557] [Debug] 已更新 2369 資料 - 價格: 19.35, 買價: 19.3, 賣價: 19.35
+[10:50:57.557] [Info] 已初始化 2369 策略 - 開盤價: 19.05, 參考價: 19
+[10:50:57.762] [Debug] 請求 4971 的最後價格資料
+[10:50:57.765] [Debug] 收到 4971 的最後價格資料
+[10:50:57.766] [Debug] 已更新 4971 資料 - 價格: 148.5, 買價: 148, 賣價: 149
+[10:50:57.766] [Info] 已初始化 4971 策略 - 開盤價: 151, 參考價: 151
+[10:50:57.972] [Debug] 請求 8249 的最後價格資料
+[10:50:57.975] [Debug] 收到 8249 的最後價格資料
+[10:50:57.975] [Debug] 已更新 8249 資料 - 價格: 58.5, 買價: 58.4, 賣價: 58.6
+[10:50:57.976] [Info] 已初始化 8249 策略 - 開盤價: 57.7, 參考價: 57.5
+[10:50:58.186] [Debug] 請求 4939 的最後價格資料
+[10:50:58.190] [Debug] 收到 4939 的最後價格資料
+[10:50:58.190] [Debug] 已更新 4939 資料 - 價格: 23.4, 買價: 23.35, 賣價: 23.4
+[10:50:58.190] [Info] 已初始化 4939 策略 - 開盤價: 26.25, 參考價: 24.45
+[10:50:58.628] [Debug] 請求 6173 的最後價格資料
+[10:50:58.636] [Debug] 收到 6173 的最後價格資料
+[10:50:58.636] [Debug] 已更新 6173 資料 - 價格: 52.7, 買價: 52.6, 賣價: 52.8
+[10:50:58.636] [Info] 已初始化 6173 策略 - 開盤價: 53, 參考價: 52.8
+[10:50:58.841] [Debug] 請求 6215 的最後價格資料
+[10:50:58.844] [Debug] 收到 6215 的最後價格資料
+[10:50:58.844] [Debug] 已更新 6215 資料 - 價格: 123, 買價: 123, 賣價: 123.5
+[10:50:58.845] [Info] 已初始化 6215 策略 - 開盤價: 123.5, 參考價: 124.5
+[10:50:59.057] [Debug] 請求 8222 的最後價格資料
+[10:50:59.083] [Debug] 收到 8222 的最後價格資料
+[10:50:59.083] [Debug] 已更新 8222 資料 - 價格: 49.35, 買價: 49.3, 賣價: 49.5
+[10:50:59.084] [Info] 已初始化 8222 策略 - 開盤價: 48.55, 參考價: 48.45
+[10:50:59.268] [Debug] 請求 2630 的最後價格資料
+[10:50:59.272] [Debug] 收到 2630 的最後價格資料
+[10:50:59.272] [Debug] 已更新 2630 資料 - 價格: 55.7, 買價: 55.6, 賣價: 55.7
+[10:50:59.272] [Info] 已初始化 2630 策略 - 開盤價: 54.6, 參考價: 54.7
+[10:50:59.482] [Debug] 請求 2375 的最後價格資料
+[10:50:59.575] [Debug] 收到 2375 的最後價格資料
+[10:50:59.576] [Debug] 已更新 2375 資料 - 價格: 80, 買價: 79.8, 賣價: 80
+[10:50:59.577] [Info] 已初始化 2375 策略 - 開盤價: 80, 參考價: 80.3
+[10:50:59.693] [Debug] 請求 6477 的最後價格資料
+[10:50:59.697] [Debug] 收到 6477 的最後價格資料
+[10:50:59.697] [Debug] 已更新 6477 資料 - 價格: 42.1, 買價: 42.1, 賣價: 42.15
+[10:50:59.697] [Info] 已初始化 6477 策略 - 開盤價: 42.2, 參考價: 42.1
+[10:50:59.903] [Debug] 請求 6148 的最後價格資料
+[10:50:59.907] [Debug] 收到 6148 的最後價格資料
+[10:50:59.907] [Debug] 已更新 6148 資料 - 價格: 46.65, 買價: 46.65, 賣價: 46.75
+[10:50:59.907] [Info] 已初始化 6148 策略 - 開盤價: 47.3, 參考價: 47.3
+[10:51:00.123] [Debug] 請求 3362 的最後價格資料
+[10:51:00.180] [Debug] 收到 3362 的最後價格資料
+[10:51:00.182] [Debug] 已更新 3362 資料 - 價格: 107.5, 買價: 107, 賣價: 108
+[10:51:00.183] [Info] 已初始化 3362 策略 - 開盤價: 105.5, 參考價: 105.5
+[10:51:00.331] [Debug] 請求 6217 的最後價格資料
+[10:51:00.334] [Debug] 收到 6217 的最後價格資料
+[10:51:00.334] [Debug] 已更新 6217 資料 - 價格: 45.5, 買價: 45.4, 賣價: 45.5
+[10:51:00.335] [Info] 已初始化 6217 策略 - 開盤價: 44.7, 參考價: 44.6
+[10:51:00.542] [Debug] 請求 3013 的最後價格資料
+[10:51:00.546] [Debug] 收到 3013 的最後價格資料
+[10:51:00.547] [Debug] 已更新 3013 資料 - 價格: 118, 買價: 118, 賣價: 118.5
+[10:51:00.548] [Info] 已初始化 3013 策略 - 開盤價: 119, 參考價: 118
+[10:51:00.754] [Debug] 請求 2402 的最後價格資料
+[10:51:00.758] [Debug] 收到 2402 的最後價格資料
+[10:51:00.758] [Debug] 已更新 2402 資料 - 價格: 52.6, 買價: 52.6, 賣價: 52.7
+[10:51:00.758] [Info] 已初始化 2402 策略 - 開盤價: 51.9, 參考價: 52
+[10:51:00.966] [Debug] 請求 1733 的最後價格資料
+[10:51:00.970] [Debug] 收到 1733 的最後價格資料
+[10:51:00.970] [Debug] 已更新 1733 資料 - 價格: 35.8, 買價: 35.8, 賣價: 35.95
+[10:51:00.970] [Info] 已初始化 1733 策略 - 開盤價: 36.7, 參考價: 36.25
+[10:51:01.179] [Debug] 請求 3163 的最後價格資料
+[10:51:01.182] [Debug] 收到 3163 的最後價格資料
+[10:51:01.182] [Debug] 已更新 3163 資料 - 價格: 229, 買價: 229, 賣價: 229.5
+[10:51:01.183] [Info] 已初始化 3163 策略 - 開盤價: 226, 參考價: 225
+[10:51:01.305] [Info] 策略信號: 8033 - OpenShort - 進場信號觸發 @ 151.00
+[10:51:01.305] [Info] 處理交易信號: 8033 OpenShort
+[10:51:01.391] [Debug] 請求 5251 的最後價格資料
+[10:51:01.395] [Debug] 收到 5251 的最後價格資料
+[10:51:01.395] [Debug] 已更新 5251 資料 - 價格: 44.75, 買價: 44.75, 賣價: 44.8
+[10:51:01.395] [Info] 已初始化 5251 策略 - 開盤價: 45.15, 參考價: 44.55
+[10:51:01.604] [Debug] 請求 6235 的最後價格資料
+[10:51:01.608] [Debug] 收到 6235 的最後價格資料
+[10:51:01.608] [Debug] 已更新 6235 資料 - 價格: 65, 買價: 64.9, 賣價: 65
+[10:51:01.608] [Info] 已初始化 6235 策略 - 開盤價: 64.2, 參考價: 64
+[10:51:01.818] [Debug] 請求 3257 的最後價格資料
+[10:51:01.823] [Debug] 收到 3257 的最後價格資料
+[10:51:01.824] [Debug] 已更新 3257 資料 - 價格: 68.1, 買價: 68, 賣價: 68.1
+[10:51:01.825] [Info] 已初始化 3257 策略 - 開盤價: 67.9, 參考價: 68.3
+[10:51:04.829] [Info] 策略信號: 3163 - OpenShort - 進場信號觸發 @ 229.50
+[10:51:04.830] [Info] 處理交易信號: 3163 OpenShort
+[10:51:04.996] [Info] 策略信號: 6217 - OpenShort - 進場信號觸發 @ 45.50
+[10:51:04.996] [Info] 處理交易信號: 6217 OpenShort
+[10:51:06.325] [Info] 策略信號: 2369 - OpenShort - 進場信號觸發 @ 19.40
+[10:51:06.326] [Info] 處理交易信號: 2369 OpenShort
+[10:51:15.064] [Info] 策略信號: 6591 - OpenShort - 進場信號觸發 @ 83.40
+[10:51:15.064] [Info] 處理交易信號: 6591 OpenShort
+[10:53:17.120] [Info] 策略信號: 3362 - OpenShort - 進場信號觸發 @ 108.00
+[10:53:17.121] [Info] 處理交易信號: 3362 OpenShort
+[10:53:26.951] [Info] 策略信號: 6235 - OpenShort - 進場信號觸發 @ 65.00
+[10:53:26.952] [Info] 處理交易信號: 6235 OpenShort
+[10:53:39.636] [Info] 策略信號: 8249 - OpenShort - 進場信號觸發 @ 58.50
+[10:53:39.636] [Info] 處理交易信號: 8249 OpenShort
+[10:56:16.988] [Info] 策略信號: 8222 - OpenShort - 進場信號觸發 @ 49.45
+[10:56:16.989] [Info] 處理交易信號: 8222 OpenShort
+[12:11:23.489] [Info] 配置載入完成 - Gateway: quoteapi.kgi.com.tw:443
+[12:11:23.509] [Info] 初始化 Gateway 連接模組 - quoteapi.kgi.com.tw:443
+[12:11:23.510] [Info] 自動交易系統啟動
+[12:11:23.510] [Info] 請先載入選股清單，再進行連線
+[12:11:28.555] [Info] 讀取選股檔案: short_predictions_20251001.csv
+[12:11:28.556] [Info] 從CSV載入 29 檔股票
+[12:11:28.556] [Info] 成功載入 29 檔股票的選股清單
+[12:11:28.557] [Info] 初始化選股清單顯示
+[12:11:28.606] [Info] 選股清單顯示初始化完成，共 29 檔股票
+[12:11:28.606] [Info] 未連線狀態，僅顯示基本股票清單，連線後將自動載入詳細資料
+[12:11:30.525] [Info] 正在連線至 KGI Server...
+[12:11:31.809] [Info] KGI Status: CONNECT_READY, Msg: ?????
+[12:11:31.814] [Info] KGI Status: SUBSCRIBE, Msg: UN00306
+[12:11:31.923] [Info] KGI Status: LOGIN_READY, Msg: ?餃??
+[12:11:31.926] [Info] 連線成功，開始載入選股資料
+[12:11:31.927] [Info] 載入股票基本資料和歷史數據
+[12:11:31.938] [Info] KGI Status: SUBSCRIBE, Msg: NoticeWebQ
+[12:11:32.050] [Info] KGI Status: SUBSCRIBE, Msg: TW.INFO
+[12:11:32.050] [Info] 正在下載上市商品檔...
+[12:11:32.054] [Info] 回補狀態: T30.xml - RS_BEGIN - 0
+[12:11:32.667] [Info] 回補狀態: T30.xml - RS_DONE - 33177
+[12:11:32.667] [Info] 正在下載上櫃商品檔...
+[12:11:32.668] [Info] 回補狀態: OT30.xml - RS_BEGIN - 0
+[12:11:32.903] [Info] 回補狀態: OT30.xml - RS_DONE - 12336
+[12:11:33.626] [Info] 啟動行情監控系統
+[12:11:33.633] [Info] 開始訂閱市場數據
+[12:11:33.633] [Info] 等待商品檔載入完成...
+[12:11:35.920] [Debug] 已載入 6558 - 興能高 參考價: 489000
+[12:11:35.927] [Debug] 已載入 2614 - 東　森 參考價: 221000
+[12:11:35.937] [Debug] 已載入 3645 - 達　邁 參考價: 689000
+[12:11:35.947] [Debug] 已載入 3691 - 碩　禾 參考價: 768000
+[12:11:35.954] [Debug] 已載入 8033 - 雷　虎 參考價: 1480000
+[12:11:35.961] [Debug] 已載入 4977 - 眾達-KY 參考價: 1215000
+[12:11:35.972] [Debug] 已載入 8038 - 長園科 參考價: 500000
+[12:11:35.984] [Debug] 已載入 6451 - 訊芯-KY 參考價: 1555000
+[12:11:35.994] [Debug] 已載入 6591 - 動力-KY 參考價: 818000
+[12:11:36.002] [Debug] 已載入 2369 - 菱　生 參考價: 190000
+[12:11:36.012] [Debug] 已載入 4971 - IET-KY 參考價: 1510000
+[12:11:36.020] [Debug] 已載入 8249 - 菱　光 參考價: 575000
+[12:11:36.029] [Debug] 已載入 4939 - 亞　電 參考價: 244500
+[12:11:36.039] [Debug] 已載入 6173 - 信昌電 參考價: 528000
+[12:11:36.047] [Debug] 已載入 6215 - 和　椿 參考價: 1245000
+[12:11:36.053] [Debug] 已載入 8222 - 寶　一 參考價: 484500
+[12:11:36.062] [Debug] 已載入 2630 - 亞航 參考價: 547000
+[12:11:36.071] [Debug] 已載入 2375 - 凱美 參考價: 803000
+[12:11:36.079] [Debug] 已載入 6477 - 安集 參考價: 421000
+[12:11:36.089] [Debug] 已載入 6148 - 驊宏資 參考價: 473000
+[12:11:36.098] [Debug] 已載入 3362 - 先進光 參考價: 1055000
+[12:11:36.106] [Debug] 已載入 6217 - 中探針 參考價: 446000
+[12:11:36.113] [Debug] 已載入 3013 - 晟銘電 參考價: 1180000
+[12:11:36.121] [Debug] 已載入 2402 - 毅　嘉 參考價: 520000
+[12:11:36.129] [Debug] 已載入 1733 - 五　鼎 參考價: 362500
+[12:11:36.138] [Debug] 已載入 3163 - 波若威 參考價: 2250000
+[12:11:36.151] [Debug] 已載入 5251 - 天鉞電 參考價: 445500
+[12:11:36.158] [Debug] 已載入 6235 - 華　孚 參考價: 640000
+[12:11:36.165] [Debug] 已載入 3257 - 虹冠電 參考價: 683000
+[12:11:36.166] [Info] 開始載入股票最後交易價格和五檔資料
+[12:11:36.166] [Debug] 請求 6558 的最後價格資料
+[12:11:36.173] [Debug] 收到 6558 的最後價格資料
+[12:11:36.174] [Debug] 已更新 6558 資料 - 價格: 48.1, 買價: 48.05, 賣價: 48.15
+[12:11:36.174] [Info] 已初始化 6558 策略 - 開盤價: 48.9, 參考價: 48.9
+[12:11:36.385] [Debug] 請求 2614 的最後價格資料
+[12:11:36.389] [Debug] 收到 2614 的最後價格資料
+[12:11:36.389] [Debug] 已更新 2614 資料 - 價格: 21.75, 買價: 21.75, 賣價: 21.8
+[12:11:36.389] [Info] 已初始化 2614 策略 - 開盤價: 22.25, 參考價: 22.1
+[12:11:36.597] [Debug] 請求 3645 的最後價格資料
+[12:11:36.600] [Debug] 收到 3645 的最後價格資料
+[12:11:36.600] [Debug] 已更新 3645 資料 - 價格: 68.5, 買價: 68.6, 賣價: 68.7
+[12:11:36.601] [Info] 已初始化 3645 策略 - 開盤價: 68.9, 參考價: 68.9
+[12:11:36.644] [Info] 準備訂閱股票清單: 6558|2614|3645|3691|8033|4977|8038|6451|6591|2369|4971|8249|4939|6173|6215|8222|2630|2375|6477|6148|3362|6217|3013|2402|1733|3163|5251|6235|3257
+[12:11:36.646] [Info] 成交明細訂閱成功
+[12:11:36.648] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6558
+[12:11:36.650] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2614
+[12:11:36.707] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3645
+[12:11:36.708] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3691
+[12:11:36.709] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8033
+[12:11:36.710] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4977
+[12:11:36.710] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8038
+[12:11:36.711] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6451
+[12:11:36.711] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6591
+[12:11:36.711] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2369
+[12:11:36.712] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4971
+[12:11:36.712] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8249
+[12:11:36.713] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4939
+[12:11:36.713] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6173
+[12:11:36.713] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6215
+[12:11:36.714] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8222
+[12:11:36.715] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2630
+[12:11:36.715] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2375
+[12:11:36.716] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6477
+[12:11:36.716] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6148
+[12:11:36.717] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3362
+[12:11:36.717] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6217
+[12:11:36.718] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3013
+[12:11:36.718] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2402
+[12:11:36.718] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.1733
+[12:11:36.718] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3163
+[12:11:36.719] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.5251
+[12:11:36.720] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6235
+[12:11:36.720] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3257
+[12:11:36.810] [Debug] 請求 3691 的最後價格資料
+[12:11:36.814] [Debug] 收到 3691 的最後價格資料
+[12:11:36.815] [Debug] 已更新 3691 資料 - 價格: 75.2, 買價: 75.1, 賣價: 75.6
+[12:11:36.815] [Info] 已初始化 3691 策略 - 開盤價: 77.6, 參考價: 76.8
+[12:11:37.024] [Debug] 請求 8033 的最後價格資料
+[12:11:37.027] [Debug] 收到 8033 的最後價格資料
+[12:11:37.028] [Debug] 已更新 8033 資料 - 價格: 151.5, 買價: 151.5, 賣價: 152
+[12:11:37.028] [Info] 已初始化 8033 策略 - 開盤價: 148.5, 參考價: 148
+[12:11:37.162] [Info] 五檔報價訂閱成功
+[12:11:37.163] [Info] 市場數據訂閱完成，共訂閱 29 檔股票
+[12:11:37.163] [Info] 行情監控系統啟動完成
+[12:11:37.164] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6558
+[12:11:37.167] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2614
+[12:11:37.209] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3645
+[12:11:37.210] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3691
+[12:11:37.211] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8033
+[12:11:37.211] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4977
+[12:11:37.211] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8038
+[12:11:37.211] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6451
+[12:11:37.211] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6591
+[12:11:37.211] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2369
+[12:11:37.212] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4971
+[12:11:37.212] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8249
+[12:11:37.212] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4939
+[12:11:37.213] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6173
+[12:11:37.213] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6215
+[12:11:37.213] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8222
+[12:11:37.213] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2630
+[12:11:37.214] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2375
+[12:11:37.214] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6477
+[12:11:37.214] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6148
+[12:11:37.214] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3362
+[12:11:37.215] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6217
+[12:11:37.215] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3013
+[12:11:37.215] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2402
+[12:11:37.215] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.1733
+[12:11:37.216] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3163
+[12:11:37.216] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.5251
+[12:11:37.216] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6235
+[12:11:37.216] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3257
+[12:11:37.237] [Debug] 請求 4977 的最後價格資料
+[12:11:37.257] [Debug] 收到 4977 的最後價格資料
+[12:11:37.257] [Debug] 已更新 4977 資料 - 價格: 120, 買價: 120, 賣價: 120.5
+[12:11:37.257] [Info] 已初始化 4977 策略 - 開盤價: 121, 參考價: 121.5
+[12:11:37.463] [Debug] 請求 8038 的最後價格資料
+[12:11:37.527] [Debug] 收到 8038 的最後價格資料
+[12:11:37.528] [Debug] 已更新 8038 資料 - 價格: 49.7, 買價: 49.7, 賣價: 49.9
+[12:11:37.528] [Info] 已初始化 8038 策略 - 開盤價: 50.3, 參考價: 50
+[12:11:37.681] [Debug] 請求 6451 的最後價格資料
+[12:11:37.684] [Debug] 收到 6451 的最後價格資料
+[12:11:37.685] [Debug] 已更新 6451 資料 - 價格: 152.5, 買價: 152.5, 賣價: 153.5
+[12:11:37.685] [Info] 已初始化 6451 策略 - 開盤價: 155.5, 參考價: 155.5
+[12:11:37.895] [Debug] 請求 6591 的最後價格資料
+[12:11:37.899] [Debug] 收到 6591 的最後價格資料
+[12:11:37.900] [Debug] 已更新 6591 資料 - 價格: 83.5, 買價: 83.4, 賣價: 83.6
+[12:11:37.900] [Info] 已初始化 6591 策略 - 開盤價: 82, 參考價: 81.8
+[12:11:38.108] [Debug] 請求 2369 的最後價格資料
+[12:11:38.156] [Debug] 收到 2369 的最後價格資料
+[12:11:38.156] [Debug] 已更新 2369 資料 - 價格: 19.2, 買價: 19.2, 賣價: 19.25
+[12:11:38.157] [Info] 已初始化 2369 策略 - 開盤價: 19.05, 參考價: 19
+[12:11:38.323] [Debug] 請求 4971 的最後價格資料
+[12:11:38.326] [Debug] 收到 4971 的最後價格資料
+[12:11:38.326] [Debug] 已更新 4971 資料 - 價格: 150.5, 買價: 150, 賣價: 150.5
+[12:11:38.326] [Info] 已初始化 4971 策略 - 開盤價: 151, 參考價: 151
+[12:11:38.537] [Debug] 請求 8249 的最後價格資料
+[12:11:38.540] [Debug] 收到 8249 的最後價格資料
+[12:11:38.541] [Debug] 已更新 8249 資料 - 價格: 58.2, 買價: 58.1, 賣價: 58.3
+[12:11:38.541] [Info] 已初始化 8249 策略 - 開盤價: 57.7, 參考價: 57.5
+[12:11:38.748] [Debug] 請求 4939 的最後價格資料
+[12:11:38.796] [Debug] 收到 4939 的最後價格資料
+[12:11:38.796] [Debug] 已更新 4939 資料 - 價格: 23.4, 買價: 23.4, 賣價: 23.5
+[12:11:38.797] [Info] 已初始化 4939 策略 - 開盤價: 26.25, 參考價: 24.45
+[12:11:38.965] [Debug] 請求 6173 的最後價格資料
+[12:11:38.968] [Debug] 收到 6173 的最後價格資料
+[12:11:38.968] [Debug] 已更新 6173 資料 - 價格: 53.3, 買價: 53.3, 賣價: 53.4
+[12:11:38.968] [Info] 已初始化 6173 策略 - 開盤價: 53, 參考價: 52.8
+[12:11:39.179] [Debug] 請求 6215 的最後價格資料
+[12:11:39.239] [Debug] 收到 6215 的最後價格資料
+[12:11:39.240] [Debug] 已更新 6215 資料 - 價格: 122.5, 買價: 122.5, 賣價: 123
+[12:11:39.240] [Info] 已初始化 6215 策略 - 開盤價: 123.5, 參考價: 124.5
+[12:11:39.389] [Debug] 請求 8222 的最後價格資料
+[12:11:39.392] [Debug] 收到 8222 的最後價格資料
+[12:11:39.393] [Debug] 已更新 8222 資料 - 價格: 49, 買價: 48.9, 賣價: 49
+[12:11:39.393] [Info] 已初始化 8222 策略 - 開盤價: 48.55, 參考價: 48.45
+[12:11:39.599] [Debug] 請求 2630 的最後價格資料
+[12:11:39.601] [Debug] 收到 2630 的最後價格資料
+[12:11:39.602] [Debug] 已更新 2630 資料 - 價格: 55.8, 買價: 55.7, 賣價: 55.8
+[12:11:39.602] [Info] 已初始化 2630 策略 - 開盤價: 54.6, 參考價: 54.7
+[12:11:39.814] [Debug] 請求 2375 的最後價格資料
+[12:11:39.818] [Debug] 收到 2375 的最後價格資料
+[12:11:39.818] [Debug] 已更新 2375 資料 - 價格: 79.4, 買價: 79.2, 賣價: 79.4
+[12:11:39.819] [Info] 已初始化 2375 策略 - 開盤價: 80, 參考價: 80.3
+[12:11:40.025] [Debug] 請求 6477 的最後價格資料
+[12:11:40.028] [Debug] 收到 6477 的最後價格資料
+[12:11:40.028] [Debug] 已更新 6477 資料 - 價格: 41.6, 買價: 41.55, 賣價: 41.6
+[12:11:40.028] [Info] 已初始化 6477 策略 - 開盤價: 42.2, 參考價: 42.1
+[12:11:40.241] [Debug] 請求 6148 的最後價格資料
+[12:11:40.279] [Debug] 收到 6148 的最後價格資料
+[12:11:40.280] [Debug] 已更新 6148 資料 - 價格: 46.65, 買價: 46.6, 賣價: 46.65
+[12:11:40.280] [Info] 已初始化 6148 策略 - 開盤價: 47.3, 參考價: 47.3
+[12:11:40.449] [Debug] 請求 3362 的最後價格資料
+[12:11:40.451] [Debug] 收到 3362 的最後價格資料
+[12:11:40.452] [Debug] 已更新 3362 資料 - 價格: 107, 買價: 107, 賣價: 107.5
+[12:11:40.452] [Info] 已初始化 3362 策略 - 開盤價: 105.5, 參考價: 105.5
+[12:11:40.662] [Debug] 請求 6217 的最後價格資料
+[12:11:40.665] [Debug] 收到 6217 的最後價格資料
+[12:11:40.666] [Debug] 已更新 6217 資料 - 價格: 45, 買價: 44.95, 賣價: 45
+[12:11:40.666] [Info] 已初始化 6217 策略 - 開盤價: 44.7, 參考價: 44.6
+[12:11:40.875] [Debug] 請求 3013 的最後價格資料
+[12:11:40.907] [Debug] 收到 3013 的最後價格資料
+[12:11:40.907] [Debug] 已更新 3013 資料 - 價格: 117, 買價: 117, 賣價: 117.5
+[12:11:40.908] [Info] 已初始化 3013 策略 - 開盤價: 119, 參考價: 118
+[12:11:41.088] [Debug] 請求 2402 的最後價格資料
+[12:11:41.091] [Debug] 收到 2402 的最後價格資料
+[12:11:41.091] [Debug] 已更新 2402 資料 - 價格: 52.6, 買價: 52.5, 賣價: 52.6
+[12:11:41.092] [Info] 已初始化 2402 策略 - 開盤價: 51.9, 參考價: 52
+[12:11:41.302] [Debug] 請求 1733 的最後價格資料
+[12:11:41.309] [Debug] 收到 1733 的最後價格資料
+[12:11:41.310] [Debug] 已更新 1733 資料 - 價格: 35.5, 買價: 35.5, 賣價: 35.6
+[12:11:41.310] [Info] 已初始化 1733 策略 - 開盤價: 36.7, 參考價: 36.25
+[12:11:41.513] [Debug] 請求 3163 的最後價格資料
+[12:11:41.515] [Debug] 收到 3163 的最後價格資料
+[12:11:41.516] [Debug] 已更新 3163 資料 - 價格: 228, 買價: 227.5, 賣價: 228
+[12:11:41.516] [Info] 已初始化 3163 策略 - 開盤價: 226, 參考價: 225
+[12:11:41.884] [Debug] 請求 5251 的最後價格資料
+[12:11:41.905] [Debug] 收到 5251 的最後價格資料
+[12:11:41.905] [Debug] 已更新 5251 資料 - 價格: 44.8, 買價: 44.65, 賣價: 44.8
+[12:11:41.906] [Info] 已初始化 5251 策略 - 開盤價: 45.15, 參考價: 44.55
+[12:11:42.098] [Debug] 請求 6235 的最後價格資料
+[12:11:42.146] [Debug] 收到 6235 的最後價格資料
+[12:11:42.147] [Debug] 已更新 6235 資料 - 價格: 64.2, 買價: 64.1, 賣價: 64.4
+[12:11:42.147] [Info] 已初始化 6235 策略 - 開盤價: 64.2, 參考價: 64
+[12:11:42.312] [Debug] 請求 3257 的最後價格資料
+[12:11:42.317] [Debug] 收到 3257 的最後價格資料
+[12:11:42.318] [Debug] 已更新 3257 資料 - 價格: 67.8, 買價: 67.8, 賣價: 67.9
+[12:11:42.318] [Info] 已初始化 3257 策略 - 開盤價: 67.9, 參考價: 68.3
+[12:11:45.100] [Info] 交易策略已啟動
+[12:11:45.740] [Info] 策略信號: 6173 - OpenShort - 強制激進進場 @ 53.51
+[12:11:45.744] [Info] 處理交易信號: 6173 OpenShort
+[12:11:46.801] [Info] 策略信號: 8033 - OpenShort - 強制激進進場 @ 152.30
+[12:11:46.802] [Info] 處理交易信號: 8033 OpenShort
+[12:11:47.620] [Info] 策略信號: 3691 - OpenShort - 強制激進進場 @ 75.35
+[12:11:47.621] [Info] 處理交易信號: 3691 OpenShort
+[12:11:48.872] [Info] 策略信號: 3163 - OpenShort - 強制激進進場 @ 228.46
+[12:11:48.873] [Info] 處理交易信號: 3163 OpenShort
+[12:11:49.899] [Info] 策略信號: 6217 - OpenShort - 強制激進進場 @ 45.14
+[12:11:49.901] [Info] 處理交易信號: 6217 OpenShort
+[12:11:56.696] [Info] 策略信號: 8222 - OpenShort - 強制激進進場 @ 49.10
+[12:11:56.697] [Info] 處理交易信號: 8222 OpenShort
+[12:11:59.671] [Info] 策略信號: 2369 - OpenShort - 強制激進進場 @ 19.29
+[12:11:59.672] [Info] 處理交易信號: 2369 OpenShort
+[12:12:08.721] [Info] 策略信號: 3645 - OpenShort - 強制激進進場 @ 68.84
+[12:12:08.722] [Info] 處理交易信號: 3645 OpenShort
+[12:12:14.644] [Info] 策略信號: 6235 - OpenShort - 強制激進進場 @ 64.53
+[12:12:14.645] [Info] 處理交易信號: 6235 OpenShort
+[12:12:58.768] [Info] 策略信號: 6591 - OpenShort - 強制激進進場 @ 83.77
+[12:12:58.769] [Info] 處理交易信號: 6591 OpenShort
+[12:13:01.042] [Info] 策略信號: 6451 - OpenShort - 強制激進進場 @ 153.31
+[12:13:01.043] [Info] 處理交易信號: 6451 OpenShort
+[12:13:05.806] [Info] 策略信號: 4971 - OpenShort - 強制激進進場 @ 150.80
+[12:13:05.808] [Info] 處理交易信號: 4971 OpenShort
+[12:13:24.714] [Info] 策略信號: 6148 - OpenShort - 強制激進進場 @ 46.74
+[12:13:24.715] [Info] 處理交易信號: 6148 OpenShort
+[12:13:35.558] [Info] 策略信號: 4939 - OpenShort - 強制激進進場 @ 23.55
+[12:13:35.561] [Info] 處理交易信號: 4939 OpenShort
+[12:13:42.559] [Info] 策略信號: 6477 - OpenShort - 強制激進進場 @ 41.68
+[12:13:42.560] [Info] 處理交易信號: 6477 OpenShort
+[12:13:45.587] [Info] 策略信號: 1733 - OpenShort - 強制激進進場 @ 35.67
+[12:13:45.587] [Info] 處理交易信號: 1733 OpenShort
+[12:14:25.975] [Info] 策略信號: 6558 - OpenShort - 強制激進進場 @ 48.25
+[12:14:25.979] [Info] 處理交易信號: 6558 OpenShort
+[12:14:58.101] [Info] 策略信號: 3013 - OpenShort - 強制激進進場 @ 117.74
+[12:14:58.103] [Info] 處理交易信號: 3013 OpenShort
+[12:15:52.322] [Info] 策略信號: 8038 - OpenShort - 強制激進進場 @ 49.80
+[12:15:52.329] [Info] 處理交易信號: 8038 OpenShort
+[12:16:16.987] [Info] 策略信號: 2614 - OpenShort - 強制激進進場 @ 21.84
+[12:16:16.989] [Info] 處理交易信號: 2614 OpenShort
+[12:16:43.638] [Info] 策略信號: 3362 - OpenShort - 強制激進進場 @ 107.72
+[12:16:43.640] [Info] 處理交易信號: 3362 OpenShort
+[12:17:55.085] [Info] 策略信號: 8249 - OpenShort - 強制激進進場 @ 58.32
+[12:17:55.087] [Info] 處理交易信號: 8249 OpenShort
+[12:31:17.434] [Info] 配置載入完成 - Gateway: quoteapi.kgi.com.tw:443
+[12:31:17.452] [Info] 初始化 Gateway 連接模組 - quoteapi.kgi.com.tw:443
+[12:31:17.454] [Info] 自動交易系統啟動
+[12:31:17.454] [Info] 請先載入選股清單，再進行連線
+[12:31:20.749] [Info] 讀取選股檔案: short_predictions_20251001.csv
+[12:31:20.750] [Info] 從CSV載入 29 檔股票
+[12:31:20.750] [Info] 成功載入 29 檔股票的選股清單
+[12:31:20.751] [Info] 初始化選股清單顯示
+[12:31:20.771] [Info] 選股清單顯示初始化完成，共 29 檔股票
+[12:31:20.772] [Info] 未連線狀態，僅顯示基本股票清單，連線後將自動載入詳細資料
+[12:31:22.469] [Info] 正在連線至 KGI Server...
+[12:31:24.477] [Info] KGI Status: CONNECT_READY, Msg: ?????
+[12:31:24.482] [Info] KGI Status: SUBSCRIBE, Msg: UN00309
+[12:31:24.590] [Info] KGI Status: LOGIN_READY, Msg: ?餃??
+[12:31:24.595] [Info] 連線成功，開始載入選股資料
+[12:31:24.596] [Info] 載入股票基本資料和歷史數據
+[12:31:24.610] [Info] KGI Status: SUBSCRIBE, Msg: NoticeWebQ
+[12:31:24.724] [Info] 正在下載上市商品檔...
+[12:31:24.724] [Info] KGI Status: SUBSCRIBE, Msg: TW.INFO
+[12:31:24.729] [Info] 回補狀態: T30.xml - RS_BEGIN - 0
+[12:31:25.449] [Info] 回補狀態: T30.xml - RS_DONE - 33177
+[12:31:25.450] [Info] 正在下載上櫃商品檔...
+[12:31:25.450] [Info] 回補狀態: OT30.xml - RS_BEGIN - 0
+[12:31:25.679] [Info] 回補狀態: OT30.xml - RS_DONE - 12336
+[12:31:26.512] [Info] 啟動行情監控系統
+[12:31:26.518] [Info] 開始訂閱市場數據
+[12:31:26.518] [Info] 等待商品檔載入完成...
+[12:31:27.341] [Info] 交易策略已啟動
+[12:31:28.700] [Debug] 已載入 6558 - 興能高 參考價: 489000
+[12:31:28.709] [Debug] 已載入 2614 - 東　森 參考價: 221000
+[12:31:28.717] [Debug] 已載入 3645 - 達　邁 參考價: 689000
+[12:31:28.731] [Debug] 已載入 3691 - 碩　禾 參考價: 768000
+[12:31:28.739] [Debug] 已載入 8033 - 雷　虎 參考價: 1480000
+[12:31:28.748] [Debug] 已載入 4977 - 眾達-KY 參考價: 1215000
+[12:31:28.760] [Debug] 已載入 8038 - 長園科 參考價: 500000
+[12:31:28.768] [Debug] 已載入 6451 - 訊芯-KY 參考價: 1555000
+[12:31:28.776] [Debug] 已載入 6591 - 動力-KY 參考價: 818000
+[12:31:28.784] [Debug] 已載入 2369 - 菱　生 參考價: 190000
+[12:31:28.797] [Debug] 已載入 4971 - IET-KY 參考價: 1510000
+[12:31:28.805] [Debug] 已載入 8249 - 菱　光 參考價: 575000
+[12:31:28.815] [Debug] 已載入 4939 - 亞　電 參考價: 244500
+[12:31:28.824] [Debug] 已載入 6173 - 信昌電 參考價: 528000
+[12:31:28.832] [Debug] 已載入 6215 - 和　椿 參考價: 1245000
+[12:31:28.839] [Debug] 已載入 8222 - 寶　一 參考價: 484500
+[12:31:28.847] [Debug] 已載入 2630 - 亞航 參考價: 547000
+[12:31:28.854] [Debug] 已載入 2375 - 凱美 參考價: 803000
+[12:31:28.862] [Debug] 已載入 6477 - 安集 參考價: 421000
+[12:31:28.871] [Debug] 已載入 6148 - 驊宏資 參考價: 473000
+[12:31:28.881] [Debug] 已載入 3362 - 先進光 參考價: 1055000
+[12:31:28.890] [Debug] 已載入 6217 - 中探針 參考價: 446000
+[12:31:28.897] [Debug] 已載入 3013 - 晟銘電 參考價: 1180000
+[12:31:28.904] [Debug] 已載入 2402 - 毅　嘉 參考價: 520000
+[12:31:28.911] [Debug] 已載入 1733 - 五　鼎 參考價: 362500
+[12:31:28.921] [Debug] 已載入 3163 - 波若威 參考價: 2250000
+[12:31:28.931] [Debug] 已載入 5251 - 天鉞電 參考價: 445500
+[12:31:28.938] [Debug] 已載入 6235 - 華　孚 參考價: 640000
+[12:31:28.945] [Debug] 已載入 3257 - 虹冠電 參考價: 683000
+[12:31:28.946] [Info] 開始載入股票最後交易價格和五檔資料
+[12:31:28.947] [Debug] 請求 6558 的最後價格資料
+[12:31:28.954] [Debug] 收到 6558 的最後價格資料
+[12:31:28.955] [Debug] 已更新 6558 資料 - 價格: 48, 買價: 47.95, 賣價: 48
+[12:31:28.956] [Info] 已初始化 6558 策略 - 開盤價: 48.9, 參考價: 48.9
+[12:31:29.162] [Debug] 請求 2614 的最後價格資料
+[12:31:29.165] [Debug] 收到 2614 的最後價格資料
+[12:31:29.166] [Debug] 已更新 2614 資料 - 價格: 21.9, 買價: 21.8, 賣價: 21.9
+[12:31:29.166] [Info] 已初始化 2614 策略 - 開盤價: 22.25, 參考價: 22.1
+[12:31:29.373] [Debug] 請求 3645 的最後價格資料
+[12:31:29.376] [Debug] 收到 3645 的最後價格資料
+[12:31:29.377] [Debug] 已更新 3645 資料 - 價格: 68.5, 買價: 68.4, 賣價: 68.5
+[12:31:29.377] [Info] 已初始化 3645 策略 - 開盤價: 68.9, 參考價: 68.9
+[12:31:29.538] [Info] 準備訂閱股票清單: 6558|2614|3645|3691|8033|4977|8038|6451|6591|2369|4971|8249|4939|6173|6215|8222|2630|2375|6477|6148|3362|6217|3013|2402|1733|3163|5251|6235|3257
+[12:31:29.541] [Info] 成交明細訂閱成功
+[12:31:29.543] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6558
+[12:31:29.545] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2614
+[12:31:29.584] [Debug] 請求 3691 的最後價格資料
+[12:31:29.587] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3645
+[12:31:29.588] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3691
+[12:31:29.588] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8033
+[12:31:29.589] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4977
+[12:31:29.590] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8038
+[12:31:29.591] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6451
+[12:31:29.592] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6591
+[12:31:29.592] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2369
+[12:31:29.593] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4971
+[12:31:29.594] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8249
+[12:31:29.594] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4939
+[12:31:29.595] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6173
+[12:31:29.596] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6215
+[12:31:29.596] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8222
+[12:31:29.597] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2630
+[12:31:29.598] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2375
+[12:31:29.599] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6477
+[12:31:29.600] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6148
+[12:31:29.601] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3362
+[12:31:29.601] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6217
+[12:31:29.602] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3013
+[12:31:29.603] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2402
+[12:31:29.603] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.1733
+[12:31:29.603] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3163
+[12:31:29.604] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.5251
+[12:31:29.604] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6235
+[12:31:29.605] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3257
+[12:31:29.632] [Debug] 收到 3691 的最後價格資料
+[12:31:29.632] [Debug] 已更新 3691 資料 - 價格: 75.6, 買價: 75.2, 賣價: 75.7
+[12:31:29.633] [Info] 已初始化 3691 策略 - 開盤價: 77.6, 參考價: 76.8
+[12:31:29.796] [Debug] 請求 8033 的最後價格資料
+[12:31:29.799] [Debug] 收到 8033 的最後價格資料
+[12:31:29.800] [Debug] 已更新 8033 資料 - 價格: 151, 買價: 151, 賣價: 151.5
+[12:31:29.800] [Info] 已初始化 8033 策略 - 開盤價: 148.5, 參考價: 148
+[12:31:30.008] [Debug] 請求 4977 的最後價格資料
+[12:31:30.011] [Debug] 收到 4977 的最後價格資料
+[12:31:30.012] [Debug] 已更新 4977 資料 - 價格: 119.5, 買價: 119.5, 賣價: 120
+[12:31:30.012] [Info] 已初始化 4977 策略 - 開盤價: 121, 參考價: 121.5
+[12:31:30.055] [Info] 五檔報價訂閱成功
+[12:31:30.056] [Info] 市場數據訂閱完成，共訂閱 29 檔股票
+[12:31:30.073] [Info] 行情監控系統啟動完成
+[12:31:30.074] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6558
+[12:31:30.074] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2614
+[12:31:30.106] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3645
+[12:31:30.106] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3691
+[12:31:30.107] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8033
+[12:31:30.108] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4977
+[12:31:30.109] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8038
+[12:31:30.109] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6451
+[12:31:30.109] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6591
+[12:31:30.110] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2369
+[12:31:30.141] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4971
+[12:31:30.142] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8249
+[12:31:30.144] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4939
+[12:31:30.146] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6173
+[12:31:30.147] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6215
+[12:31:30.149] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8222
+[12:31:30.150] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2630
+[12:31:30.150] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2375
+[12:31:30.150] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6477
+[12:31:30.151] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6148
+[12:31:30.151] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3362
+[12:31:30.151] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6217
+[12:31:30.152] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3013
+[12:31:30.152] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2402
+[12:31:30.152] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.1733
+[12:31:30.153] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3163
+[12:31:30.153] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.5251
+[12:31:30.153] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6235
+[12:31:30.153] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3257
+[12:31:30.222] [Debug] 請求 8038 的最後價格資料
+[12:31:30.225] [Debug] 收到 8038 的最後價格資料
+[12:31:30.226] [Debug] 已更新 8038 資料 - 價格: 49.7, 買價: 49.25, 賣價: 49.5
+[12:31:30.226] [Info] 已初始化 8038 策略 - 開盤價: 50.3, 參考價: 50
+[12:31:30.434] [Debug] 請求 6451 的最後價格資料
+[12:31:30.438] [Debug] 收到 6451 的最後價格資料
+[12:31:30.438] [Debug] 已更新 6451 資料 - 價格: 152, 買價: 152, 賣價: 152.5
+[12:31:30.438] [Info] 已初始化 6451 策略 - 開盤價: 155.5, 參考價: 155.5
+[12:31:30.647] [Debug] 請求 6591 的最後價格資料
+[12:31:30.650] [Debug] 收到 6591 的最後價格資料
+[12:31:30.651] [Debug] 已更新 6591 資料 - 價格: 83.5, 買價: 83.2, 賣價: 83.4
+[12:31:30.651] [Info] 已初始化 6591 策略 - 開盤價: 82, 參考價: 81.8
+[12:31:31.086] [Debug] 請求 2369 的最後價格資料
+[12:31:31.097] [Debug] 收到 2369 的最後價格資料
+[12:31:31.097] [Debug] 已更新 2369 資料 - 價格: 19.15, 買價: 19.15, 賣價: 19.2
+[12:31:31.097] [Info] 已初始化 2369 策略 - 開盤價: 19.05, 參考價: 19
+[12:31:31.298] [Debug] 請求 4971 的最後價格資料
+[12:31:31.303] [Debug] 收到 4971 的最後價格資料
+[12:31:31.303] [Debug] 已更新 4971 資料 - 價格: 150.5, 買價: 150, 賣價: 150.5
+[12:31:31.303] [Info] 已初始化 4971 策略 - 開盤價: 151, 參考價: 151
+[12:31:31.511] [Debug] 請求 8249 的最後價格資料
+[12:31:31.514] [Debug] 收到 8249 的最後價格資料
+[12:31:31.515] [Debug] 已更新 8249 資料 - 價格: 58.2, 買價: 58.1, 賣價: 58.2
+[12:31:31.515] [Info] 已初始化 8249 策略 - 開盤價: 57.7, 參考價: 57.5
+[12:31:31.572] [Info] 策略信號: 8038 - OpenShort - 強制激進進場 @ 49.60
+[12:31:31.577] [Info] 處理交易信號: 8038 OpenShort
+[12:31:31.725] [Debug] 請求 4939 的最後價格資料
+[12:31:31.730] [Debug] 收到 4939 的最後價格資料
+[12:31:31.730] [Debug] 已更新 4939 資料 - 價格: 23.35, 買價: 23.35, 賣價: 23.4
+[12:31:31.730] [Info] 已初始化 4939 策略 - 開盤價: 26.25, 參考價: 24.45
+[12:31:31.859] [Info] 策略信號: 8033 - OpenShort - 強制激進進場 @ 151.80
+[12:31:31.860] [Info] 處理交易信號: 8033 OpenShort
+[12:31:31.927] [Info] 策略信號: 2369 - OpenShort - 強制激進進場 @ 19.24
+[12:31:31.927] [Info] 處理交易信號: 2369 OpenShort
+[12:31:31.941] [Debug] 請求 6173 的最後價格資料
+[12:31:31.945] [Debug] 收到 6173 的最後價格資料
+[12:31:31.945] [Debug] 已更新 6173 資料 - 價格: 52.7, 買價: 52.6, 賣價: 52.8
+[12:31:31.945] [Info] 已初始化 6173 策略 - 開盤價: 53, 參考價: 52.8
+[12:31:32.152] [Debug] 請求 6215 的最後價格資料
+[12:31:32.155] [Debug] 收到 6215 的最後價格資料
+[12:31:32.155] [Debug] 已更新 6215 資料 - 價格: 122, 買價: 122, 賣價: 122.5
+[12:31:32.155] [Info] 已初始化 6215 策略 - 開盤價: 123.5, 參考價: 124.5
+[12:31:32.365] [Debug] 請求 8222 的最後價格資料
+[12:31:32.411] [Debug] 收到 8222 的最後價格資料
+[12:31:32.412] [Debug] 已更新 8222 資料 - 價格: 48.85, 買價: 48.85, 賣價: 48.95
+[12:31:32.412] [Info] 已初始化 8222 策略 - 開盤價: 48.55, 參考價: 48.45
+[12:31:32.580] [Debug] 請求 2630 的最後價格資料
+[12:31:32.583] [Debug] 收到 2630 的最後價格資料
+[12:31:32.584] [Debug] 已更新 2630 資料 - 價格: 55.5, 買價: 55.5, 賣價: 55.6
+[12:31:32.584] [Info] 已初始化 2630 策略 - 開盤價: 54.6, 參考價: 54.7
+[12:31:32.796] [Debug] 請求 2375 的最後價格資料
+[12:31:32.799] [Debug] 收到 2375 的最後價格資料
+[12:31:32.800] [Debug] 已更新 2375 資料 - 價格: 79, 買價: 78.9, 賣價: 79
+[12:31:32.800] [Info] 已初始化 2375 策略 - 開盤價: 80, 參考價: 80.3
+[12:31:33.008] [Debug] 請求 6477 的最後價格資料
+[12:31:33.012] [Debug] 收到 6477 的最後價格資料
+[12:31:33.012] [Debug] 已更新 6477 資料 - 價格: 41.5, 買價: 41.45, 賣價: 41.5
+[12:31:33.013] [Info] 已初始化 6477 策略 - 開盤價: 42.2, 參考價: 42.1
+[12:31:33.219] [Debug] 請求 6148 的最後價格資料
+[12:31:33.222] [Debug] 收到 6148 的最後價格資料
+[12:31:33.223] [Debug] 已更新 6148 資料 - 價格: 46.65, 買價: 46.65, 賣價: 46.7
+[12:31:33.223] [Info] 已初始化 6148 策略 - 開盤價: 47.3, 參考價: 47.3
+[12:31:33.431] [Debug] 請求 3362 的最後價格資料
+[12:31:33.434] [Debug] 收到 3362 的最後價格資料
+[12:31:33.435] [Debug] 已更新 3362 資料 - 價格: 107, 買價: 107, 賣價: 107.5
+[12:31:33.435] [Info] 已初始化 3362 策略 - 開盤價: 105.5, 參考價: 105.5
+[12:31:33.644] [Debug] 請求 6217 的最後價格資料
+[12:31:33.648] [Debug] 收到 6217 的最後價格資料
+[12:31:33.648] [Debug] 已更新 6217 資料 - 價格: 45.05, 買價: 45, 賣價: 45.1
+[12:31:33.649] [Info] 已初始化 6217 策略 - 開盤價: 44.7, 參考價: 44.6
+[12:31:33.857] [Debug] 請求 3013 的最後價格資料
+[12:31:33.861] [Debug] 收到 3013 的最後價格資料
+[12:31:33.861] [Debug] 已更新 3013 資料 - 價格: 117, 買價: 117, 賣價: 117.5
+[12:31:33.861] [Info] 已初始化 3013 策略 - 開盤價: 119, 參考價: 118
+[12:31:34.071] [Debug] 請求 2402 的最後價格資料
+[12:31:34.074] [Debug] 收到 2402 的最後價格資料
+[12:31:34.075] [Debug] 已更新 2402 資料 - 價格: 52.5, 買價: 52.5, 賣價: 52.7
+[12:31:34.075] [Info] 已初始化 2402 策略 - 開盤價: 51.9, 參考價: 52
+[12:31:34.277] [Debug] 請求 1733 的最後價格資料
+[12:31:34.335] [Debug] 收到 1733 的最後價格資料
+[12:31:34.336] [Debug] 已更新 1733 資料 - 價格: 35.5, 買價: 35.4, 賣價: 35.6
+[12:31:34.336] [Info] 已初始化 1733 策略 - 開盤價: 36.7, 參考價: 36.25
+[12:31:34.488] [Debug] 請求 3163 的最後價格資料
+[12:31:34.491] [Debug] 收到 3163 的最後價格資料
+[12:31:34.491] [Debug] 已更新 3163 資料 - 價格: 226.5, 買價: 226.5, 賣價: 227
+[12:31:34.491] [Info] 已初始化 3163 策略 - 開盤價: 226, 參考價: 225
+[12:31:34.702] [Debug] 請求 5251 的最後價格資料
+[12:31:34.705] [Debug] 收到 5251 的最後價格資料
+[12:31:34.705] [Debug] 已更新 5251 資料 - 價格: 44.6, 買價: 44.6, 賣價: 44.75
+[12:31:34.705] [Info] 已初始化 5251 策略 - 開盤價: 45.15, 參考價: 44.55
+[12:31:34.916] [Debug] 請求 6235 的最後價格資料
+[12:31:34.919] [Debug] 收到 6235 的最後價格資料
+[12:31:34.919] [Debug] 已更新 6235 資料 - 價格: 64.2, 買價: 64.1, 賣價: 64.2
+[12:31:34.919] [Info] 已初始化 6235 策略 - 開盤價: 64.2, 參考價: 64
+[12:31:35.132] [Debug] 請求 3257 的最後價格資料
+[12:31:35.135] [Debug] 收到 3257 的最後價格資料
+[12:31:35.136] [Debug] 已更新 3257 資料 - 價格: 67.6, 買價: 67.6, 賣價: 67.8
+[12:31:35.136] [Info] 已初始化 3257 策略 - 開盤價: 67.9, 參考價: 68.3
+[12:31:38.719] [Info] 策略信號: 4939 - OpenShort - 強制激進進場 @ 23.45
+[12:31:38.720] [Info] 處理交易信號: 4939 OpenShort
+[12:31:40.361] [Info] 策略信號: 6477 - OpenShort - 強制激進進場 @ 41.58
+[12:31:40.362] [Info] 處理交易信號: 6477 OpenShort
+[12:31:40.872] [Info] 策略信號: 3163 - OpenShort - 強制激進進場 @ 227.45
+[12:31:40.874] [Info] 處理交易信號: 3163 OpenShort
+[12:31:44.739] [Info] 策略信號: 6173 - OpenShort - 強制激進進場 @ 52.91
+[12:31:44.741] [Info] 處理交易信號: 6173 OpenShort
+[12:31:50.431] [Info] 策略信號: 6217 - OpenShort - 強制激進進場 @ 45.19
+[12:31:50.438] [Info] 處理交易信號: 6217 OpenShort
+[12:31:56.691] [Info] 策略信號: 6558 - OpenShort - 強制激進進場 @ 48.10
+[12:31:56.692] [Info] 處理交易信號: 6558 OpenShort
+[12:31:58.838] [Info] 策略信號: 3362 - OpenShort - 強制激進進場 @ 107.72
+[12:31:58.839] [Info] 處理交易信號: 3362 OpenShort
+[12:31:59.554] [Info] 策略信號: 3645 - OpenShort - 強制激進進場 @ 68.64
+[12:31:59.555] [Info] 處理交易信號: 3645 OpenShort
+[12:32:06.439] [Info] 策略信號: 6591 - OpenShort - 強制激進進場 @ 83.57
+[12:32:06.441] [Info] 處理交易信號: 6591 OpenShort
+[12:32:31.821] [Info] 策略信號: 1733 - OpenShort - 強制激進進場 @ 35.57
+[12:32:31.823] [Info] 處理交易信號: 1733 OpenShort
+[12:32:33.182] [Info] 策略信號: 8249 - OpenShort - 強制激進進場 @ 58.32
+[12:32:33.184] [Info] 處理交易信號: 8249 OpenShort
+[12:32:36.170] [Info] 策略信號: 6148 - OpenShort - 強制激進進場 @ 46.79
+[12:32:36.171] [Info] 處理交易信號: 6148 OpenShort
+[12:32:47.046] [Info] 策略信號: 8222 - OpenShort - 強制激進進場 @ 49.05
+[12:32:47.049] [Info] 處理交易信號: 8222 OpenShort
+[12:32:47.860] [Info] 策略信號: 6235 - OpenShort - 強制激進進場 @ 64.33
+[12:32:47.866] [Info] 處理交易信號: 6235 OpenShort
+[12:33:14.952] [Info] 策略信號: 6451 - OpenShort - 強制激進進場 @ 153.31
+[12:33:14.952] [Info] 處理交易信號: 6451 OpenShort
+[12:33:48.917] [Info] 策略信號: 3013 - OpenShort - 強制激進進場 @ 117.74
+[12:33:48.920] [Info] 處理交易信號: 3013 OpenShort
+[12:34:15.191] [Info] 策略信號: 5251 - OpenShort - 強制激進進場 @ 44.84
+[12:34:15.193] [Info] 處理交易信號: 5251 OpenShort
+[12:36:48.120] [Info] 策略信號: 2614 - OpenShort - 強制激進進場 @ 21.94
+[12:36:48.122] [Info] 處理交易信號: 2614 OpenShort
+[12:39:49.743] [Info] 配置載入完成 - Gateway: quoteapi.kgi.com.tw:443
+[12:39:49.767] [Info] 初始化 Gateway 連接模組 - quoteapi.kgi.com.tw:443
+[12:39:49.768] [Info] 自動交易系統啟動
+[12:39:49.768] [Info] 請先載入選股清單，再進行連線
+[12:39:53.076] [Info] 讀取選股檔案: short_predictions_20251001.csv
+[12:39:53.077] [Info] 從CSV載入 29 檔股票
+[12:39:53.078] [Info] 成功載入 29 檔股票的選股清單
+[12:39:53.079] [Info] 初始化選股清單顯示
+[12:39:53.112] [Info] 選股清單顯示初始化完成，共 29 檔股票
+[12:39:53.113] [Info] 未連線狀態，僅顯示基本股票清單，連線後將自動載入詳細資料
+[12:39:54.700] [Info] 正在連線至 KGI Server...
+[12:39:54.941] [Info] KGI Status: CONNECT_READY, Msg: ?????
+[12:39:54.974] [Info] KGI Status: SUBSCRIBE, Msg: UN00310
+[12:39:55.032] [Info] KGI Status: LOGIN_READY, Msg: ?餃??
+[12:39:55.036] [Info] 連線成功，開始載入選股資料
+[12:39:55.037] [Info] 載入股票基本資料和歷史數據
+[12:39:55.051] [Info] KGI Status: SUBSCRIBE, Msg: NoticeWebQ
+[12:39:55.053] [Info] KGI Status: SUBSCRIBE, Msg: TW.INFO
+[12:39:55.054] [Info] 正在下載上市商品檔...
+[12:39:55.175] [Info] 回補狀態: T30.xml - RS_BEGIN - 0
+[12:39:55.727] [Info] 回補狀態: T30.xml - RS_DONE - 33177
+[12:39:55.727] [Info] 正在下載上櫃商品檔...
+[12:39:55.728] [Info] 回補狀態: OT30.xml - RS_BEGIN - 0
+[12:39:55.915] [Info] 回補狀態: OT30.xml - RS_DONE - 12336
+[12:39:56.713] [Info] 啟動行情監控系統
+[12:39:56.722] [Info] 開始訂閱市場數據
+[12:39:56.722] [Info] 等待商品檔載入完成...
+[12:39:58.929] [Debug] 已載入 6558 - 興能高 參考價: 489000
+[12:39:58.937] [Debug] 已載入 2614 - 東　森 參考價: 221000
+[12:39:58.943] [Debug] 已載入 3645 - 達　邁 參考價: 689000
+[12:39:58.952] [Debug] 已載入 3691 - 碩　禾 參考價: 768000
+[12:39:58.959] [Debug] 已載入 8033 - 雷　虎 參考價: 1480000
+[12:39:58.966] [Debug] 已載入 4977 - 眾達-KY 參考價: 1215000
+[12:39:58.975] [Debug] 已載入 8038 - 長園科 參考價: 500000
+[12:39:58.982] [Debug] 已載入 6451 - 訊芯-KY 參考價: 1555000
+[12:39:58.988] [Debug] 已載入 6591 - 動力-KY 參考價: 818000
+[12:39:58.995] [Debug] 已載入 2369 - 菱　生 參考價: 190000
+[12:39:59.005] [Debug] 已載入 4971 - IET-KY 參考價: 1510000
+[12:39:59.012] [Debug] 已載入 8249 - 菱　光 參考價: 575000
+[12:39:59.021] [Debug] 已載入 4939 - 亞　電 參考價: 244500
+[12:39:59.030] [Debug] 已載入 6173 - 信昌電 參考價: 528000
+[12:39:59.036] [Debug] 已載入 6215 - 和　椿 參考價: 1245000
+[12:39:59.044] [Debug] 已載入 8222 - 寶　一 參考價: 484500
+[12:39:59.053] [Debug] 已載入 2630 - 亞航 參考價: 547000
+[12:39:59.061] [Debug] 已載入 2375 - 凱美 參考價: 803000
+[12:39:59.069] [Debug] 已載入 6477 - 安集 參考價: 421000
+[12:39:59.081] [Debug] 已載入 6148 - 驊宏資 參考價: 473000
+[12:39:59.091] [Debug] 已載入 3362 - 先進光 參考價: 1055000
+[12:39:59.100] [Debug] 已載入 6217 - 中探針 參考價: 446000
+[12:39:59.107] [Debug] 已載入 3013 - 晟銘電 參考價: 1180000
+[12:39:59.113] [Debug] 已載入 2402 - 毅　嘉 參考價: 520000
+[12:39:59.121] [Debug] 已載入 1733 - 五　鼎 參考價: 362500
+[12:39:59.129] [Debug] 已載入 3163 - 波若威 參考價: 2250000
+[12:39:59.139] [Debug] 已載入 5251 - 天鉞電 參考價: 445500
+[12:39:59.146] [Debug] 已載入 6235 - 華　孚 參考價: 640000
+[12:39:59.153] [Debug] 已載入 3257 - 虹冠電 參考價: 683000
+[12:39:59.156] [Info] 開始載入股票最後交易價格和五檔資料
+[12:39:59.158] [Debug] 請求 6558 的最後價格資料
+[12:39:59.167] [Info] 交易策略已啟動
+[12:39:59.168] [Debug] 收到 6558 的最後價格資料
+[12:39:59.169] [Debug] 已更新 6558 資料 - 價格: 47.95, 買價: 47.95, 賣價: 48
+[12:39:59.170] [Info] 已初始化 6558 策略 - 開盤價: 48.9, 參考價: 48.9
+[12:39:59.361] [Debug] 請求 2614 的最後價格資料
+[12:39:59.365] [Debug] 收到 2614 的最後價格資料
+[12:39:59.365] [Debug] 已更新 2614 資料 - 價格: 21.9, 買價: 21.9, 賣價: 21.95
+[12:39:59.365] [Info] 已初始化 2614 策略 - 開盤價: 22.25, 參考價: 22.1
+[12:39:59.573] [Debug] 請求 3645 的最後價格資料
+[12:39:59.575] [Debug] 收到 3645 的最後價格資料
+[12:39:59.576] [Debug] 已更新 3645 資料 - 價格: 68.5, 買價: 68.5, 賣價: 68.6
+[12:39:59.576] [Info] 已初始化 3645 策略 - 開盤價: 68.9, 參考價: 68.9
+[12:39:59.727] [Info] 準備訂閱股票清單: 6558|2614|3645|3691|8033|4977|8038|6451|6591|2369|4971|8249|4939|6173|6215|8222|2630|2375|6477|6148|3362|6217|3013|2402|1733|3163|5251|6235|3257
+[12:39:59.730] [Info] 成交明細訂閱成功
+[12:39:59.731] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6558
+[12:39:59.734] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2614
+[12:39:59.787] [Debug] 請求 3691 的最後價格資料
+[12:39:59.789] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3645
+[12:39:59.789] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3691
+[12:39:59.789] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8033
+[12:39:59.790] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4977
+[12:39:59.790] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8038
+[12:39:59.790] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6451
+[12:39:59.791] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6591
+[12:39:59.791] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2369
+[12:39:59.791] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4971
+[12:39:59.791] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8249
+[12:39:59.792] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4939
+[12:39:59.792] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6173
+[12:39:59.792] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6215
+[12:39:59.792] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8222
+[12:39:59.793] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2630
+[12:39:59.793] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2375
+[12:39:59.793] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6477
+[12:39:59.793] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6148
+[12:39:59.794] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3362
+[12:39:59.794] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6217
+[12:39:59.794] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3013
+[12:39:59.795] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2402
+[12:39:59.795] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.1733
+[12:39:59.795] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3163
+[12:39:59.795] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.5251
+[12:39:59.796] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6235
+[12:39:59.796] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3257
+[12:39:59.796] [Debug] 收到 3691 的最後價格資料
+[12:39:59.796] [Debug] 已更新 3691 資料 - 價格: 75.5, 買價: 75.2, 賣價: 75.6
+[12:39:59.797] [Info] 已初始化 3691 策略 - 開盤價: 77.6, 參考價: 76.8
+[12:40:00.004] [Debug] 請求 8033 的最後價格資料
+[12:40:00.008] [Debug] 收到 8033 的最後價格資料
+[12:40:00.008] [Debug] 已更新 8033 資料 - 價格: 151, 買價: 151, 賣價: 151.5
+[12:40:00.008] [Info] 已初始化 8033 策略 - 開盤價: 148.5, 參考價: 148
+[12:40:00.216] [Debug] 請求 4977 的最後價格資料
+[12:40:00.220] [Debug] 收到 4977 的最後價格資料
+[12:40:00.220] [Debug] 已更新 4977 資料 - 價格: 120, 買價: 120, 賣價: 120.5
+[12:40:00.221] [Info] 已初始化 4977 策略 - 開盤價: 121, 參考價: 121.5
+[12:40:00.267] [Info] 五檔報價訂閱成功
+[12:40:00.268] [Info] 市場數據訂閱完成，共訂閱 29 檔股票
+[12:40:00.268] [Info] 行情監控系統啟動完成
+[12:40:00.269] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6558
+[12:40:00.271] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2614
+[12:40:00.324] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3645
+[12:40:00.325] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3691
+[12:40:00.326] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8033
+[12:40:00.327] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4977
+[12:40:00.327] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8038
+[12:40:00.327] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6451
+[12:40:00.327] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6591
+[12:40:00.328] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2369
+[12:40:00.328] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4971
+[12:40:00.328] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8249
+[12:40:00.329] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4939
+[12:40:00.329] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6173
+[12:40:00.329] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6215
+[12:40:00.330] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8222
+[12:40:00.330] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2630
+[12:40:00.330] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2375
+[12:40:00.331] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6477
+[12:40:00.331] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6148
+[12:40:00.331] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3362
+[12:40:00.332] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6217
+[12:40:00.332] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3013
+[12:40:00.332] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2402
+[12:40:00.332] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.1733
+[12:40:00.333] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3163
+[12:40:00.333] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.5251
+[12:40:00.333] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6235
+[12:40:00.334] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3257
+[12:40:00.430] [Debug] 請求 8038 的最後價格資料
+[12:40:00.434] [Debug] 收到 8038 的最後價格資料
+[12:40:00.434] [Debug] 已更新 8038 資料 - 價格: 49.2, 買價: 49.2, 賣價: 49.45
+[12:40:00.435] [Info] 已初始化 8038 策略 - 開盤價: 50.3, 參考價: 50
+[12:40:00.642] [Debug] 請求 6451 的最後價格資料
+[12:40:00.654] [Debug] 收到 6451 的最後價格資料
+[12:40:00.654] [Debug] 已更新 6451 資料 - 價格: 152, 買價: 152, 賣價: 153
+[12:40:00.655] [Info] 已初始化 6451 策略 - 開盤價: 155.5, 參考價: 155.5
+[12:40:00.855] [Debug] 請求 6591 的最後價格資料
+[12:40:00.859] [Debug] 收到 6591 的最後價格資料
+[12:40:00.859] [Debug] 已更新 6591 資料 - 價格: 83.2, 買價: 83.1, 賣價: 83.4
+[12:40:00.859] [Info] 已初始化 6591 策略 - 開盤價: 82, 參考價: 81.8
+[12:40:01.072] [Debug] 請求 2369 的最後價格資料
+[12:40:01.075] [Debug] 收到 2369 的最後價格資料
+[12:40:01.076] [Debug] 已更新 2369 資料 - 價格: 19.15, 買價: 19.1, 賣價: 19.15
+[12:40:01.076] [Info] 已初始化 2369 策略 - 開盤價: 19.05, 參考價: 19
+[12:40:01.283] [Debug] 請求 4971 的最後價格資料
+[12:40:01.286] [Debug] 收到 4971 的最後價格資料
+[12:40:01.287] [Debug] 已更新 4971 資料 - 價格: 150, 買價: 150, 賣價: 150.5
+[12:40:01.287] [Info] 已初始化 4971 策略 - 開盤價: 151, 參考價: 151
+[12:40:01.500] [Debug] 請求 8249 的最後價格資料
+[12:40:01.503] [Debug] 收到 8249 的最後價格資料
+[12:40:01.504] [Debug] 已更新 8249 資料 - 價格: 58.1, 買價: 58, 賣價: 58.1
+[12:40:01.504] [Info] 已初始化 8249 策略 - 開盤價: 57.7, 參考價: 57.5
+[12:40:01.715] [Debug] 請求 4939 的最後價格資料
+[12:40:01.719] [Debug] 收到 4939 的最後價格資料
+[12:40:01.719] [Debug] 已更新 4939 資料 - 價格: 23.35, 買價: 23.3, 賣價: 23.4
+[12:40:01.720] [Info] 已初始化 4939 策略 - 開盤價: 26.25, 參考價: 24.45
+[12:40:01.929] [Debug] 請求 6173 的最後價格資料
+[12:40:01.933] [Debug] 收到 6173 的最後價格資料
+[12:40:01.933] [Debug] 已更新 6173 資料 - 價格: 52.8, 買價: 52.8, 賣價: 52.9
+[12:40:01.934] [Info] 已初始化 6173 策略 - 開盤價: 53, 參考價: 52.8
+[12:40:02.147] [Debug] 請求 6215 的最後價格資料
+[12:40:02.150] [Debug] 收到 6215 的最後價格資料
+[12:40:02.150] [Debug] 已更新 6215 資料 - 價格: 122.5, 買價: 122, 賣價: 123
+[12:40:02.150] [Info] 已初始化 6215 策略 - 開盤價: 123.5, 參考價: 124.5
+[12:40:02.361] [Debug] 請求 8222 的最後價格資料
+[12:40:02.365] [Debug] 收到 8222 的最後價格資料
+[12:40:02.366] [Debug] 已更新 8222 資料 - 價格: 48.9, 買價: 48.85, 賣價: 49
+[12:40:02.366] [Info] 已初始化 8222 策略 - 開盤價: 48.55, 參考價: 48.45
+[12:40:02.563] [Debug] 請求 2630 的最後價格資料
+[12:40:02.566] [Debug] 收到 2630 的最後價格資料
+[12:40:02.567] [Debug] 已更新 2630 資料 - 價格: 55.6, 買價: 55.6, 賣價: 55.7
+[12:40:02.567] [Info] 已初始化 2630 策略 - 開盤價: 54.6, 參考價: 54.7
+[12:40:02.780] [Debug] 請求 2375 的最後價格資料
+[12:40:02.784] [Debug] 收到 2375 的最後價格資料
+[12:40:02.784] [Debug] 已更新 2375 資料 - 價格: 78.9, 買價: 78.8, 賣價: 78.9
+[12:40:02.784] [Info] 已初始化 2375 策略 - 開盤價: 80, 參考價: 80.3
+[12:40:02.993] [Debug] 請求 6477 的最後價格資料
+[12:40:02.996] [Debug] 收到 6477 的最後價格資料
+[12:40:02.996] [Debug] 已更新 6477 資料 - 價格: 41.5, 買價: 41.5, 賣價: 41.55
+[12:40:02.997] [Info] 已初始化 6477 策略 - 開盤價: 42.2, 參考價: 42.1
+[12:40:03.207] [Debug] 請求 6148 的最後價格資料
+[12:40:03.210] [Debug] 收到 6148 的最後價格資料
+[12:40:03.210] [Debug] 已更新 6148 資料 - 價格: 46.65, 買價: 46.6, 賣價: 46.65
+[12:40:03.210] [Info] 已初始化 6148 策略 - 開盤價: 47.3, 參考價: 47.3
+[12:40:03.418] [Debug] 請求 3362 的最後價格資料
+[12:40:03.421] [Debug] 收到 3362 的最後價格資料
+[12:40:03.421] [Debug] 已更新 3362 資料 - 價格: 107, 買價: 107, 賣價: 107.5
+[12:40:03.421] [Info] 已初始化 3362 策略 - 開盤價: 105.5, 參考價: 105.5
+[12:40:03.629] [Debug] 請求 6217 的最後價格資料
+[12:40:03.632] [Debug] 收到 6217 的最後價格資料
+[12:40:03.633] [Debug] 已更新 6217 資料 - 價格: 45.2, 買價: 45.15, 賣價: 45.2
+[12:40:03.633] [Info] 已初始化 6217 策略 - 開盤價: 44.7, 參考價: 44.6
+[12:40:03.840] [Debug] 請求 3013 的最後價格資料
+[12:40:03.846] [Debug] 收到 3013 的最後價格資料
+[12:40:03.846] [Debug] 已更新 3013 資料 - 價格: 117, 買價: 117, 賣價: 117.5
+[12:40:03.846] [Info] 已初始化 3013 策略 - 開盤價: 119, 參考價: 118
+[12:40:04.056] [Debug] 請求 2402 的最後價格資料
+[12:40:04.059] [Debug] 收到 2402 的最後價格資料
+[12:40:04.059] [Debug] 已更新 2402 資料 - 價格: 52.6, 買價: 52.6, 賣價: 52.7
+[12:40:04.059] [Info] 已初始化 2402 策略 - 開盤價: 51.9, 參考價: 52
+[12:40:04.225] [Info] 策略信號: 2369 - OpenShort - 強制激進進場 @ 19.19
+[12:40:04.230] [Info] 處理交易信號: 2369 OpenShort
+[12:40:04.266] [Debug] 請求 1733 的最後價格資料
+[12:40:04.314] [Debug] 收到 1733 的最後價格資料
+[12:40:04.315] [Debug] 已更新 1733 資料 - 價格: 35.4, 買價: 35.4, 賣價: 35.5
+[12:40:04.315] [Info] 已初始化 1733 策略 - 開盤價: 36.7, 參考價: 36.25
+[12:40:04.477] [Debug] 請求 3163 的最後價格資料
+[12:40:04.526] [Debug] 收到 3163 的最後價格資料
+[12:40:04.526] [Debug] 已更新 3163 資料 - 價格: 227, 買價: 227, 賣價: 227.5
+[12:40:04.527] [Info] 已初始化 3163 策略 - 開盤價: 226, 參考價: 225
+[12:40:04.690] [Debug] 請求 5251 的最後價格資料
+[12:40:04.694] [Debug] 收到 5251 的最後價格資料
+[12:40:04.694] [Debug] 已更新 5251 資料 - 價格: 44.55, 買價: 44.55, 賣價: 44.6
+[12:40:04.695] [Info] 已初始化 5251 策略 - 開盤價: 45.15, 參考價: 44.55
+[12:40:04.903] [Debug] 請求 6235 的最後價格資料
+[12:40:04.906] [Debug] 收到 6235 的最後價格資料
+[12:40:04.906] [Debug] 已更新 6235 資料 - 價格: 64.2, 買價: 64.1, 賣價: 64.2
+[12:40:04.906] [Info] 已初始化 6235 策略 - 開盤價: 64.2, 參考價: 64
+[12:40:05.117] [Debug] 請求 3257 的最後價格資料
+[12:40:05.121] [Debug] 收到 3257 的最後價格資料
+[12:40:05.122] [Debug] 已更新 3257 資料 - 價格: 67.7, 買價: 67.7, 賣價: 67.8
+[12:40:05.122] [Info] 已初始化 3257 策略 - 開盤價: 67.9, 參考價: 68.3
+[12:40:05.697] [Info] 策略信號: 3645 - OpenShort - 強制激進進場 @ 68.74
+[12:40:05.698] [Info] 處理交易信號: 3645 OpenShort
+[12:40:07.210] [Info] 策略信號: 3163 - OpenShort - 強制激進進場 @ 227.96
+[12:40:07.212] [Info] 處理交易信號: 3163 OpenShort
+[12:40:13.492] [Info] 策略信號: 8033 - OpenShort - 強制激進進場 @ 151.80
+[12:40:13.494] [Info] 處理交易信號: 8033 OpenShort
+[12:40:16.870] [Info] 策略信號: 2614 - OpenShort - 強制激進進場 @ 21.99
+[12:40:16.871] [Info] 處理交易信號: 2614 OpenShort
+[12:40:25.608] [Info] 策略信號: 4939 - OpenShort - 強制激進進場 @ 23.40
+[12:40:25.609] [Info] 處理交易信號: 4939 OpenShort
+[12:40:26.101] [Info] 策略信號: 6217 - OpenShort - 強制激進進場 @ 45.29
+[12:40:26.102] [Info] 處理交易信號: 6217 OpenShort
+[12:40:28.197] [Info] 策略信號: 8038 - OpenShort - 強制激進進場 @ 49.55
+[12:40:28.198] [Info] 處理交易信號: 8038 OpenShort
+[12:40:31.897] [Info] 策略信號: 3013 - OpenShort - 強制激進進場 @ 117.74
+[12:40:31.898] [Info] 處理交易信號: 3013 OpenShort
+[12:40:32.834] [Info] 策略信號: 6173 - OpenShort - 強制激進進場 @ 53.01
+[12:40:32.835] [Info] 處理交易信號: 6173 OpenShort
+[12:40:38.292] [Info] 策略信號: 6591 - OpenShort - 強制激進進場 @ 83.37
+[12:40:38.295] [Info] 處理交易信號: 6591 OpenShort
+[12:40:40.086] [Info] 策略信號: 4971 - OpenShort - 強制激進進場 @ 150.80
+[12:40:40.088] [Info] 處理交易信號: 4971 OpenShort
+[12:40:54.123] [Info] 策略信號: 8249 - OpenShort - 強制激進進場 @ 58.22
+[12:40:54.125] [Info] 處理交易信號: 8249 OpenShort
+[12:41:00.150] [Info] 策略信號: 6477 - OpenShort - 強制激進進場 @ 41.63
+[12:41:00.152] [Info] 處理交易信號: 6477 OpenShort
+[12:41:08.218] [Info] 策略信號: 6451 - OpenShort - 強制激進進場 @ 152.81
+[12:41:08.219] [Info] 處理交易信號: 6451 OpenShort
+[12:41:22.067] [Info] 策略信號: 6558 - OpenShort - 強制激進進場 @ 48.10
+[12:41:22.069] [Info] 處理交易信號: 6558 OpenShort
+[12:41:47.480] [Info] 策略信號: 6148 - OpenShort - 強制激進進場 @ 46.74
+[12:41:47.487] [Info] 處理交易信號: 6148 OpenShort
+[12:41:50.793] [Info] 策略信號: 8222 - OpenShort - 強制激進進場 @ 49.05
+[12:41:50.794] [Info] 處理交易信號: 8222 OpenShort
+[12:41:56.214] [Info] 策略信號: 6235 - OpenShort - 強制激進進場 @ 64.33
+[12:41:56.221] [Info] 處理交易信號: 6235 OpenShort
+[12:51:51.645] [Info] 配置載入完成 - Gateway: quoteapi.kgi.com.tw:443
+[12:51:51.674] [Info] 初始化 Gateway 連接模組 - quoteapi.kgi.com.tw:443
+[12:51:51.675] [Info] 自動交易系統啟動
+[12:51:51.676] [Info] 請先載入選股清單，再進行連線
+[12:51:56.149] [Info] 讀取選股檔案: short_predictions_20251001.csv
+[12:51:56.150] [Info] 從CSV載入 29 檔股票
+[12:51:56.150] [Info] 成功載入 29 檔股票的選股清單
+[12:51:56.151] [Info] 初始化選股清單顯示
+[12:51:56.175] [Info] 選股清單顯示初始化完成，共 29 檔股票
+[12:51:56.175] [Info] 未連線狀態，僅顯示基本股票清單，連線後將自動載入詳細資料
+[12:51:57.252] [Info] 正在連線至 KGI Server...
+[12:51:59.297] [Info] KGI Status: CONNECT_READY, Msg: ?????
+[12:51:59.327] [Info] KGI Status: SUBSCRIBE, Msg: UN00311
+[12:51:59.411] [Info] KGI Status: LOGIN_READY, Msg: ?餃??
+[12:51:59.416] [Info] 連線成功，開始載入選股資料
+[12:51:59.417] [Info] 載入股票基本資料和歷史數據
+[12:51:59.427] [Info] KGI Status: SUBSCRIBE, Msg: NoticeWebQ
+[12:51:59.521] [Info] 正在下載上市商品檔...
+[12:51:59.522] [Info] KGI Status: SUBSCRIBE, Msg: TW.INFO
+[12:51:59.527] [Info] 回補狀態: T30.xml - RS_BEGIN - 0
+[12:52:00.089] [Info] 回補狀態: T30.xml - RS_DONE - 33177
+[12:52:00.089] [Info] 正在下載上櫃商品檔...
+[12:52:00.090] [Info] 回補狀態: OT30.xml - RS_BEGIN - 0
+[12:52:00.290] [Info] 回補狀態: OT30.xml - RS_DONE - 12336
+[12:52:00.335] [Info] 啟動行情監控系統
+[12:52:00.341] [Info] 開始訂閱市場數據
+[12:52:00.341] [Info] 等待商品檔載入完成...
+[12:52:02.435] [Info] 交易策略已啟動
+[12:52:03.308] [Debug] 已載入 6558 - 興能高 參考價: 489000
+[12:52:03.315] [Debug] 已載入 2614 - 東　森 參考價: 221000
+[12:52:03.321] [Debug] 已載入 3645 - 達　邁 參考價: 689000
+[12:52:03.330] [Debug] 已載入 3691 - 碩　禾 參考價: 768000
+[12:52:03.336] [Debug] 已載入 8033 - 雷　虎 參考價: 1480000
+[12:52:03.344] [Debug] 已載入 4977 - 眾達-KY 參考價: 1215000
+[12:52:03.353] [Debug] 已載入 8038 - 長園科 參考價: 500000
+[12:52:03.361] [Debug] 已載入 6451 - 訊芯-KY 參考價: 1555000
+[12:52:03.368] [Debug] 已載入 6591 - 動力-KY 參考價: 818000
+[12:52:03.374] [Debug] 已載入 2369 - 菱　生 參考價: 190000
+[12:52:03.383] [Debug] 已載入 4971 - IET-KY 參考價: 1510000
+[12:52:03.390] [Debug] 已載入 8249 - 菱　光 參考價: 575000
+[12:52:03.402] [Debug] 已載入 4939 - 亞　電 參考價: 244500
+[12:52:03.413] [Debug] 已載入 6173 - 信昌電 參考價: 528000
+[12:52:03.421] [Debug] 已載入 6215 - 和　椿 參考價: 1245000
+[12:52:03.427] [Debug] 已載入 8222 - 寶　一 參考價: 484500
+[12:52:03.436] [Debug] 已載入 2630 - 亞航 參考價: 547000
+[12:52:03.443] [Debug] 已載入 2375 - 凱美 參考價: 803000
+[12:52:03.450] [Debug] 已載入 6477 - 安集 參考價: 421000
+[12:52:03.461] [Debug] 已載入 6148 - 驊宏資 參考價: 473000
+[12:52:03.472] [Debug] 已載入 3362 - 先進光 參考價: 1055000
+[12:52:03.482] [Debug] 已載入 6217 - 中探針 參考價: 446000
+[12:52:03.490] [Debug] 已載入 3013 - 晟銘電 參考價: 1180000
+[12:52:03.498] [Debug] 已載入 2402 - 毅　嘉 參考價: 520000
+[12:52:03.505] [Debug] 已載入 1733 - 五　鼎 參考價: 362500
+[12:52:03.516] [Debug] 已載入 3163 - 波若威 參考價: 2250000
+[12:52:03.525] [Debug] 已載入 5251 - 天鉞電 參考價: 445500
+[12:52:03.535] [Debug] 已載入 6235 - 華　孚 參考價: 640000
+[12:52:03.543] [Debug] 已載入 3257 - 虹冠電 參考價: 683000
+[12:52:03.543] [Info] 準備訂閱股票清單: 6558|2614|3645|3691|8033|4977|8038|6451|6591|2369|4971|8249|4939|6173|6215|8222|2630|2375|6477|6148|3362|6217|3013|2402|1733|3163|5251|6235|3257
+[12:52:03.546] [Info] 成交明細訂閱成功
+[12:52:03.546] [Info] 開始載入股票最後交易價格和五檔資料
+[12:52:03.548] [Debug] 請求 6558 的最後價格資料
+[12:52:03.548] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6558
+[12:52:03.550] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2614
+[12:52:03.552] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3645
+[12:52:03.552] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3691
+[12:52:03.553] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8033
+[12:52:03.553] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4977
+[12:52:03.553] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8038
+[12:52:03.554] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6451
+[12:52:03.554] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6591
+[12:52:03.554] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2369
+[12:52:03.554] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4971
+[12:52:03.556] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8249
+[12:52:03.557] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4939
+[12:52:03.557] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6173
+[12:52:03.558] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6215
+[12:52:03.558] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8222
+[12:52:03.558] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2630
+[12:52:03.558] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2375
+[12:52:03.559] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6477
+[12:52:03.559] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6148
+[12:52:03.559] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3362
+[12:52:03.560] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6217
+[12:52:03.560] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3013
+[12:52:03.560] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2402
+[12:52:03.560] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.1733
+[12:52:03.561] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3163
+[12:52:03.561] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.5251
+[12:52:03.561] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6235
+[12:52:03.562] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3257
+[12:52:03.605] [Debug] 收到 6558 的最後價格資料
+[12:52:03.606] [Debug] 已更新 6558 資料 - 價格: 47.9, 買價: 47.9, 賣價: 47.95
+[12:52:03.606] [Info] 已初始化 6558 策略 - 開盤價: 48.9, 參考價: 48.9
+[12:52:03.750] [Debug] 請求 2614 的最後價格資料
+[12:52:03.754] [Debug] 收到 2614 的最後價格資料
+[12:52:03.754] [Debug] 已更新 2614 資料 - 價格: 22, 買價: 21.9, 賣價: 22
+[12:52:03.755] [Info] 已初始化 2614 策略 - 開盤價: 22.25, 參考價: 22.1
+[12:52:03.963] [Debug] 請求 3645 的最後價格資料
+[12:52:03.966] [Debug] 收到 3645 的最後價格資料
+[12:52:03.967] [Debug] 已更新 3645 資料 - 價格: 68.5, 買價: 68.4, 賣價: 68.5
+[12:52:03.967] [Info] 已初始化 3645 策略 - 開盤價: 68.9, 參考價: 68.9
+[12:52:04.409] [Info] 策略信號: 2614 - OpenShort - 強制激進進場 @ 22.04
+[12:52:04.412] [Info] 處理交易信號: 2614 OpenShort
+[12:52:04.413] [Debug] 請求 3691 的最後價格資料
+[12:52:04.415] [Info] 五檔報價訂閱成功
+[12:52:04.415] [Info] 市場數據訂閱完成，共訂閱 29 檔股票
+[12:52:04.415] [Info] 行情監控系統啟動完成
+[12:52:04.416] [Debug] 收到 3691 的最後價格資料
+[12:52:04.417] [Debug] 已更新 3691 資料 - 價格: 75.2, 買價: 75.2, 賣價: 75.4
+[12:52:04.417] [Info] 已初始化 3691 策略 - 開盤價: 77.6, 參考價: 76.8
+[12:52:04.555] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6558
+[12:52:04.556] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2614
+[12:52:04.557] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3645
+[12:52:04.558] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3691
+[12:52:04.558] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8033
+[12:52:04.559] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4977
+[12:52:04.559] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8038
+[12:52:04.560] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6451
+[12:52:04.563] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6591
+[12:52:04.564] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2369
+[12:52:04.564] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4971
+[12:52:04.565] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8249
+[12:52:04.565] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4939
+[12:52:04.566] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6173
+[12:52:04.566] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6215
+[12:52:04.566] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8222
+[12:52:04.566] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2630
+[12:52:04.567] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2375
+[12:52:04.567] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6477
+[12:52:04.567] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6148
+[12:52:04.568] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3362
+[12:52:04.568] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6217
+[12:52:04.568] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3013
+[12:52:04.569] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2402
+[12:52:04.569] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.1733
+[12:52:04.570] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3163
+[12:52:04.570] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.5251
+[12:52:04.570] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6235
+[12:52:04.570] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3257
+[12:52:04.624] [Debug] 請求 8033 的最後價格資料
+[12:52:04.627] [Debug] 收到 8033 的最後價格資料
+[12:52:04.627] [Debug] 已更新 8033 資料 - 價格: 151, 買價: 150.5, 賣價: 151
+[12:52:04.627] [Info] 已初始化 8033 策略 - 開盤價: 148.5, 參考價: 148
+[12:52:04.843] [Debug] 請求 4977 的最後價格資料
+[12:52:04.900] [Debug] 收到 4977 的最後價格資料
+[12:52:04.901] [Debug] 已更新 4977 資料 - 價格: 120, 買價: 119.5, 賣價: 120
+[12:52:04.901] [Info] 已初始化 4977 策略 - 開盤價: 121, 參考價: 121.5
+[12:52:05.055] [Debug] 請求 8038 的最後價格資料
+[12:52:05.058] [Debug] 收到 8038 的最後價格資料
+[12:52:05.059] [Debug] 已更新 8038 資料 - 價格: 49.2, 買價: 49.2, 賣價: 49.3
+[12:52:05.059] [Info] 已初始化 8038 策略 - 開盤價: 50.3, 參考價: 50
+[12:52:05.262] [Debug] 請求 6451 的最後價格資料
+[12:52:05.265] [Debug] 收到 6451 的最後價格資料
+[12:52:05.266] [Debug] 已更新 6451 資料 - 價格: 152.5, 買價: 152.5, 賣價: 153
+[12:52:05.267] [Info] 已初始化 6451 策略 - 開盤價: 155.5, 參考價: 155.5
+[12:52:05.475] [Debug] 請求 6591 的最後價格資料
+[12:52:05.478] [Debug] 收到 6591 的最後價格資料
+[12:52:05.479] [Debug] 已更新 6591 資料 - 價格: 83.2, 買價: 83.1, 賣價: 83.2
+[12:52:05.480] [Info] 已初始化 6591 策略 - 開盤價: 82, 參考價: 81.8
+[12:52:05.688] [Debug] 請求 2369 的最後價格資料
+[12:52:05.691] [Debug] 收到 2369 的最後價格資料
+[12:52:05.692] [Debug] 已更新 2369 資料 - 價格: 19.15, 買價: 19.15, 賣價: 19.2
+[12:52:05.692] [Info] 已初始化 2369 策略 - 開盤價: 19.05, 參考價: 19
+[12:52:05.898] [Debug] 請求 4971 的最後價格資料
+[12:52:05.901] [Debug] 收到 4971 的最後價格資料
+[12:52:05.902] [Debug] 已更新 4971 資料 - 價格: 150, 買價: 149.5, 賣價: 150
+[12:52:05.902] [Info] 已初始化 4971 策略 - 開盤價: 151, 參考價: 151
+[12:52:06.111] [Debug] 請求 8249 的最後價格資料
+[12:52:06.158] [Debug] 收到 8249 的最後價格資料
+[12:52:06.159] [Debug] 已更新 8249 資料 - 價格: 58, 買價: 58, 賣價: 58.2
+[12:52:06.159] [Info] 已初始化 8249 策略 - 開盤價: 57.7, 參考價: 57.5
+[12:52:06.323] [Debug] 請求 4939 的最後價格資料
+[12:52:06.326] [Debug] 收到 4939 的最後價格資料
+[12:52:06.326] [Debug] 已更新 4939 資料 - 價格: 23.4, 買價: 23.35, 賣價: 23.45
+[12:52:06.327] [Info] 已初始化 4939 策略 - 開盤價: 26.25, 參考價: 24.45
+[12:52:06.535] [Debug] 請求 6173 的最後價格資料
+[12:52:06.538] [Debug] 收到 6173 的最後價格資料
+[12:52:06.538] [Debug] 已更新 6173 資料 - 價格: 52.5, 買價: 52.5, 賣價: 52.6
+[12:52:06.538] [Info] 已初始化 6173 策略 - 開盤價: 53, 參考價: 52.8
+[12:52:06.749] [Debug] 請求 6215 的最後價格資料
+[12:52:06.752] [Debug] 收到 6215 的最後價格資料
+[12:52:06.752] [Debug] 已更新 6215 資料 - 價格: 122, 買價: 122, 賣價: 122.5
+[12:52:06.752] [Info] 已初始化 6215 策略 - 開盤價: 123.5, 參考價: 124.5
+[12:52:06.936] [Info] 策略信號: 6173 - OpenShort - 強制激進進場 @ 52.71
+[12:52:06.937] [Info] 處理交易信號: 6173 OpenShort
+[12:52:06.961] [Debug] 請求 8222 的最後價格資料
+[12:52:07.008] [Debug] 收到 8222 的最後價格資料
+[12:52:07.009] [Debug] 已更新 8222 資料 - 價格: 48.85, 買價: 48.8, 賣價: 48.95
+[12:52:07.009] [Info] 已初始化 8222 策略 - 開盤價: 48.55, 參考價: 48.45
+[12:52:07.055] [Info] 策略信號: 8033 - OpenShort - 強制激進進場 @ 151.30
+[12:52:07.055] [Info] 處理交易信號: 8033 OpenShort
+[12:52:07.175] [Debug] 請求 2630 的最後價格資料
+[12:52:07.178] [Debug] 收到 2630 的最後價格資料
+[12:52:07.179] [Debug] 已更新 2630 資料 - 價格: 55.5, 買價: 55.4, 賣價: 55.5
+[12:52:07.179] [Info] 已初始化 2630 策略 - 開盤價: 54.6, 參考價: 54.7
+[12:52:07.297] [Info] 策略信號: 8249 - OpenShort - 強制激進進場 @ 58.32
+[12:52:07.298] [Info] 處理交易信號: 8249 OpenShort
+[12:52:07.385] [Debug] 請求 2375 的最後價格資料
+[12:52:07.388] [Debug] 收到 2375 的最後價格資料
+[12:52:07.389] [Debug] 已更新 2375 資料 - 價格: 78.9, 買價: 78.8, 賣價: 78.9
+[12:52:07.389] [Info] 已初始化 2375 策略 - 開盤價: 80, 參考價: 80.3
+[12:52:07.597] [Debug] 請求 6477 的最後價格資料
+[12:52:07.600] [Debug] 收到 6477 的最後價格資料
+[12:52:07.600] [Debug] 已更新 6477 資料 - 價格: 41.35, 買價: 41.35, 賣價: 41.4
+[12:52:07.600] [Info] 已初始化 6477 策略 - 開盤價: 42.2, 參考價: 42.1
+[12:52:07.812] [Debug] 請求 6148 的最後價格資料
+[12:52:07.815] [Debug] 收到 6148 的最後價格資料
+[12:52:07.815] [Debug] 已更新 6148 資料 - 價格: 46.65, 買價: 46.65, 賣價: 46.7
+[12:52:07.816] [Info] 已初始化 6148 策略 - 開盤價: 47.3, 參考價: 47.3
+[12:52:08.023] [Debug] 請求 3362 的最後價格資料
+[12:52:08.025] [Debug] 收到 3362 的最後價格資料
+[12:52:08.026] [Debug] 已更新 3362 資料 - 價格: 107, 買價: 107, 賣價: 107.5
+[12:52:08.026] [Info] 已初始化 3362 策略 - 開盤價: 105.5, 參考價: 105.5
+[12:52:08.234] [Debug] 請求 6217 的最後價格資料
+[12:52:08.280] [Debug] 收到 6217 的最後價格資料
+[12:52:08.281] [Debug] 已更新 6217 資料 - 價格: 45.05, 買價: 45, 賣價: 45.1
+[12:52:08.282] [Info] 已初始化 6217 策略 - 開盤價: 44.7, 參考價: 44.6
+[12:52:08.449] [Debug] 請求 3013 的最後價格資料
+[12:52:08.453] [Debug] 收到 3013 的最後價格資料
+[12:52:08.454] [Debug] 已更新 3013 資料 - 價格: 117, 買價: 117, 賣價: 117.5
+[12:52:08.454] [Info] 已初始化 3013 策略 - 開盤價: 119, 參考價: 118
+[12:52:08.662] [Debug] 請求 2402 的最後價格資料
+[12:52:08.666] [Debug] 收到 2402 的最後價格資料
+[12:52:08.666] [Debug] 已更新 2402 資料 - 價格: 52.5, 買價: 52.3, 賣價: 52.5
+[12:52:08.666] [Info] 已初始化 2402 策略 - 開盤價: 51.9, 參考價: 52
+[12:52:08.876] [Debug] 請求 1733 的最後價格資料
+[12:52:08.879] [Debug] 收到 1733 的最後價格資料
+[12:52:08.880] [Debug] 已更新 1733 資料 - 價格: 35.5, 買價: 35.35, 賣價: 35.55
+[12:52:08.880] [Info] 已初始化 1733 策略 - 開盤價: 36.7, 參考價: 36.25
+[12:52:09.090] [Debug] 請求 3163 的最後價格資料
+[12:52:09.093] [Debug] 收到 3163 的最後價格資料
+[12:52:09.094] [Debug] 已更新 3163 資料 - 價格: 227.5, 買價: 227.5, 賣價: 228
+[12:52:09.095] [Info] 已初始化 3163 策略 - 開盤價: 226, 參考價: 225
+[12:52:09.303] [Debug] 請求 5251 的最後價格資料
+[12:52:09.312] [Debug] 收到 5251 的最後價格資料
+[12:52:09.313] [Debug] 已更新 5251 資料 - 價格: 44.55, 買價: 44.5, 賣價: 44.55
+[12:52:09.313] [Info] 已初始化 5251 策略 - 開盤價: 45.15, 參考價: 44.55
+[12:52:09.516] [Debug] 請求 6235 的最後價格資料
+[12:52:09.519] [Debug] 收到 6235 的最後價格資料
+[12:52:09.519] [Debug] 已更新 6235 資料 - 價格: 64.3, 買價: 64.2, 賣價: 64.4
+[12:52:09.520] [Info] 已初始化 6235 策略 - 開盤價: 64.2, 參考價: 64
+[12:52:09.728] [Debug] 請求 3257 的最後價格資料
+[12:52:09.732] [Debug] 收到 3257 的最後價格資料
+[12:52:09.732] [Debug] 已更新 3257 資料 - 價格: 67.7, 買價: 67.7, 賣價: 67.8
+[12:52:09.733] [Info] 已初始化 3257 策略 - 開盤價: 67.9, 參考價: 68.3
+[12:52:09.952] [Info] 策略信號: 1733 - OpenShort - 強制激進進場 @ 35.62
+[12:52:09.953] [Info] 處理交易信號: 1733 OpenShort
+[12:52:13.861] [Info] 策略信號: 3163 - OpenShort - 強制激進進場 @ 228.46
+[12:52:13.863] [Info] 處理交易信號: 3163 OpenShort
+[12:52:19.050] [Info] 策略信號: 8222 - OpenShort - 強制激進進場 @ 48.95
+[12:52:19.050] [Info] 處理交易信號: 8222 OpenShort
+[12:52:26.404] [Info] 策略信號: 6477 - OpenShort - 強制激進進場 @ 41.48
+[12:52:26.404] [Info] 處理交易信號: 6477 OpenShort
+[12:52:27.484] [Info] 策略信號: 3362 - OpenShort - 強制激進進場 @ 107.72
+[12:52:27.485] [Info] 處理交易信號: 3362 OpenShort
+[12:52:27.896] [Info] 策略信號: 8038 - OpenShort - 強制激進進場 @ 49.40
+[12:52:27.897] [Info] 處理交易信號: 8038 OpenShort
+[12:52:28.707] [Info] 策略信號: 4939 - OpenShort - 強制激進進場 @ 23.45
+[12:52:28.708] [Info] 處理交易信號: 4939 OpenShort
+[12:52:43.814] [Info] 策略信號: 3013 - OpenShort - 強制激進進場 @ 117.74
+[12:52:43.815] [Info] 處理交易信號: 3013 OpenShort
+[12:52:44.403] [Info] 策略信號: 6148 - OpenShort - 強制激進進場 @ 46.79
+[12:52:44.408] [Info] 處理交易信號: 6148 OpenShort
+[12:52:48.567] [Info] 策略信號: 6217 - OpenShort - 強制激進進場 @ 45.14
+[12:52:48.567] [Info] 處理交易信號: 6217 OpenShort
+[12:53:00.265] [Info] 策略信號: 2369 - OpenShort - 強制激進進場 @ 19.24
+[12:53:00.265] [Info] 處理交易信號: 2369 OpenShort
+[12:53:00.805] [Info] 策略信號: 6558 - OpenShort - 強制激進進場 @ 48.05
+[12:53:00.806] [Info] 處理交易信號: 6558 OpenShort
+[12:53:05.006] [Info] 策略信號: 3645 - OpenShort - 強制激進進場 @ 68.64
+[12:53:05.014] [Info] 處理交易信號: 3645 OpenShort
+[12:53:10.611] [Info] 策略信號: 6235 - OpenShort - 強制激進進場 @ 64.43
+[12:53:10.612] [Info] 處理交易信號: 6235 OpenShort
+[12:55:29.974] [Info] 策略信號: 4971 - OpenShort - 強制激進進場 @ 150.30
+[12:55:29.977] [Info] 處理交易信號: 4971 OpenShort
+[12:55:32.786] [Info] 策略信號: 5251 - OpenShort - 強制激進進場 @ 44.64
+[12:55:32.787] [Info] 處理交易信號: 5251 OpenShort
+[12:56:02.717] [Info] 策略信號: 6591 - OpenShort - 強制激進進場 @ 83.37
+[12:56:02.718] [Info] 處理交易信號: 6591 OpenShort
+[12:57:28.907] [Info] 策略信號: 3691 - OpenShort - 強制激進進場 @ 75.45
+[12:57:28.907] [Info] 處理交易信號: 3691 OpenShort
+[12:58:06.405] [Info] 策略信號: 6451 - OpenShort - 強制激進進場 @ 153.31
+[12:58:06.405] [Info] 處理交易信號: 6451 OpenShort

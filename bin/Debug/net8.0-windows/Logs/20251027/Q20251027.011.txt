@@ -1,0 +1,121 @@
+[17:30:20:622] Created By DayTradingSystem
+[17:30:20:624] PushClient[202004XX.X]
+[17:30:20:635] QuoteCom 元件啟動1.4.1.0 [20220401]
+[17:30:20:636] P:Call Connect [Connecting:False,ConnectReady:False]
+[17:30:20:636] P:Call Connect finished
+[17:30:22:212] P:196157243
+[17:30:22:215] P:*196157243
+[17:30:22:217] P:Send<196>Subscribe:UN00327
+[17:30:22:217] Q:MT_CONNECT_READY quoteapi.kgi.com.tw:443
+[17:30:22:887] P:Send:1502
+[17:30:22:887] P:HBThread Start
+[17:30:22:890] P:FeedPkgThreadHB Start
+[17:30:22:891] P:MT_SUBSCRIBE Msg = UN00327
+[17:30:22:891] P:**196157243
+[17:30:22:980] P:Send<196>Subscribe:NoticeWebQ
+[17:30:22:980] P:Send<196>Subscribe:TW.INFO
+[17:30:22:980] QuoteCom Login:[G122311116] LOGIN_READY
+[17:30:22:980] 可註冊數[1503]:10000
+[17:30:22:982] P:MT_SUBSCRIBE Msg = NoticeWebQ
+[17:30:23:271] P:MT_SUBSCRIBE Msg = TW.INFO
+[17:30:23:271] CBOE,CBOT,CFE,CME,COMEX,ENXT,EURX,HKEX,ICE_EU,ICE_SG,JPX,KRX,LME,NSE,NYBOT,NYMEX,SGX,TFEX,TOCOM,
+[17:30:24:058] Q:DownloadFile T30.xml
+[17:30:24:508] T30.xml:2025-10-27 08:30:03
+[17:30:24:696] Q:DownloadFile OT30.xml
+[17:30:24:873] OT30.xml:2025-10-27 08:30:05
+[17:30:28:795] P:Send:30025
+[17:30:28:902] P:Send:30025
+[17:30:29:008] P:Send:30025
+[17:30:29:114] P:Send:30025
+[17:30:29:220] P:Send:30025
+[17:30:29:325] P:Send:30025
+[17:30:29:432] P:Send:30025
+[17:30:29:538] P:Send:30025
+[17:30:29:643] P:Send:30025
+[17:30:29:748] P:Send:30025
+[17:30:29:853] P:Send:30025
+[17:30:29:959] P:Send:30025
+[17:30:30:067] P:Send:30025
+[17:30:30:172] P:Send:30025
+[17:30:30:278] P:Send:30025
+[17:30:30:384] P:Send:30025
+[17:30:30:489] P:Send:30025
+[17:30:30:595] P:Send:30025
+[17:30:30:701] P:Send:30025
+[17:30:30:806] P:Send:30025
+[17:30:30:912] P:Send:30025
+[17:30:31:019] P:Send:30025
+[17:30:31:127] P:Send:30025
+[17:30:31:234] P:Send:30025
+[17:30:31:342] P:Send:30025
+[17:30:31:447] P:Send:30025
+[17:30:31:554] P:Send:30025
+[17:30:31:659] P:Send:30025
+[17:30:31:766] P:Send:30025
+[19:02:41:779] UnsubQuote-3
+[19:02:41:779] UnsubQuote-3
+[19:02:41:779] UnsubQuote-3
+[19:02:41:779] UnsubQuote-3
+[19:02:41:779] UnsubQuote-3
+[19:02:41:779] UnsubQuote-3
+[19:02:41:779] UnsubQuote-3
+[19:02:41:779] UnsubQuote-3
+[19:02:41:779] UnsubQuote-3
+[19:02:41:780] UnsubQuote-3
+[19:02:41:780] UnsubQuote-3
+[19:02:41:780] UnsubQuote-3
+[19:02:41:780] UnsubQuote-3
+[19:02:41:780] UnsubQuote-3
+[19:02:41:780] UnsubQuote-3
+[19:02:41:780] UnsubQuote-3
+[19:02:41:780] UnsubQuote-3
+[19:02:41:780] UnsubQuote-3
+[19:02:41:780] UnsubQuote-3
+[19:02:41:780] UnsubQuote-3
+[19:02:41:780] UnsubQuote-3
+[19:02:41:780] UnsubQuote-3
+[19:02:41:780] UnsubQuote-3
+[19:02:41:780] UnsubQuote-3
+[19:02:41:780] UnsubQuote-3
+[19:02:41:780] UnsubQuote-3
+[19:02:41:780] UnsubQuote-3
+[19:02:41:780] UnsubQuote-3
+[19:02:41:780] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:781] UnsubQuote-3
+[19:02:41:782] QuoteCom : Logout
+[19:02:41:782] Disconnect Enter:
+[19:02:41:783] P:Disconnect :  [HB19:02:34:728;19:02:34:734]
+[19:02:41:783] Q:MT_DISCONNECTED: 
+[19:02:41:820] P:PushClient FeedPkgThread Triger_Queue1 Exception
+[19:02:41:820] P:HEARTBEAT_INTERVAL Sleep Exception :Thread was interrupted from a waiting state.
+[19:02:41:820] P:PushClient FeedPkgThreadHB Triger_Queue1 Exception Thread was interrupted from a waiting state.
+[19:02:41:837] P:ReceiveThread_EntryPoint Disconnect:Unable to read data from the transport connection: 連線已被您主機上的軟體中止。.
+[19:02:41:841] P:Disconnect Exit :

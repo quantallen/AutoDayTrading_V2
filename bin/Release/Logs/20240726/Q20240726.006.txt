@@ -1,0 +1,37 @@
+[15:01:14:972] Created By AutoTradeQuoteMgr
+[15:01:14:972] PushClient[202004XX.X]
+[15:01:14:972] QuoteCom 元件啟動1.4.1.0 [20220401]
+[15:01:14:972] P:Call Connect [Connecting:False,ConnectReady:False]
+[15:01:14:972] P:Call Connect finished
+[15:01:15:388] P:15914278
+[15:01:15:388] P:*15914278
+[15:01:15:388] P:Send<159>Subscribe:UN00414
+[15:01:15:388] Q:MT_CONNECT_READY quoteapi.kgi.com.tw:443
+[15:01:15:388] P:Send:1502
+[15:01:15:388] P:HBThread Start
+[15:01:15:388] P:**15914278
+[15:01:15:388] P:FeedPkgThreadHB Start
+[15:01:15:394] P:MT_SUBSCRIBE Msg = UN00414
+[15:01:15:497] P:Send<159>Subscribe:NoticeWebQ
+[15:01:15:497] P:Send<159>Subscribe:TW.INFO
+[15:01:15:498] QuoteCom Login:[G122311116] LOGIN_READY
+[15:01:15:498] 可註冊數[1503]:10000
+[15:01:15:499] P:MT_SUBSCRIBE Msg = NoticeWebQ
+[15:01:15:508] CBOE,CBOT,CFE,CME,COMEX,ENXT,EURX,HKEX,ICE_SG,ICE_EU,JPX,KRX,LME,NSE,NYMEX,NYBOT,SGX,TFEX,TOCOM,
+[15:01:15:542] P:MT_SUBSCRIBE Msg = TW.INFO
+[15:01:15:544] P:Send<159>Subscribe:TW.TXFH4
+[15:01:15:546] P:MT_SUBSCRIBE Msg = TW.TXFH4
+[15:01:15:547] P:Send<159>Subscribe:IDC.DT.1.TWN-N24
+[15:01:15:547] P:Send<159>Subscribe:IDC.INDEX.1.TWN
+[15:01:15:550] P:MT_SUBSCRIBE Msg = IDC.DT.1.TWN-N24
+[15:01:15:555] P:MT_SUBSCRIBE Msg = IDC.INDEX.1.TWN
+[05:00:01:123] 0|[50005]|F|TXFH4|19887|24305|22096|10|1|3|1450|1500|0500|
+[05:00:01:124] 0|[50005]|F|TXFH4|19887|24305|22096|10|1|3|1450|1500|0500|
+[05:35:01:772] Disconnect Enter:Server 斷線 outputStream rcvLen= 0socket.conneted=True
+[05:35:01:772] P:Disconnect : Server 斷線 outputStream rcvLen= 0socket.conneted=True [HB05:34:55:399;05:34:55:401]
+[05:35:01:772] Q:MT_DISCONNECTED: Server 斷線 outputStream rcvLen= 0socket.conneted=True
+[05:35:01:772] P:HEARTBEAT_INTERVAL Sleep Exception :執行緒已經從等候狀態中斷。
+[05:35:01:772] P:PushClient FeedPkgThreadHB Triger_Queue1 Exception 執行緒已經從等候狀態中斷。
+[05:35:01:772] P:PushClient FeedPkgThread Triger_Queue1 Exception
+[05:35:01:772] QuoteCom OnStatus Exception MT_DISCONNECTED執行緒已經從等候狀態中斷。
+[05:35:01:772] P:Disconnect Exit :Server 斷線 outputStream rcvLen= 0socket.conneted=True

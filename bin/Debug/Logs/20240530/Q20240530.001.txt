@@ -1,0 +1,35 @@
+[14:10:06:204] Created By AutoTradeQuoteMgr
+[14:10:06:205] PushClient[202004XX.X]
+[14:10:06:206] QuoteCom 元件啟動1.4.1.0 [20220401]
+[14:10:06:207] P:Call Connect [Connecting:False,ConnectReady:False]
+[14:10:06:208] P:Call Connect finished
+[14:10:06:502] P:2215939
+[14:10:06:505] P:*2215939
+[14:10:06:507] P:Send<221>Subscribe:UN00374
+[14:10:06:507] Q:MT_CONNECT_READY quoteapi.kgi.com.tw:443
+[14:10:06:511] P:Send:1502
+[14:10:06:511] P:HBThread Start
+[14:10:06:512] P:FeedPkgThreadHB Start
+[14:10:06:538] P:MT_SUBSCRIBE Msg = UN00374
+[14:10:06:539] P:**2215939
+[14:10:06:579] CBOE,CBOT,CFE,CME,COMEX,ENXT,EURX,HKEX,ICE_SG,ICE_EU,JPX,KRX,LME,NSE,NYMEX,NYBOT,SGX,TFEX,TOCOM,
+[14:10:06:581] P:Send<221>Subscribe:NoticeWebQ
+[14:10:06:584] P:MT_SUBSCRIBE Msg = NoticeWebQ
+[14:10:06:585] P:Send<221>Subscribe:TW.INFO
+[14:10:06:585] QuoteCom Login:[G122311116] LOGIN_READY
+[14:10:06:585] 可註冊數[1503]:2500
+[14:10:06:588] P:MT_SUBSCRIBE Msg = TW.INFO
+[14:10:06:591] P:Send<221>Subscribe:TW.TXFF4
+[14:10:06:595] P:MT_SUBSCRIBE Msg = TW.TXFF4
+[14:10:06:597] P:Send<221>Subscribe:IDC.DT.1.TWN-M24
+[14:10:06:597] P:Send<221>Subscribe:IDC.INDEX.1.TWN
+[14:10:06:601] P:MT_SUBSCRIBE Msg = IDC.DT.1.TWN-M24
+[14:10:06:612] P:MT_SUBSCRIBE Msg = IDC.INDEX.1.TWN
+[14:10:10:030] QuoteCom : Logout
+[14:10:10:031] Disconnect Enter:
+[14:10:10:031] P:Disconnect :  [HB00:00:00:000;14:10:06:571]
+[14:10:10:031] Q:MT_DISCONNECTED: 
+[14:10:10:047] P:PushClient FeedPkgThreadHB Triger_Queue1 Exception 執行緒已經從等候狀態中斷。
+[14:10:10:049] P:PushClient FeedPkgThread Triger_Queue1 Exception
+[14:10:10:056] P:ReceiveThread_EntryPoint Disconnect:無法從傳輸連接讀取資料: 中止操作被 WSACancelBlockingCall 呼叫打斷。。
+[14:10:10:058] P:Disconnect Exit :

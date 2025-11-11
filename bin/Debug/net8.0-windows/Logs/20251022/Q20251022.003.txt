@@ -1,0 +1,46 @@
+[12:00:23:452] Created By DayTradingSystem
+[12:00:23:458] PushClient[202004XX.X]
+[12:00:23:466] QuoteCom 元件啟動1.4.1.0 [20220401]
+[12:00:23:467] P:Call Connect [Connecting:False,ConnectReady:False]
+[12:00:23:467] P:Call Connect finished
+[12:00:23:639] P:221176249
+[12:00:23:644] P:*221176249
+[12:00:23:647] P:Send<221>Subscribe:UN00274
+[12:00:23:647] Q:MT_CONNECT_READY quoteapi.kgi.com.tw:443
+[12:00:23:840] P:Send:1502
+[12:00:23:841] P:HBThread Start
+[12:00:23:847] P:FeedPkgThreadHB Start
+[12:00:23:851] P:MT_SUBSCRIBE Msg = UN00274
+[12:00:23:851] P:**221176249
+[12:00:23:951] P:Send<221>Subscribe:NoticeWebQ
+[12:00:23:951] P:Send<221>Subscribe:TW.INFO
+[12:00:23:951] QuoteCom Login:[G122311116] LOGIN_READY
+[12:00:23:951] 可註冊數[1503]:10000
+[12:00:23:953] P:MT_SUBSCRIBE Msg = NoticeWebQ
+[12:00:23:966] CBOE,CBOT,CFE,CME,COMEX,ENXT,EURX,HKEX,ICE_EU,ICE_SG,JPX,KRX,LME,NSE,NYBOT,NYMEX,SGX,TFEX,TOCOM,
+[12:00:24:009] P:MT_SUBSCRIBE Msg = TW.INFO
+[12:00:24:862] Q:DownloadFile T30.xml
+[12:00:25:281] T30.xml:2025-10-22 08:30:02
+[12:00:25:500] Q:DownloadFile OT30.xml
+[12:00:25:636] OT30.xml:2025-10-22 08:30:04
+[12:00:29:177] P:Send:30025
+[12:00:29:287] P:Send:30025
+[12:00:29:393] P:Send:30025
+[12:00:29:498] P:Send:30025
+[12:00:29:603] P:Send:30025
+[12:00:29:710] P:Send:30025
+[12:00:29:815] P:Send:30025
+[12:00:29:920] P:Send:30025
+[12:00:30:026] P:Send:30025
+[12:00:30:132] P:Send:30025
+[12:00:30:238] P:Send:30025
+[12:00:34:802] QuoteCom : Logout
+[12:00:34:803] Disconnect Enter:
+[12:00:34:814] P:Disconnect :  [HB12:00:28:861;12:00:28:866]
+[12:00:34:814] Q:MT_DISCONNECTED: 
+[12:00:34:836] P:PushClient FeedPkgThread Triger_Queue1 Exception
+[12:00:34:841] P:HEARTBEAT_INTERVAL Sleep Exception :Thread was interrupted from a waiting state.
+[12:00:34:841] P:PushClient FeedPkgThreadHB Triger_Queue1 Exception Thread was interrupted from a waiting state.
+[12:00:34:852] P:ReceiveThread_EntryPoint Disconnect:Unable to read data from the transport connection: 連線已被您主機上的軟體中止。.
+[12:00:34:858] P:Disconnect Exit :
+[12:00:38:594] QuoteCom : Logout

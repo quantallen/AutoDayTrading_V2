@@ -1,0 +1,30 @@
+[18:37:37:953] Created By DayTradingSystem
+[18:37:37:953] PushClient[202004XX.X]
+[18:37:37:955] QuoteCom 元件啟動1.4.1.0 [20220401]
+[18:37:37:956] P:Call Connect [Connecting:False,ConnectReady:False]
+[18:37:37:956] P:Call Connect finished
+[18:37:38:730] P:2617376
+[18:37:38:734] P:*2617376
+[18:37:38:736] P:Send<26>Subscribe:UN00316
+[18:37:38:736] Q:MT_CONNECT_READY quoteapi.kgi.com.tw:8000
+[18:37:38:744] P:Send:1502
+[18:37:38:744] P:HBThread Start
+[18:37:38:744] P:FeedPkgThreadHB Start
+[18:37:38:744] P:MT_SUBSCRIBE Msg = UN00316
+[18:37:38:772] P:**2617376
+[18:37:38:844] P:Send<26>Subscribe:NoticeWebQ
+[18:37:38:844] P:Send<26>Subscribe:TW.INFO
+[18:37:38:844] QuoteCom Login:[G122311116] LOGIN_READY
+[18:37:38:844] 可註冊數[1503]:10000
+[18:37:38:849] P:MT_SUBSCRIBE Msg = NoticeWebQ
+[18:37:38:852] CBOE,CBOT,CFE,CME,COMEX,ENXT,EURX,HKEX,ICE_EU,ICE_SG,JPX,KRX,LME,NSE,NYBOT,NYMEX,SGX,TFEX,TOCOM,
+[18:37:38:896] P:MT_SUBSCRIBE Msg = TW.INFO
+[18:38:10:339] QuoteCom : Logout
+[18:38:10:340] Disconnect Enter:
+[18:38:10:340] P:Disconnect :  [HB18:38:08:795;18:38:08:798]
+[18:38:10:340] Q:MT_DISCONNECTED: 
+[18:38:10:346] P:PushClient FeedPkgThread Triger_Queue1 Exception
+[18:38:10:347] P:Disconnect Exit :
+[18:38:10:351] P:PushClient FeedPkgThreadHB Triger_Queue1 Exception 執行緒已經從等候狀態中斷。
+[18:38:10:362] P:HEARTBEAT_INTERVAL Sleep Exception :執行緒已經從等候狀態中斷。
+[18:38:10:368] P:ReceiveThread_EntryPoint Disconnect:無法從傳輸連接讀取資料: 中止操作被 WSACancelBlockingCall 呼叫打斷。。

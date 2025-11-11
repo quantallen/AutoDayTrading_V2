@@ -1,0 +1,2361 @@
+2024-09-23 09:16:35.4301 INFO System started
+2024-09-23 09:17:37.2369 INFO The client failed to connect to "DQII|TWSE".  Make sure the server application is running and that it supports the specified service name and topic name pair.
+2024-09-23 09:19:00.0534 INFO 內送表格式資料流 (TDS) 遠端程序呼叫 (RPC) 通訊協定資料流不正確。參數 4 ("@OpenPrice"): 提供的值不是資料類型 float 的有效執行個體。請檢查無效值的來源資料。例如，無效值是具有小數位數大於有效位數的 numeric 類型資料。
+2024-09-23 09:20:25.7388 INFO System started
+2024-09-23 09:21:38.7853 INFO System started
+2024-09-23 09:23:48.6169 INFO System started
+2024-09-23 09:25:00.0705 INFO 內送表格式資料流 (TDS) 遠端程序呼叫 (RPC) 通訊協定資料流不正確。參數 4 ("@OpenPrice"): 提供的值不是資料類型 float 的有效執行個體。請檢查無效值的來源資料。例如，無效值是具有小數位數大於有效位數的 numeric 類型資料。
+2024-09-23 09:38:44.4877 INFO System started
+2024-09-23 09:38:53.7047 INFO Loading Pre File: D:\Allen\FTSE_BBG_Version_DQ2\FTCRTWRPNU as of Sep 23 20241.xlsx
+2024-09-23 09:38:54.6289 INFO Pre File rowCount: 129, colCount: 6
+2024-09-23 09:38:54.6289 INFO Row 2: StkCode = 2330 Equity, Split Length = 2
+2024-09-23 09:38:54.6289 INFO Row 3: StkCode = 2317 Equity, Split Length = 2
+2024-09-23 09:38:54.6289 INFO Row 4: StkCode = 2454 Equity, Split Length = 2
+2024-09-23 09:38:54.6289 INFO Row 5: StkCode = 2308 Equity, Split Length = 2
+2024-09-23 09:38:54.6349 INFO Row 6: StkCode = 2881 Equity, Split Length = 2
+2024-09-23 09:38:54.6349 INFO Row 7: StkCode = 2382 Equity, Split Length = 2
+2024-09-23 09:38:54.6349 INFO Row 8: StkCode = 2303 Equity, Split Length = 2
+2024-09-23 09:38:54.6349 INFO Row 9: StkCode = 2882 Equity, Split Length = 2
+2024-09-23 09:38:54.6349 INFO Row 10: StkCode = 2891 Equity, Split Length = 2
+2024-09-23 09:38:54.6349 INFO Row 11: StkCode = 3711 Equity, Split Length = 2
+2024-09-23 09:38:54.6349 INFO Row 12: StkCode = 2412 Equity, Split Length = 2
+2024-09-23 09:38:54.6349 INFO Row 13: StkCode = 2886 Equity, Split Length = 2
+2024-09-23 09:38:54.6349 INFO Row 14: StkCode = 2884 Equity, Split Length = 2
+2024-09-23 09:38:54.6349 INFO Row 15: StkCode = 1216 Equity, Split Length = 2
+2024-09-23 09:38:54.6349 INFO Row 16: StkCode = 2357 Equity, Split Length = 2
+2024-09-23 09:38:54.6349 INFO Row 17: StkCode = 2885 Equity, Split Length = 2
+2024-09-23 09:38:54.6349 INFO Row 18: StkCode = 2892 Equity, Split Length = 2
+2024-09-23 09:38:54.6349 INFO Row 19: StkCode = 3034 Equity, Split Length = 2
+2024-09-23 09:38:54.6499 INFO Row 20: StkCode = 2345 Equity, Split Length = 2
+2024-09-23 09:38:54.6499 INFO Row 21: StkCode = 2890 Equity, Split Length = 2
+2024-09-23 09:38:54.6499 INFO Row 22: StkCode = 5880 Equity, Split Length = 2
+2024-09-23 09:38:54.6499 INFO Row 23: StkCode = 2327 Equity, Split Length = 2
+2024-09-23 09:38:54.6499 INFO Row 24: StkCode = 3231 Equity, Split Length = 2
+2024-09-23 09:38:54.6499 INFO Row 25: StkCode = 2880 Equity, Split Length = 2
+2024-09-23 09:38:54.6499 INFO Row 26: StkCode = 3008 Equity, Split Length = 2
+2024-09-23 09:38:54.6499 INFO Row 27: StkCode = 2883 Equity, Split Length = 2
+2024-09-23 09:38:54.6499 INFO Row 28: StkCode = 8069 Equity, Split Length = 2
+2024-09-23 09:38:54.6499 INFO Row 29: StkCode = 2002 Equity, Split Length = 2
+2024-09-23 09:38:54.6499 INFO Row 30: StkCode = 2887 Equity, Split Length = 2
+2024-09-23 09:38:54.6499 INFO Row 31: StkCode = 2379 Equity, Split Length = 2
+2024-09-23 09:38:54.6499 INFO Row 32: StkCode = 1303 Equity, Split Length = 2
+2024-09-23 09:38:54.6658 INFO Row 33: StkCode = 2207 Equity, Split Length = 2
+2024-09-23 09:38:54.6658 INFO Row 34: StkCode = 1101 Equity, Split Length = 2
+2024-09-23 09:38:54.6658 INFO Row 35: StkCode = 5871 Equity, Split Length = 2
+2024-09-23 09:38:54.6658 INFO Row 36: StkCode = 4938 Equity, Split Length = 2
+2024-09-23 09:38:54.6658 INFO Row 37: StkCode = 2888 Equity, Split Length = 2
+2024-09-23 09:38:54.6658 INFO Row 38: StkCode = 2301 Equity, Split Length = 2
+2024-09-23 09:38:54.6658 INFO Row 39: StkCode = 2603 Equity, Split Length = 2
+2024-09-23 09:38:54.6658 INFO Row 40: StkCode = 3037 Equity, Split Length = 2
+2024-09-23 09:38:54.6658 INFO Row 41: StkCode = 6446 Equity, Split Length = 2
+2024-09-23 09:38:54.6658 INFO Row 42: StkCode = 1301 Equity, Split Length = 2
+2024-09-23 09:38:54.6658 INFO Row 43: StkCode = 3661 Equity, Split Length = 2
+2024-09-23 09:38:54.6658 INFO Row 44: StkCode = 3045 Equity, Split Length = 2
+2024-09-23 09:38:54.6658 INFO Row 45: StkCode = 2912 Equity, Split Length = 2
+2024-09-23 09:38:54.6658 INFO Row 46: StkCode = 4904 Equity, Split Length = 2
+2024-09-23 09:38:54.6808 INFO Row 47: StkCode = 3293 Equity, Split Length = 2
+2024-09-23 09:38:54.6808 INFO Row 48: StkCode = 3017 Equity, Split Length = 2
+2024-09-23 09:38:54.6808 INFO Row 49: StkCode = 6669 Equity, Split Length = 2
+2024-09-23 09:38:54.6808 INFO Row 50: StkCode = 2395 Equity, Split Length = 2
+2024-09-23 09:38:54.6808 INFO Row 51: StkCode = 3653 Equity, Split Length = 2
+2024-09-23 09:38:54.6808 INFO Row 52: StkCode = 5876 Equity, Split Length = 2
+2024-09-23 09:38:54.6808 INFO Row 53: StkCode = 2383 Equity, Split Length = 2
+2024-09-23 09:38:54.6808 INFO Row 54: StkCode = 6409 Equity, Split Length = 2
+2024-09-23 09:38:54.6808 INFO Row 55: StkCode = 3529 Equity, Split Length = 2
+2024-09-23 09:38:54.6808 INFO Row 56: StkCode = 2474 Equity, Split Length = 2
+2024-09-23 09:38:54.6808 INFO Row 57: StkCode = 6415 Equity, Split Length = 2
+2024-09-23 09:38:54.6808 INFO Row 58: StkCode = 1326 Equity, Split Length = 2
+2024-09-23 09:38:54.6808 INFO Row 59: StkCode = 2324 Equity, Split Length = 2
+2024-09-23 09:38:54.6808 INFO Row 60: StkCode = 5274 Equity, Split Length = 2
+2024-09-23 09:38:54.6963 INFO Row 61: StkCode = 2801 Equity, Split Length = 2
+2024-09-23 09:38:54.6963 INFO Row 62: StkCode = 2376 Equity, Split Length = 2
+2024-09-23 09:38:54.6963 INFO Row 63: StkCode = 2449 Equity, Split Length = 2
+2024-09-23 09:38:54.6963 INFO Row 64: StkCode = 2377 Equity, Split Length = 2
+2024-09-23 09:38:54.6963 INFO Row 65: StkCode = 2353 Equity, Split Length = 2
+2024-09-23 09:38:54.6963 INFO Row 66: StkCode = 2409 Equity, Split Length = 2
+2024-09-23 09:38:54.6963 INFO Row 67: StkCode = 3481 Equity, Split Length = 2
+2024-09-23 09:38:54.6963 INFO Row 68: StkCode = 6488 Equity, Split Length = 2
+2024-09-23 09:38:54.6963 INFO Row 69: StkCode = 2609 Equity, Split Length = 2
+2024-09-23 09:38:54.6963 INFO Row 70: StkCode = 2356 Equity, Split Length = 2
+2024-09-23 09:38:54.6963 INFO Row 71: StkCode = 3702 Equity, Split Length = 2
+2024-09-23 09:38:54.6963 INFO Row 72: StkCode = 1476 Equity, Split Length = 2
+2024-09-23 09:38:54.6963 INFO Row 73: StkCode = 1102 Equity, Split Length = 2
+2024-09-23 09:38:54.6963 INFO Row 74: StkCode = 1402 Equity, Split Length = 2
+2024-09-23 09:38:54.6963 INFO Row 75: StkCode = 1590 Equity, Split Length = 2
+2024-09-23 09:38:54.7122 INFO Row 76: StkCode = 3533 Equity, Split Length = 2
+2024-09-23 09:38:54.7122 INFO Row 77: StkCode = 2371 Equity, Split Length = 2
+2024-09-23 09:38:54.7122 INFO Row 78: StkCode = 2618 Equity, Split Length = 2
+2024-09-23 09:38:54.7122 INFO Row 79: StkCode = 2347 Equity, Split Length = 2
+2024-09-23 09:38:54.7122 INFO Row 80: StkCode = 5347 Equity, Split Length = 2
+2024-09-23 09:38:54.7122 INFO Row 81: StkCode = 2834 Equity, Split Length = 2
+2024-09-23 09:38:54.7122 INFO Row 82: StkCode = 2385 Equity, Split Length = 2
+2024-09-23 09:38:54.7122 INFO Row 83: StkCode = 6239 Equity, Split Length = 2
+2024-09-23 09:38:54.7122 INFO Row 84: StkCode = 2105 Equity, Split Length = 2
+2024-09-23 09:38:54.7122 INFO Row 85: StkCode = 3443 Equity, Split Length = 2
+2024-09-23 09:38:54.7122 INFO Row 86: StkCode = 5483 Equity, Split Length = 2
+2024-09-23 09:38:54.7122 INFO Row 87: StkCode = 1605 Equity, Split Length = 2
+2024-09-23 09:38:54.7122 INFO Row 88: StkCode = 9904 Equity, Split Length = 2
+2024-09-23 09:38:54.7272 INFO Row 89: StkCode = 9910 Equity, Split Length = 2
+2024-09-23 09:38:54.7272 INFO Row 90: StkCode = 1519 Equity, Split Length = 2
+2024-09-23 09:38:54.7272 INFO Row 91: StkCode = 2615 Equity, Split Length = 2
+2024-09-23 09:38:54.7272 INFO Row 92: StkCode = 9945 Equity, Split Length = 2
+2024-09-23 09:38:54.7272 INFO Row 93: StkCode = 4958 Equity, Split Length = 2
+2024-09-23 09:38:54.7272 INFO Row 94: StkCode = 2354 Equity, Split Length = 2
+2024-09-23 09:38:54.7272 INFO Row 95: StkCode = 9921 Equity, Split Length = 2
+2024-09-23 09:38:54.7272 INFO Row 96: StkCode = 6505 Equity, Split Length = 2
+2024-09-23 09:38:54.7272 INFO Row 97: StkCode = 8464 Equity, Split Length = 2
+2024-09-23 09:38:54.7272 INFO Row 98: StkCode = 1504 Equity, Split Length = 2
+2024-09-23 09:38:54.7272 INFO Row 99: StkCode = 6770 Equity, Split Length = 2
+2024-09-23 09:38:54.7272 INFO Row 100: StkCode = 2344 Equity, Split Length = 2
+2024-09-23 09:38:54.7272 INFO Row 101: StkCode = 1503 Equity, Split Length = 2
+2024-09-23 09:38:54.7272 INFO Row 102: StkCode = 2633 Equity, Split Length = 2
+2024-09-23 09:38:54.7272 INFO Row 103: StkCode = 5269 Equity, Split Length = 2
+2024-09-23 09:38:54.7441 INFO Row 104: StkCode = 2610 Equity, Split Length = 2
+2024-09-23 09:38:54.7441 INFO Row 105: StkCode = 2049 Equity, Split Length = 2
+2024-09-23 09:38:54.7441 INFO Row 106: StkCode = 4966 Equity, Split Length = 2
+2024-09-23 09:38:54.7441 INFO Row 107: StkCode = 3105 Equity, Split Length = 2
+2024-09-23 09:38:54.7441 INFO Row 108: StkCode = 4743 Equity, Split Length = 2
+2024-09-23 09:38:54.7441 INFO Row 109: StkCode = 2408 Equity, Split Length = 2
+2024-09-23 09:38:54.7441 INFO Row 110: StkCode = 6005 Equity, Split Length = 2
+2024-09-23 09:38:54.7441 INFO Row 111: StkCode = 1722 Equity, Split Length = 2
+2024-09-23 09:38:54.7441 INFO Row 112: StkCode = 3406 Equity, Split Length = 2
+2024-09-23 09:38:54.7441 INFO Row 113: StkCode = 9917 Equity, Split Length = 2
+2024-09-23 09:38:54.7441 INFO Row 114: StkCode = 2492 Equity, Split Length = 2
+2024-09-23 09:38:54.7441 INFO Row 115: StkCode = 2201 Equity, Split Length = 2
+2024-09-23 09:38:54.7441 INFO Row 116: StkCode = 2498 Equity, Split Length = 2
+2024-09-23 09:38:54.7441 INFO Row 117: StkCode = 2845 Equity, Split Length = 2
+2024-09-23 09:38:54.7591 INFO Row 118: StkCode = 3714 Equity, Split Length = 2
+2024-09-23 09:38:54.7591 INFO Row 119: StkCode = 1717 Equity, Split Length = 2
+2024-09-23 09:38:54.7591 INFO Row 120: StkCode = 8454 Equity, Split Length = 2
+2024-09-23 09:38:54.7591 INFO Row 121: StkCode = 8046 Equity, Split Length = 2
+2024-09-23 09:38:54.7591 INFO Row 122: StkCode = 2451 Equity, Split Length = 2
+2024-09-23 09:38:54.7591 INFO Row 123: StkCode = 2606 Equity, Split Length = 2
+2024-09-23 09:38:54.7591 INFO Row 124: StkCode = 1802 Equity, Split Length = 2
+2024-09-23 09:38:54.7591 INFO Row 125: StkCode = 1434 Equity, Split Length = 2
+2024-09-23 09:38:54.7591 INFO Row 126: StkCode = 2204 Equity, Split Length = 2
+2024-09-23 09:38:54.7591 INFO Row 127: StkCode = 6781 Equity, Split Length = 2
+2024-09-23 09:38:54.7591 INFO Row 128: StkCode = 3532 Equity, Split Length = 2
+2024-09-23 09:38:54.7591 INFO Row 129: StkCode = 2227 Equity, Split Length = 2
+2024-09-23 09:38:54.7780 INFO Loading Now File: D:\Allen\FTSE_BBG_Version_DQ2\FTCRTWRP as of Sep 23 20241.xlsx
+2024-09-23 09:38:55.6411 INFO Now File rowCount: 129, colCount: 5
+2024-09-23 09:38:55.6411 INFO Row 2: StkCode = 2330 Equity, Split Length = 2
+2024-09-23 09:38:55.6411 INFO Row 3: StkCode = 2317 Equity, Split Length = 2
+2024-09-23 09:38:55.6411 INFO Row 4: StkCode = 2454 Equity, Split Length = 2
+2024-09-23 09:38:55.6411 INFO Row 5: StkCode = 2308 Equity, Split Length = 2
+2024-09-23 09:38:55.6411 INFO Row 6: StkCode = 2881 Equity, Split Length = 2
+2024-09-23 09:38:55.6411 INFO Row 7: StkCode = 2382 Equity, Split Length = 2
+2024-09-23 09:38:55.6490 INFO Row 8: StkCode = 2303 Equity, Split Length = 2
+2024-09-23 09:38:55.6490 INFO Row 9: StkCode = 2882 Equity, Split Length = 2
+2024-09-23 09:38:55.6490 INFO Row 10: StkCode = 2891 Equity, Split Length = 2
+2024-09-23 09:38:55.6490 INFO Row 11: StkCode = 3711 Equity, Split Length = 2
+2024-09-23 09:38:55.6490 INFO Row 12: StkCode = 2412 Equity, Split Length = 2
+2024-09-23 09:38:55.6490 INFO Row 13: StkCode = 2886 Equity, Split Length = 2
+2024-09-23 09:38:55.6490 INFO Row 14: StkCode = 2884 Equity, Split Length = 2
+2024-09-23 09:38:55.6490 INFO Row 15: StkCode = 1216 Equity, Split Length = 2
+2024-09-23 09:38:55.6490 INFO Row 16: StkCode = 2357 Equity, Split Length = 2
+2024-09-23 09:38:55.6490 INFO Row 17: StkCode = 2885 Equity, Split Length = 2
+2024-09-23 09:38:55.6490 INFO Row 18: StkCode = 2892 Equity, Split Length = 2
+2024-09-23 09:38:55.6490 INFO Row 19: StkCode = 3034 Equity, Split Length = 2
+2024-09-23 09:38:55.6490 INFO Row 20: StkCode = 2345 Equity, Split Length = 2
+2024-09-23 09:38:55.6490 INFO Row 21: StkCode = 2890 Equity, Split Length = 2
+2024-09-23 09:38:55.6650 INFO Row 22: StkCode = 5880 Equity, Split Length = 2
+2024-09-23 09:38:55.6650 INFO Row 23: StkCode = 2327 Equity, Split Length = 2
+2024-09-23 09:38:55.6650 INFO Row 24: StkCode = 3231 Equity, Split Length = 2
+2024-09-23 09:38:55.6650 INFO Row 25: StkCode = 2880 Equity, Split Length = 2
+2024-09-23 09:38:55.6650 INFO Row 26: StkCode = 3008 Equity, Split Length = 2
+2024-09-23 09:38:55.6650 INFO Row 27: StkCode = 2883 Equity, Split Length = 2
+2024-09-23 09:38:55.6650 INFO Row 28: StkCode = 8069 Equity, Split Length = 2
+2024-09-23 09:38:55.6650 INFO Row 29: StkCode = 2002 Equity, Split Length = 2
+2024-09-23 09:38:55.6650 INFO Row 30: StkCode = 2887 Equity, Split Length = 2
+2024-09-23 09:38:55.6650 INFO Row 31: StkCode = 2379 Equity, Split Length = 2
+2024-09-23 09:38:55.6650 INFO Row 32: StkCode = 1303 Equity, Split Length = 2
+2024-09-23 09:38:55.6650 INFO Row 33: StkCode = 2207 Equity, Split Length = 2
+2024-09-23 09:38:55.6650 INFO Row 34: StkCode = 1101 Equity, Split Length = 2
+2024-09-23 09:38:55.6650 INFO Row 35: StkCode = 5871 Equity, Split Length = 2
+2024-09-23 09:38:55.6810 INFO Row 36: StkCode = 4938 Equity, Split Length = 2
+2024-09-23 09:38:55.6810 INFO Row 37: StkCode = 2888 Equity, Split Length = 2
+2024-09-23 09:38:55.6810 INFO Row 38: StkCode = 2301 Equity, Split Length = 2
+2024-09-23 09:38:55.6810 INFO Row 39: StkCode = 2603 Equity, Split Length = 2
+2024-09-23 09:38:55.6810 INFO Row 40: StkCode = 3037 Equity, Split Length = 2
+2024-09-23 09:38:55.6810 INFO Row 41: StkCode = 6446 Equity, Split Length = 2
+2024-09-23 09:38:55.6810 INFO Row 42: StkCode = 1301 Equity, Split Length = 2
+2024-09-23 09:38:55.6810 INFO Row 43: StkCode = 3661 Equity, Split Length = 2
+2024-09-23 09:38:55.6810 INFO Row 44: StkCode = 3045 Equity, Split Length = 2
+2024-09-23 09:38:55.6810 INFO Row 45: StkCode = 2912 Equity, Split Length = 2
+2024-09-23 09:38:55.6810 INFO Row 46: StkCode = 4904 Equity, Split Length = 2
+2024-09-23 09:38:55.6810 INFO Row 47: StkCode = 3293 Equity, Split Length = 2
+2024-09-23 09:38:55.6810 INFO Row 48: StkCode = 3017 Equity, Split Length = 2
+2024-09-23 09:38:55.6810 INFO Row 49: StkCode = 6669 Equity, Split Length = 2
+2024-09-23 09:38:55.6969 INFO Row 50: StkCode = 2395 Equity, Split Length = 2
+2024-09-23 09:38:55.6969 INFO Row 51: StkCode = 3653 Equity, Split Length = 2
+2024-09-23 09:38:55.6969 INFO Row 52: StkCode = 5876 Equity, Split Length = 2
+2024-09-23 09:38:55.6969 INFO Row 53: StkCode = 2383 Equity, Split Length = 2
+2024-09-23 09:38:55.6969 INFO Row 54: StkCode = 6409 Equity, Split Length = 2
+2024-09-23 09:38:55.6969 INFO Row 55: StkCode = 3529 Equity, Split Length = 2
+2024-09-23 09:38:55.6969 INFO Row 56: StkCode = 2474 Equity, Split Length = 2
+2024-09-23 09:38:55.6969 INFO Row 57: StkCode = 6415 Equity, Split Length = 2
+2024-09-23 09:38:55.6969 INFO Row 58: StkCode = 1326 Equity, Split Length = 2
+2024-09-23 09:38:55.6969 INFO Row 59: StkCode = 2324 Equity, Split Length = 2
+2024-09-23 09:38:55.6969 INFO Row 60: StkCode = 5274 Equity, Split Length = 2
+2024-09-23 09:38:55.7129 INFO Row 61: StkCode = 2801 Equity, Split Length = 2
+2024-09-23 09:38:55.7129 INFO Row 62: StkCode = 2376 Equity, Split Length = 2
+2024-09-23 09:38:55.7129 INFO Row 63: StkCode = 2449 Equity, Split Length = 2
+2024-09-23 09:38:55.7129 INFO Row 64: StkCode = 2377 Equity, Split Length = 2
+2024-09-23 09:38:55.7129 INFO Row 65: StkCode = 2353 Equity, Split Length = 2
+2024-09-23 09:38:55.7129 INFO Row 66: StkCode = 2409 Equity, Split Length = 2
+2024-09-23 09:38:55.7129 INFO Row 67: StkCode = 3481 Equity, Split Length = 2
+2024-09-23 09:38:55.7129 INFO Row 68: StkCode = 6488 Equity, Split Length = 2
+2024-09-23 09:38:55.7129 INFO Row 69: StkCode = 2609 Equity, Split Length = 2
+2024-09-23 09:38:55.7129 INFO Row 70: StkCode = 2356 Equity, Split Length = 2
+2024-09-23 09:38:55.7288 INFO Row 71: StkCode = 3702 Equity, Split Length = 2
+2024-09-23 09:38:55.7288 INFO Row 72: StkCode = 1476 Equity, Split Length = 2
+2024-09-23 09:38:55.7288 INFO Row 73: StkCode = 1102 Equity, Split Length = 2
+2024-09-23 09:38:55.7288 INFO Row 74: StkCode = 1402 Equity, Split Length = 2
+2024-09-23 09:38:55.7288 INFO Row 75: StkCode = 1590 Equity, Split Length = 2
+2024-09-23 09:38:55.7288 INFO Row 76: StkCode = 3533 Equity, Split Length = 2
+2024-09-23 09:38:55.7288 INFO Row 77: StkCode = 2371 Equity, Split Length = 2
+2024-09-23 09:38:55.7288 INFO Row 78: StkCode = 2618 Equity, Split Length = 2
+2024-09-23 09:38:55.7288 INFO Row 79: StkCode = 2347 Equity, Split Length = 2
+2024-09-23 09:38:55.7288 INFO Row 80: StkCode = 5347 Equity, Split Length = 2
+2024-09-23 09:38:55.7428 INFO Row 81: StkCode = 2834 Equity, Split Length = 2
+2024-09-23 09:38:55.7428 INFO Row 82: StkCode = 2385 Equity, Split Length = 2
+2024-09-23 09:38:55.7428 INFO Row 83: StkCode = 6239 Equity, Split Length = 2
+2024-09-23 09:38:55.7428 INFO Row 84: StkCode = 2105 Equity, Split Length = 2
+2024-09-23 09:38:55.7428 INFO Row 85: StkCode = 3443 Equity, Split Length = 2
+2024-09-23 09:38:55.7428 INFO Row 86: StkCode = 5483 Equity, Split Length = 2
+2024-09-23 09:38:55.7428 INFO Row 87: StkCode = 1605 Equity, Split Length = 2
+2024-09-23 09:38:55.7428 INFO Row 88: StkCode = 9904 Equity, Split Length = 2
+2024-09-23 09:38:55.7428 INFO Row 89: StkCode = 9910 Equity, Split Length = 2
+2024-09-23 09:38:55.7428 INFO Row 90: StkCode = 1519 Equity, Split Length = 2
+2024-09-23 09:38:55.7428 INFO Row 91: StkCode = 2615 Equity, Split Length = 2
+2024-09-23 09:38:55.7428 INFO Row 92: StkCode = 9945 Equity, Split Length = 2
+2024-09-23 09:38:55.7598 INFO Row 93: StkCode = 4958 Equity, Split Length = 2
+2024-09-23 09:38:55.7598 INFO Row 94: StkCode = 2354 Equity, Split Length = 2
+2024-09-23 09:38:55.7598 INFO Row 95: StkCode = 9921 Equity, Split Length = 2
+2024-09-23 09:38:55.7598 INFO Row 96: StkCode = 6505 Equity, Split Length = 2
+2024-09-23 09:38:55.7598 INFO Row 97: StkCode = 8464 Equity, Split Length = 2
+2024-09-23 09:38:55.7598 INFO Row 98: StkCode = 1504 Equity, Split Length = 2
+2024-09-23 09:38:55.7598 INFO Row 99: StkCode = 6770 Equity, Split Length = 2
+2024-09-23 09:38:55.7598 INFO Row 100: StkCode = 2344 Equity, Split Length = 2
+2024-09-23 09:38:55.7598 INFO Row 101: StkCode = 1503 Equity, Split Length = 2
+2024-09-23 09:38:55.7598 INFO Row 102: StkCode = 2633 Equity, Split Length = 2
+2024-09-23 09:38:55.7598 INFO Row 103: StkCode = 5269 Equity, Split Length = 2
+2024-09-23 09:38:55.7757 INFO Row 104: StkCode = 2610 Equity, Split Length = 2
+2024-09-23 09:38:55.7757 INFO Row 105: StkCode = 2049 Equity, Split Length = 2
+2024-09-23 09:38:55.7757 INFO Row 106: StkCode = 4966 Equity, Split Length = 2
+2024-09-23 09:38:55.7757 INFO Row 107: StkCode = 3105 Equity, Split Length = 2
+2024-09-23 09:38:55.7757 INFO Row 108: StkCode = 4743 Equity, Split Length = 2
+2024-09-23 09:38:55.7757 INFO Row 109: StkCode = 2408 Equity, Split Length = 2
+2024-09-23 09:38:55.7757 INFO Row 110: StkCode = 6005 Equity, Split Length = 2
+2024-09-23 09:38:55.7757 INFO Row 111: StkCode = 1722 Equity, Split Length = 2
+2024-09-23 09:38:55.7757 INFO Row 112: StkCode = 3406 Equity, Split Length = 2
+2024-09-23 09:38:55.7757 INFO Row 113: StkCode = 9917 Equity, Split Length = 2
+2024-09-23 09:38:55.7907 INFO Row 114: StkCode = 2492 Equity, Split Length = 2
+2024-09-23 09:38:55.7907 INFO Row 115: StkCode = 2201 Equity, Split Length = 2
+2024-09-23 09:38:55.7907 INFO Row 116: StkCode = 2498 Equity, Split Length = 2
+2024-09-23 09:38:55.7907 INFO Row 117: StkCode = 2845 Equity, Split Length = 2
+2024-09-23 09:38:55.7907 INFO Row 118: StkCode = 3714 Equity, Split Length = 2
+2024-09-23 09:38:55.7907 INFO Row 119: StkCode = 1717 Equity, Split Length = 2
+2024-09-23 09:38:55.7907 INFO Row 120: StkCode = 8454 Equity, Split Length = 2
+2024-09-23 09:38:55.7907 INFO Row 121: StkCode = 8046 Equity, Split Length = 2
+2024-09-23 09:38:55.7907 INFO Row 122: StkCode = 2451 Equity, Split Length = 2
+2024-09-23 09:38:55.7907 INFO Row 123: StkCode = 2606 Equity, Split Length = 2
+2024-09-23 09:38:55.8066 INFO Row 124: StkCode = 1802 Equity, Split Length = 2
+2024-09-23 09:38:55.8066 INFO Row 125: StkCode = 1434 Equity, Split Length = 2
+2024-09-23 09:38:55.8066 INFO Row 126: StkCode = 2204 Equity, Split Length = 2
+2024-09-23 09:38:55.8066 INFO Row 127: StkCode = 6781 Equity, Split Length = 2
+2024-09-23 09:38:55.8066 INFO Row 128: StkCode = 3532 Equity, Split Length = 2
+2024-09-23 09:38:55.8066 INFO Row 129: StkCode = 2227 Equity, Split Length = 2
+2024-09-23 09:40:00.0471 INFO 內送表格式資料流 (TDS) 遠端程序呼叫 (RPC) 通訊協定資料流不正確。參數 4 ("@OpenPrice"): 提供的值不是資料類型 float 的有效執行個體。請檢查無效值的來源資料。例如，無效值是具有小數位數大於有效位數的 numeric 類型資料。
+2024-09-23 09:43:01.1642 INFO System started
+2024-09-23 09:43:10.3437 INFO Loading Pre File: D:\Allen\FTSE_BBG_Version_DQ2\FTCRTWRPNU as of Sep 23 20241.xlsx
+2024-09-23 09:43:11.2522 INFO Pre File rowCount: 129, colCount: 6
+2024-09-23 09:43:11.2522 INFO Row 2: StkCode = 2330 Equity, Split Length = 2
+2024-09-23 09:43:11.2522 INFO Row 3: StkCode = 2317 Equity, Split Length = 2
+2024-09-23 09:43:11.2522 INFO Row 4: StkCode = 2454 Equity, Split Length = 2
+2024-09-23 09:43:11.2522 INFO Row 5: StkCode = 2308 Equity, Split Length = 2
+2024-09-23 09:43:11.2522 INFO Row 6: StkCode = 2881 Equity, Split Length = 2
+2024-09-23 09:43:11.2592 INFO Row 7: StkCode = 2382 Equity, Split Length = 2
+2024-09-23 09:43:11.2592 INFO Row 8: StkCode = 2303 Equity, Split Length = 2
+2024-09-23 09:43:11.2592 INFO Row 9: StkCode = 2882 Equity, Split Length = 2
+2024-09-23 09:43:11.2592 INFO Row 10: StkCode = 2891 Equity, Split Length = 2
+2024-09-23 09:43:11.2592 INFO Row 11: StkCode = 3711 Equity, Split Length = 2
+2024-09-23 09:43:11.2592 INFO Row 12: StkCode = 2412 Equity, Split Length = 2
+2024-09-23 09:43:11.2592 INFO Row 13: StkCode = 2886 Equity, Split Length = 2
+2024-09-23 09:43:11.2592 INFO Row 14: StkCode = 2884 Equity, Split Length = 2
+2024-09-23 09:43:11.2592 INFO Row 15: StkCode = 1216 Equity, Split Length = 2
+2024-09-23 09:43:11.2592 INFO Row 16: StkCode = 2357 Equity, Split Length = 2
+2024-09-23 09:43:11.2592 INFO Row 17: StkCode = 2885 Equity, Split Length = 2
+2024-09-23 09:43:11.2592 INFO Row 18: StkCode = 2892 Equity, Split Length = 2
+2024-09-23 09:43:11.2744 INFO Row 19: StkCode = 3034 Equity, Split Length = 2
+2024-09-23 09:43:11.2744 INFO Row 20: StkCode = 2345 Equity, Split Length = 2
+2024-09-23 09:43:11.2744 INFO Row 21: StkCode = 2890 Equity, Split Length = 2
+2024-09-23 09:43:11.2744 INFO Row 22: StkCode = 5880 Equity, Split Length = 2
+2024-09-23 09:43:11.2744 INFO Row 23: StkCode = 2327 Equity, Split Length = 2
+2024-09-23 09:43:11.2744 INFO Row 24: StkCode = 3231 Equity, Split Length = 2
+2024-09-23 09:43:11.2744 INFO Row 25: StkCode = 2880 Equity, Split Length = 2
+2024-09-23 09:43:11.2744 INFO Row 26: StkCode = 3008 Equity, Split Length = 2
+2024-09-23 09:43:11.2744 INFO Row 27: StkCode = 2883 Equity, Split Length = 2
+2024-09-23 09:43:11.2744 INFO Row 28: StkCode = 8069 Equity, Split Length = 2
+2024-09-23 09:43:11.2744 INFO Row 29: StkCode = 2002 Equity, Split Length = 2
+2024-09-23 09:43:11.2744 INFO Row 30: StkCode = 2887 Equity, Split Length = 2
+2024-09-23 09:43:11.2744 INFO Row 31: StkCode = 2379 Equity, Split Length = 2
+2024-09-23 09:43:11.2911 INFO Row 32: StkCode = 1303 Equity, Split Length = 2
+2024-09-23 09:43:11.2911 INFO Row 33: StkCode = 2207 Equity, Split Length = 2
+2024-09-23 09:43:11.2911 INFO Row 34: StkCode = 1101 Equity, Split Length = 2
+2024-09-23 09:43:11.2911 INFO Row 35: StkCode = 5871 Equity, Split Length = 2
+2024-09-23 09:43:11.2911 INFO Row 36: StkCode = 4938 Equity, Split Length = 2
+2024-09-23 09:43:11.2911 INFO Row 37: StkCode = 2888 Equity, Split Length = 2
+2024-09-23 09:43:11.2911 INFO Row 38: StkCode = 2301 Equity, Split Length = 2
+2024-09-23 09:43:11.2911 INFO Row 39: StkCode = 2603 Equity, Split Length = 2
+2024-09-23 09:43:11.2911 INFO Row 40: StkCode = 3037 Equity, Split Length = 2
+2024-09-23 09:43:11.2911 INFO Row 41: StkCode = 6446 Equity, Split Length = 2
+2024-09-23 09:43:11.2911 INFO Row 42: StkCode = 1301 Equity, Split Length = 2
+2024-09-23 09:43:11.2911 INFO Row 43: StkCode = 3661 Equity, Split Length = 2
+2024-09-23 09:43:11.2911 INFO Row 44: StkCode = 3045 Equity, Split Length = 2
+2024-09-23 09:43:11.3061 INFO Row 45: StkCode = 2912 Equity, Split Length = 2
+2024-09-23 09:43:11.3061 INFO Row 46: StkCode = 4904 Equity, Split Length = 2
+2024-09-23 09:43:11.3061 INFO Row 47: StkCode = 3293 Equity, Split Length = 2
+2024-09-23 09:43:11.3061 INFO Row 48: StkCode = 3017 Equity, Split Length = 2
+2024-09-23 09:43:11.3061 INFO Row 49: StkCode = 6669 Equity, Split Length = 2
+2024-09-23 09:43:11.3061 INFO Row 50: StkCode = 2395 Equity, Split Length = 2
+2024-09-23 09:43:11.3061 INFO Row 51: StkCode = 3653 Equity, Split Length = 2
+2024-09-23 09:43:11.3061 INFO Row 52: StkCode = 5876 Equity, Split Length = 2
+2024-09-23 09:43:11.3061 INFO Row 53: StkCode = 2383 Equity, Split Length = 2
+2024-09-23 09:43:11.3061 INFO Row 54: StkCode = 6409 Equity, Split Length = 2
+2024-09-23 09:43:11.3061 INFO Row 55: StkCode = 3529 Equity, Split Length = 2
+2024-09-23 09:43:11.3061 INFO Row 56: StkCode = 2474 Equity, Split Length = 2
+2024-09-23 09:43:11.3220 INFO Row 57: StkCode = 6415 Equity, Split Length = 2
+2024-09-23 09:43:11.3220 INFO Row 58: StkCode = 1326 Equity, Split Length = 2
+2024-09-23 09:43:11.3220 INFO Row 59: StkCode = 2324 Equity, Split Length = 2
+2024-09-23 09:43:11.3220 INFO Row 60: StkCode = 5274 Equity, Split Length = 2
+2024-09-23 09:43:11.3220 INFO Row 61: StkCode = 2801 Equity, Split Length = 2
+2024-09-23 09:43:11.3220 INFO Row 62: StkCode = 2376 Equity, Split Length = 2
+2024-09-23 09:43:11.3220 INFO Row 63: StkCode = 2449 Equity, Split Length = 2
+2024-09-23 09:43:11.3220 INFO Row 64: StkCode = 2377 Equity, Split Length = 2
+2024-09-23 09:43:11.3220 INFO Row 65: StkCode = 2353 Equity, Split Length = 2
+2024-09-23 09:43:11.3220 INFO Row 66: StkCode = 2409 Equity, Split Length = 2
+2024-09-23 09:43:11.3220 INFO Row 67: StkCode = 3481 Equity, Split Length = 2
+2024-09-23 09:43:11.3220 INFO Row 68: StkCode = 6488 Equity, Split Length = 2
+2024-09-23 09:43:11.3220 INFO Row 69: StkCode = 2609 Equity, Split Length = 2
+2024-09-23 09:43:11.3220 INFO Row 70: StkCode = 2356 Equity, Split Length = 2
+2024-09-23 09:43:11.3379 INFO Row 71: StkCode = 3702 Equity, Split Length = 2
+2024-09-23 09:43:11.3379 INFO Row 72: StkCode = 1476 Equity, Split Length = 2
+2024-09-23 09:43:11.3379 INFO Row 73: StkCode = 1102 Equity, Split Length = 2
+2024-09-23 09:43:11.3379 INFO Row 74: StkCode = 1402 Equity, Split Length = 2
+2024-09-23 09:43:11.3379 INFO Row 75: StkCode = 1590 Equity, Split Length = 2
+2024-09-23 09:43:11.3379 INFO Row 76: StkCode = 3533 Equity, Split Length = 2
+2024-09-23 09:43:11.3379 INFO Row 77: StkCode = 2371 Equity, Split Length = 2
+2024-09-23 09:43:11.3379 INFO Row 78: StkCode = 2618 Equity, Split Length = 2
+2024-09-23 09:43:11.3379 INFO Row 79: StkCode = 2347 Equity, Split Length = 2
+2024-09-23 09:43:11.3379 INFO Row 80: StkCode = 5347 Equity, Split Length = 2
+2024-09-23 09:43:11.3379 INFO Row 81: StkCode = 2834 Equity, Split Length = 2
+2024-09-23 09:43:11.3379 INFO Row 82: StkCode = 2385 Equity, Split Length = 2
+2024-09-23 09:43:11.3379 INFO Row 83: StkCode = 6239 Equity, Split Length = 2
+2024-09-23 09:43:11.3379 INFO Row 84: StkCode = 2105 Equity, Split Length = 2
+2024-09-23 09:43:11.3537 INFO Row 85: StkCode = 3443 Equity, Split Length = 2
+2024-09-23 09:43:11.3537 INFO Row 86: StkCode = 5483 Equity, Split Length = 2
+2024-09-23 09:43:11.3537 INFO Row 87: StkCode = 1605 Equity, Split Length = 2
+2024-09-23 09:43:11.3537 INFO Row 88: StkCode = 9904 Equity, Split Length = 2
+2024-09-23 09:43:11.3537 INFO Row 89: StkCode = 9910 Equity, Split Length = 2
+2024-09-23 09:43:11.3537 INFO Row 90: StkCode = 1519 Equity, Split Length = 2
+2024-09-23 09:43:11.3537 INFO Row 91: StkCode = 2615 Equity, Split Length = 2
+2024-09-23 09:43:11.3537 INFO Row 92: StkCode = 9945 Equity, Split Length = 2
+2024-09-23 09:43:11.3537 INFO Row 93: StkCode = 4958 Equity, Split Length = 2
+2024-09-23 09:43:11.3537 INFO Row 94: StkCode = 2354 Equity, Split Length = 2
+2024-09-23 09:43:11.3537 INFO Row 95: StkCode = 9921 Equity, Split Length = 2
+2024-09-23 09:43:11.3537 INFO Row 96: StkCode = 6505 Equity, Split Length = 2
+2024-09-23 09:43:11.3537 INFO Row 97: StkCode = 8464 Equity, Split Length = 2
+2024-09-23 09:43:11.3537 INFO Row 98: StkCode = 1504 Equity, Split Length = 2
+2024-09-23 09:43:11.3687 INFO Row 99: StkCode = 6770 Equity, Split Length = 2
+2024-09-23 09:43:11.3687 INFO Row 100: StkCode = 2344 Equity, Split Length = 2
+2024-09-23 09:43:11.3687 INFO Row 101: StkCode = 1503 Equity, Split Length = 2
+2024-09-23 09:43:11.3687 INFO Row 102: StkCode = 2633 Equity, Split Length = 2
+2024-09-23 09:43:11.3687 INFO Row 103: StkCode = 5269 Equity, Split Length = 2
+2024-09-23 09:43:11.3687 INFO Row 104: StkCode = 2610 Equity, Split Length = 2
+2024-09-23 09:43:11.3687 INFO Row 105: StkCode = 2049 Equity, Split Length = 2
+2024-09-23 09:43:11.3687 INFO Row 106: StkCode = 4966 Equity, Split Length = 2
+2024-09-23 09:43:11.3687 INFO Row 107: StkCode = 3105 Equity, Split Length = 2
+2024-09-23 09:43:11.3687 INFO Row 108: StkCode = 4743 Equity, Split Length = 2
+2024-09-23 09:43:11.3687 INFO Row 109: StkCode = 2408 Equity, Split Length = 2
+2024-09-23 09:43:11.3687 INFO Row 110: StkCode = 6005 Equity, Split Length = 2
+2024-09-23 09:43:11.3687 INFO Row 111: StkCode = 1722 Equity, Split Length = 2
+2024-09-23 09:43:11.3687 INFO Row 112: StkCode = 3406 Equity, Split Length = 2
+2024-09-23 09:43:11.3846 INFO Row 113: StkCode = 9917 Equity, Split Length = 2
+2024-09-23 09:43:11.3846 INFO Row 114: StkCode = 2492 Equity, Split Length = 2
+2024-09-23 09:43:11.3846 INFO Row 115: StkCode = 2201 Equity, Split Length = 2
+2024-09-23 09:43:11.3846 INFO Row 116: StkCode = 2498 Equity, Split Length = 2
+2024-09-23 09:43:11.3846 INFO Row 117: StkCode = 2845 Equity, Split Length = 2
+2024-09-23 09:43:11.3846 INFO Row 118: StkCode = 3714 Equity, Split Length = 2
+2024-09-23 09:43:11.3846 INFO Row 119: StkCode = 1717 Equity, Split Length = 2
+2024-09-23 09:43:11.3846 INFO Row 120: StkCode = 8454 Equity, Split Length = 2
+2024-09-23 09:43:11.3846 INFO Row 121: StkCode = 8046 Equity, Split Length = 2
+2024-09-23 09:43:11.3846 INFO Row 122: StkCode = 2451 Equity, Split Length = 2
+2024-09-23 09:43:11.3846 INFO Row 123: StkCode = 2606 Equity, Split Length = 2
+2024-09-23 09:43:11.3846 INFO Row 124: StkCode = 1802 Equity, Split Length = 2
+2024-09-23 09:43:11.3846 INFO Row 125: StkCode = 1434 Equity, Split Length = 2
+2024-09-23 09:43:11.3846 INFO Row 126: StkCode = 2204 Equity, Split Length = 2
+2024-09-23 09:43:11.3996 INFO Row 127: StkCode = 6781 Equity, Split Length = 2
+2024-09-23 09:43:11.3996 INFO Row 128: StkCode = 3532 Equity, Split Length = 2
+2024-09-23 09:43:11.3996 INFO Row 129: StkCode = 2227 Equity, Split Length = 2
+2024-09-23 09:43:11.3996 INFO Loading Now File: D:\Allen\FTSE_BBG_Version_DQ2\FTCRTWRP as of Sep 23 20241.xlsx
+2024-09-23 09:43:12.3341 INFO Now File rowCount: 129, colCount: 5
+2024-09-23 09:43:12.3341 INFO Row 2: StkCode = 2330 Equity, Split Length = 2
+2024-09-23 09:43:12.3341 INFO Row 3: StkCode = 2317 Equity, Split Length = 2
+2024-09-23 09:43:12.3371 INFO Row 4: StkCode = 2454 Equity, Split Length = 2
+2024-09-23 09:43:12.3371 INFO Row 5: StkCode = 2308 Equity, Split Length = 2
+2024-09-23 09:43:12.3371 INFO Row 6: StkCode = 2881 Equity, Split Length = 2
+2024-09-23 09:43:12.3371 INFO Row 7: StkCode = 2382 Equity, Split Length = 2
+2024-09-23 09:43:12.3371 INFO Row 8: StkCode = 2303 Equity, Split Length = 2
+2024-09-23 09:43:12.3371 INFO Row 9: StkCode = 2882 Equity, Split Length = 2
+2024-09-23 09:43:12.3371 INFO Row 10: StkCode = 2891 Equity, Split Length = 2
+2024-09-23 09:43:12.3371 INFO Row 11: StkCode = 3711 Equity, Split Length = 2
+2024-09-23 09:43:12.3371 INFO Row 12: StkCode = 2412 Equity, Split Length = 2
+2024-09-23 09:43:12.3371 INFO Row 13: StkCode = 2886 Equity, Split Length = 2
+2024-09-23 09:43:12.3371 INFO Row 14: StkCode = 2884 Equity, Split Length = 2
+2024-09-23 09:43:12.3371 INFO Row 15: StkCode = 1216 Equity, Split Length = 2
+2024-09-23 09:43:12.3371 INFO Row 16: StkCode = 2357 Equity, Split Length = 2
+2024-09-23 09:43:12.3531 INFO Row 17: StkCode = 2885 Equity, Split Length = 2
+2024-09-23 09:43:12.3531 INFO Row 18: StkCode = 2892 Equity, Split Length = 2
+2024-09-23 09:43:12.3531 INFO Row 19: StkCode = 3034 Equity, Split Length = 2
+2024-09-23 09:43:12.3531 INFO Row 20: StkCode = 2345 Equity, Split Length = 2
+2024-09-23 09:43:12.3531 INFO Row 21: StkCode = 2890 Equity, Split Length = 2
+2024-09-23 09:43:12.3531 INFO Row 22: StkCode = 5880 Equity, Split Length = 2
+2024-09-23 09:43:12.3531 INFO Row 23: StkCode = 2327 Equity, Split Length = 2
+2024-09-23 09:43:12.3531 INFO Row 24: StkCode = 3231 Equity, Split Length = 2
+2024-09-23 09:43:12.3531 INFO Row 25: StkCode = 2880 Equity, Split Length = 2
+2024-09-23 09:43:12.3531 INFO Row 26: StkCode = 3008 Equity, Split Length = 2
+2024-09-23 09:43:12.3531 INFO Row 27: StkCode = 2883 Equity, Split Length = 2
+2024-09-23 09:43:12.3531 INFO Row 28: StkCode = 8069 Equity, Split Length = 2
+2024-09-23 09:43:12.3531 INFO Row 29: StkCode = 2002 Equity, Split Length = 2
+2024-09-23 09:43:12.3686 INFO Row 30: StkCode = 2887 Equity, Split Length = 2
+2024-09-23 09:43:12.3686 INFO Row 31: StkCode = 2379 Equity, Split Length = 2
+2024-09-23 09:43:12.3686 INFO Row 32: StkCode = 1303 Equity, Split Length = 2
+2024-09-23 09:43:12.3686 INFO Row 33: StkCode = 2207 Equity, Split Length = 2
+2024-09-23 09:43:12.3686 INFO Row 34: StkCode = 1101 Equity, Split Length = 2
+2024-09-23 09:43:12.3686 INFO Row 35: StkCode = 5871 Equity, Split Length = 2
+2024-09-23 09:43:12.3686 INFO Row 36: StkCode = 4938 Equity, Split Length = 2
+2024-09-23 09:43:12.3686 INFO Row 37: StkCode = 2888 Equity, Split Length = 2
+2024-09-23 09:43:12.3686 INFO Row 38: StkCode = 2301 Equity, Split Length = 2
+2024-09-23 09:43:12.3686 INFO Row 39: StkCode = 2603 Equity, Split Length = 2
+2024-09-23 09:43:12.3686 INFO Row 40: StkCode = 3037 Equity, Split Length = 2
+2024-09-23 09:43:12.3686 INFO Row 41: StkCode = 6446 Equity, Split Length = 2
+2024-09-23 09:43:12.3686 INFO Row 42: StkCode = 1301 Equity, Split Length = 2
+2024-09-23 09:43:12.3686 INFO Row 43: StkCode = 3661 Equity, Split Length = 2
+2024-09-23 09:43:12.3835 INFO Row 44: StkCode = 3045 Equity, Split Length = 2
+2024-09-23 09:43:12.3835 INFO Row 45: StkCode = 2912 Equity, Split Length = 2
+2024-09-23 09:43:12.3835 INFO Row 46: StkCode = 4904 Equity, Split Length = 2
+2024-09-23 09:43:12.3835 INFO Row 47: StkCode = 3293 Equity, Split Length = 2
+2024-09-23 09:43:12.3835 INFO Row 48: StkCode = 3017 Equity, Split Length = 2
+2024-09-23 09:43:12.3835 INFO Row 49: StkCode = 6669 Equity, Split Length = 2
+2024-09-23 09:43:12.3835 INFO Row 50: StkCode = 2395 Equity, Split Length = 2
+2024-09-23 09:43:12.3835 INFO Row 51: StkCode = 3653 Equity, Split Length = 2
+2024-09-23 09:43:12.3835 INFO Row 52: StkCode = 5876 Equity, Split Length = 2
+2024-09-23 09:43:12.3835 INFO Row 53: StkCode = 2383 Equity, Split Length = 2
+2024-09-23 09:43:12.3835 INFO Row 54: StkCode = 6409 Equity, Split Length = 2
+2024-09-23 09:43:12.3835 INFO Row 55: StkCode = 3529 Equity, Split Length = 2
+2024-09-23 09:43:12.3835 INFO Row 56: StkCode = 2474 Equity, Split Length = 2
+2024-09-23 09:43:12.3835 INFO Row 57: StkCode = 6415 Equity, Split Length = 2
+2024-09-23 09:43:12.3835 INFO Row 58: StkCode = 1326 Equity, Split Length = 2
+2024-09-23 09:43:12.4035 INFO Row 59: StkCode = 2324 Equity, Split Length = 2
+2024-09-23 09:43:12.4035 INFO Row 60: StkCode = 5274 Equity, Split Length = 2
+2024-09-23 09:43:12.4035 INFO Row 61: StkCode = 2801 Equity, Split Length = 2
+2024-09-23 09:43:12.4035 INFO Row 62: StkCode = 2376 Equity, Split Length = 2
+2024-09-23 09:43:12.4035 INFO Row 63: StkCode = 2449 Equity, Split Length = 2
+2024-09-23 09:43:12.4035 INFO Row 64: StkCode = 2377 Equity, Split Length = 2
+2024-09-23 09:43:12.4035 INFO Row 65: StkCode = 2353 Equity, Split Length = 2
+2024-09-23 09:43:12.4035 INFO Row 66: StkCode = 2409 Equity, Split Length = 2
+2024-09-23 09:43:12.4035 INFO Row 67: StkCode = 3481 Equity, Split Length = 2
+2024-09-23 09:43:12.4150 INFO Row 68: StkCode = 6488 Equity, Split Length = 2
+2024-09-23 09:43:12.4150 INFO Row 69: StkCode = 2609 Equity, Split Length = 2
+2024-09-23 09:43:12.4150 INFO Row 70: StkCode = 2356 Equity, Split Length = 2
+2024-09-23 09:43:12.4150 INFO Row 71: StkCode = 3702 Equity, Split Length = 2
+2024-09-23 09:43:12.4150 INFO Row 72: StkCode = 1476 Equity, Split Length = 2
+2024-09-23 09:43:12.4150 INFO Row 73: StkCode = 1102 Equity, Split Length = 2
+2024-09-23 09:43:12.4150 INFO Row 74: StkCode = 1402 Equity, Split Length = 2
+2024-09-23 09:43:12.4150 INFO Row 75: StkCode = 1590 Equity, Split Length = 2
+2024-09-23 09:43:12.4150 INFO Row 76: StkCode = 3533 Equity, Split Length = 2
+2024-09-23 09:43:12.4150 INFO Row 77: StkCode = 2371 Equity, Split Length = 2
+2024-09-23 09:43:12.4150 INFO Row 78: StkCode = 2618 Equity, Split Length = 2
+2024-09-23 09:43:12.4150 INFO Row 79: StkCode = 2347 Equity, Split Length = 2
+2024-09-23 09:43:12.4150 INFO Row 80: StkCode = 5347 Equity, Split Length = 2
+2024-09-23 09:43:12.4319 INFO Row 81: StkCode = 2834 Equity, Split Length = 2
+2024-09-23 09:43:12.4319 INFO Row 82: StkCode = 2385 Equity, Split Length = 2
+2024-09-23 09:43:12.4319 INFO Row 83: StkCode = 6239 Equity, Split Length = 2
+2024-09-23 09:43:12.4319 INFO Row 84: StkCode = 2105 Equity, Split Length = 2
+2024-09-23 09:43:12.4319 INFO Row 85: StkCode = 3443 Equity, Split Length = 2
+2024-09-23 09:43:12.4319 INFO Row 86: StkCode = 5483 Equity, Split Length = 2
+2024-09-23 09:43:12.4319 INFO Row 87: StkCode = 1605 Equity, Split Length = 2
+2024-09-23 09:43:12.4319 INFO Row 88: StkCode = 9904 Equity, Split Length = 2
+2024-09-23 09:43:12.4319 INFO Row 89: StkCode = 9910 Equity, Split Length = 2
+2024-09-23 09:43:12.4319 INFO Row 90: StkCode = 1519 Equity, Split Length = 2
+2024-09-23 09:43:12.4319 INFO Row 91: StkCode = 2615 Equity, Split Length = 2
+2024-09-23 09:43:12.4479 INFO Row 92: StkCode = 9945 Equity, Split Length = 2
+2024-09-23 09:43:12.4479 INFO Row 93: StkCode = 4958 Equity, Split Length = 2
+2024-09-23 09:43:12.4479 INFO Row 94: StkCode = 2354 Equity, Split Length = 2
+2024-09-23 09:43:12.4479 INFO Row 95: StkCode = 9921 Equity, Split Length = 2
+2024-09-23 09:43:12.4479 INFO Row 96: StkCode = 6505 Equity, Split Length = 2
+2024-09-23 09:43:12.4479 INFO Row 97: StkCode = 8464 Equity, Split Length = 2
+2024-09-23 09:43:12.4479 INFO Row 98: StkCode = 1504 Equity, Split Length = 2
+2024-09-23 09:43:12.4479 INFO Row 99: StkCode = 6770 Equity, Split Length = 2
+2024-09-23 09:43:12.4479 INFO Row 100: StkCode = 2344 Equity, Split Length = 2
+2024-09-23 09:43:12.4479 INFO Row 101: StkCode = 1503 Equity, Split Length = 2
+2024-09-23 09:43:12.4479 INFO Row 102: StkCode = 2633 Equity, Split Length = 2
+2024-09-23 09:43:12.4479 INFO Row 103: StkCode = 5269 Equity, Split Length = 2
+2024-09-23 09:43:12.4628 INFO Row 104: StkCode = 2610 Equity, Split Length = 2
+2024-09-23 09:43:12.4628 INFO Row 105: StkCode = 2049 Equity, Split Length = 2
+2024-09-23 09:43:12.4628 INFO Row 106: StkCode = 4966 Equity, Split Length = 2
+2024-09-23 09:43:12.4628 INFO Row 107: StkCode = 3105 Equity, Split Length = 2
+2024-09-23 09:43:12.4628 INFO Row 108: StkCode = 4743 Equity, Split Length = 2
+2024-09-23 09:43:12.4628 INFO Row 109: StkCode = 2408 Equity, Split Length = 2
+2024-09-23 09:43:12.4628 INFO Row 110: StkCode = 6005 Equity, Split Length = 2
+2024-09-23 09:43:12.4628 INFO Row 111: StkCode = 1722 Equity, Split Length = 2
+2024-09-23 09:43:12.4628 INFO Row 112: StkCode = 3406 Equity, Split Length = 2
+2024-09-23 09:43:12.4628 INFO Row 113: StkCode = 9917 Equity, Split Length = 2
+2024-09-23 09:43:12.4783 INFO Row 114: StkCode = 2492 Equity, Split Length = 2
+2024-09-23 09:43:12.4783 INFO Row 115: StkCode = 2201 Equity, Split Length = 2
+2024-09-23 09:43:12.4783 INFO Row 116: StkCode = 2498 Equity, Split Length = 2
+2024-09-23 09:43:12.4783 INFO Row 117: StkCode = 2845 Equity, Split Length = 2
+2024-09-23 09:43:12.4783 INFO Row 118: StkCode = 3714 Equity, Split Length = 2
+2024-09-23 09:43:12.4783 INFO Row 119: StkCode = 1717 Equity, Split Length = 2
+2024-09-23 09:43:12.4783 INFO Row 120: StkCode = 8454 Equity, Split Length = 2
+2024-09-23 09:43:12.4783 INFO Row 121: StkCode = 8046 Equity, Split Length = 2
+2024-09-23 09:43:12.4783 INFO Row 122: StkCode = 2451 Equity, Split Length = 2
+2024-09-23 09:43:12.4963 INFO Row 123: StkCode = 2606 Equity, Split Length = 2
+2024-09-23 09:43:12.4963 INFO Row 124: StkCode = 1802 Equity, Split Length = 2
+2024-09-23 09:43:12.4963 INFO Row 125: StkCode = 1434 Equity, Split Length = 2
+2024-09-23 09:43:12.4963 INFO Row 126: StkCode = 2204 Equity, Split Length = 2
+2024-09-23 09:43:12.4963 INFO Row 127: StkCode = 6781 Equity, Split Length = 2
+2024-09-23 09:43:12.4963 INFO Row 128: StkCode = 3532 Equity, Split Length = 2
+2024-09-23 09:43:12.5102 INFO Row 129: StkCode = 2227 Equity, Split Length = 2
+2024-09-23 09:43:32.2704 INFO Loading Pre File: D:\Allen\FTSE_BBG_Version_DQ2\FTCRTWRPNU as of Sep 23 20241.xlsx
+2024-09-23 09:43:33.2661 INFO Pre File rowCount: 129, colCount: 6
+2024-09-23 09:43:33.2661 INFO Row 2: StkCode = 2330 Equity, Split Length = 2
+2024-09-23 09:43:33.2661 INFO Row 3: StkCode = 2317 Equity, Split Length = 2
+2024-09-23 09:43:33.2661 INFO Row 4: StkCode = 2454 Equity, Split Length = 2
+2024-09-23 09:43:33.2661 INFO Row 5: StkCode = 2308 Equity, Split Length = 2
+2024-09-23 09:43:33.2661 INFO Row 6: StkCode = 2881 Equity, Split Length = 2
+2024-09-23 09:43:33.2741 INFO Row 7: StkCode = 2382 Equity, Split Length = 2
+2024-09-23 09:43:33.2741 INFO Row 8: StkCode = 2303 Equity, Split Length = 2
+2024-09-23 09:43:33.2741 INFO Row 9: StkCode = 2882 Equity, Split Length = 2
+2024-09-23 09:43:33.2741 INFO Row 10: StkCode = 2891 Equity, Split Length = 2
+2024-09-23 09:43:33.2741 INFO Row 11: StkCode = 3711 Equity, Split Length = 2
+2024-09-23 09:43:33.2741 INFO Row 12: StkCode = 2412 Equity, Split Length = 2
+2024-09-23 09:43:33.2741 INFO Row 13: StkCode = 2886 Equity, Split Length = 2
+2024-09-23 09:43:33.2741 INFO Row 14: StkCode = 2884 Equity, Split Length = 2
+2024-09-23 09:43:33.2741 INFO Row 15: StkCode = 1216 Equity, Split Length = 2
+2024-09-23 09:43:33.2741 INFO Row 16: StkCode = 2357 Equity, Split Length = 2
+2024-09-23 09:43:33.2741 INFO Row 17: StkCode = 2885 Equity, Split Length = 2
+2024-09-23 09:43:33.2741 INFO Row 18: StkCode = 2892 Equity, Split Length = 2
+2024-09-23 09:43:33.2900 INFO Row 19: StkCode = 3034 Equity, Split Length = 2
+2024-09-23 09:43:33.2900 INFO Row 20: StkCode = 2345 Equity, Split Length = 2
+2024-09-23 09:43:33.2900 INFO Row 21: StkCode = 2890 Equity, Split Length = 2
+2024-09-23 09:43:33.2900 INFO Row 22: StkCode = 5880 Equity, Split Length = 2
+2024-09-23 09:43:33.2900 INFO Row 23: StkCode = 2327 Equity, Split Length = 2
+2024-09-23 09:43:33.2900 INFO Row 24: StkCode = 3231 Equity, Split Length = 2
+2024-09-23 09:43:33.2900 INFO Row 25: StkCode = 2880 Equity, Split Length = 2
+2024-09-23 09:43:33.2900 INFO Row 26: StkCode = 3008 Equity, Split Length = 2
+2024-09-23 09:43:33.2900 INFO Row 27: StkCode = 2883 Equity, Split Length = 2
+2024-09-23 09:43:33.2900 INFO Row 28: StkCode = 8069 Equity, Split Length = 2
+2024-09-23 09:43:33.2900 INFO Row 29: StkCode = 2002 Equity, Split Length = 2
+2024-09-23 09:43:33.2900 INFO Row 30: StkCode = 2887 Equity, Split Length = 2
+2024-09-23 09:43:33.2900 INFO Row 31: StkCode = 2379 Equity, Split Length = 2
+2024-09-23 09:43:33.3060 INFO Row 32: StkCode = 1303 Equity, Split Length = 2
+2024-09-23 09:43:33.3060 INFO Row 33: StkCode = 2207 Equity, Split Length = 2
+2024-09-23 09:43:33.3060 INFO Row 34: StkCode = 1101 Equity, Split Length = 2
+2024-09-23 09:43:33.3060 INFO Row 35: StkCode = 5871 Equity, Split Length = 2
+2024-09-23 09:43:33.3060 INFO Row 36: StkCode = 4938 Equity, Split Length = 2
+2024-09-23 09:43:33.3060 INFO Row 37: StkCode = 2888 Equity, Split Length = 2
+2024-09-23 09:43:33.3060 INFO Row 38: StkCode = 2301 Equity, Split Length = 2
+2024-09-23 09:43:33.3060 INFO Row 39: StkCode = 2603 Equity, Split Length = 2
+2024-09-23 09:43:33.3060 INFO Row 40: StkCode = 3037 Equity, Split Length = 2
+2024-09-23 09:43:33.3060 INFO Row 41: StkCode = 6446 Equity, Split Length = 2
+2024-09-23 09:43:33.3060 INFO Row 42: StkCode = 1301 Equity, Split Length = 2
+2024-09-23 09:43:33.3060 INFO Row 43: StkCode = 3661 Equity, Split Length = 2
+2024-09-23 09:43:33.3209 INFO Row 44: StkCode = 3045 Equity, Split Length = 2
+2024-09-23 09:43:33.3209 INFO Row 45: StkCode = 2912 Equity, Split Length = 2
+2024-09-23 09:43:33.3209 INFO Row 46: StkCode = 4904 Equity, Split Length = 2
+2024-09-23 09:43:33.3209 INFO Row 47: StkCode = 3293 Equity, Split Length = 2
+2024-09-23 09:43:33.3209 INFO Row 48: StkCode = 3017 Equity, Split Length = 2
+2024-09-23 09:43:33.3209 INFO Row 49: StkCode = 6669 Equity, Split Length = 2
+2024-09-23 09:43:33.3209 INFO Row 50: StkCode = 2395 Equity, Split Length = 2
+2024-09-23 09:43:33.3209 INFO Row 51: StkCode = 3653 Equity, Split Length = 2
+2024-09-23 09:43:33.3209 INFO Row 52: StkCode = 5876 Equity, Split Length = 2
+2024-09-23 09:43:33.3209 INFO Row 53: StkCode = 2383 Equity, Split Length = 2
+2024-09-23 09:43:33.3209 INFO Row 54: StkCode = 6409 Equity, Split Length = 2
+2024-09-23 09:43:33.3209 INFO Row 55: StkCode = 3529 Equity, Split Length = 2
+2024-09-23 09:43:33.3209 INFO Row 56: StkCode = 2474 Equity, Split Length = 2
+2024-09-23 09:43:33.3369 INFO Row 57: StkCode = 6415 Equity, Split Length = 2
+2024-09-23 09:43:33.3369 INFO Row 58: StkCode = 1326 Equity, Split Length = 2
+2024-09-23 09:43:33.3369 INFO Row 59: StkCode = 2324 Equity, Split Length = 2
+2024-09-23 09:43:33.3369 INFO Row 60: StkCode = 5274 Equity, Split Length = 2
+2024-09-23 09:43:33.3369 INFO Row 61: StkCode = 2801 Equity, Split Length = 2
+2024-09-23 09:43:33.3369 INFO Row 62: StkCode = 2376 Equity, Split Length = 2
+2024-09-23 09:43:33.3369 INFO Row 63: StkCode = 2449 Equity, Split Length = 2
+2024-09-23 09:43:33.3369 INFO Row 64: StkCode = 2377 Equity, Split Length = 2
+2024-09-23 09:43:33.3369 INFO Row 65: StkCode = 2353 Equity, Split Length = 2
+2024-09-23 09:43:33.3369 INFO Row 66: StkCode = 2409 Equity, Split Length = 2
+2024-09-23 09:43:33.3369 INFO Row 67: StkCode = 3481 Equity, Split Length = 2
+2024-09-23 09:43:33.3369 INFO Row 68: StkCode = 6488 Equity, Split Length = 2
+2024-09-23 09:43:33.3369 INFO Row 69: StkCode = 2609 Equity, Split Length = 2
+2024-09-23 09:43:33.3369 INFO Row 70: StkCode = 2356 Equity, Split Length = 2
+2024-09-23 09:43:33.3549 INFO Row 71: StkCode = 3702 Equity, Split Length = 2
+2024-09-23 09:43:33.3549 INFO Row 72: StkCode = 1476 Equity, Split Length = 2
+2024-09-23 09:43:33.3549 INFO Row 73: StkCode = 1102 Equity, Split Length = 2
+2024-09-23 09:43:33.3549 INFO Row 74: StkCode = 1402 Equity, Split Length = 2
+2024-09-23 09:43:33.3549 INFO Row 75: StkCode = 1590 Equity, Split Length = 2
+2024-09-23 09:43:33.3549 INFO Row 76: StkCode = 3533 Equity, Split Length = 2
+2024-09-23 09:43:33.3549 INFO Row 77: StkCode = 2371 Equity, Split Length = 2
+2024-09-23 09:43:33.3549 INFO Row 78: StkCode = 2618 Equity, Split Length = 2
+2024-09-23 09:43:33.3549 INFO Row 79: StkCode = 2347 Equity, Split Length = 2
+2024-09-23 09:43:33.3549 INFO Row 80: StkCode = 5347 Equity, Split Length = 2
+2024-09-23 09:43:33.3549 INFO Row 81: StkCode = 2834 Equity, Split Length = 2
+2024-09-23 09:43:33.3549 INFO Row 82: StkCode = 2385 Equity, Split Length = 2
+2024-09-23 09:43:33.3678 INFO Row 83: StkCode = 6239 Equity, Split Length = 2
+2024-09-23 09:43:33.3678 INFO Row 84: StkCode = 2105 Equity, Split Length = 2
+2024-09-23 09:43:33.3678 INFO Row 85: StkCode = 3443 Equity, Split Length = 2
+2024-09-23 09:43:33.3678 INFO Row 86: StkCode = 5483 Equity, Split Length = 2
+2024-09-23 09:43:33.3678 INFO Row 87: StkCode = 1605 Equity, Split Length = 2
+2024-09-23 09:43:33.3678 INFO Row 88: StkCode = 9904 Equity, Split Length = 2
+2024-09-23 09:43:33.3678 INFO Row 89: StkCode = 9910 Equity, Split Length = 2
+2024-09-23 09:43:33.3678 INFO Row 90: StkCode = 1519 Equity, Split Length = 2
+2024-09-23 09:43:33.3678 INFO Row 91: StkCode = 2615 Equity, Split Length = 2
+2024-09-23 09:43:33.3678 INFO Row 92: StkCode = 9945 Equity, Split Length = 2
+2024-09-23 09:43:33.3678 INFO Row 93: StkCode = 4958 Equity, Split Length = 2
+2024-09-23 09:43:33.3678 INFO Row 94: StkCode = 2354 Equity, Split Length = 2
+2024-09-23 09:43:33.3678 INFO Row 95: StkCode = 9921 Equity, Split Length = 2
+2024-09-23 09:43:33.3678 INFO Row 96: StkCode = 6505 Equity, Split Length = 2
+2024-09-23 09:43:33.3838 INFO Row 97: StkCode = 8464 Equity, Split Length = 2
+2024-09-23 09:43:33.3838 INFO Row 98: StkCode = 1504 Equity, Split Length = 2
+2024-09-23 09:43:33.3838 INFO Row 99: StkCode = 6770 Equity, Split Length = 2
+2024-09-23 09:43:33.3838 INFO Row 100: StkCode = 2344 Equity, Split Length = 2
+2024-09-23 09:43:33.3838 INFO Row 101: StkCode = 1503 Equity, Split Length = 2
+2024-09-23 09:43:33.3838 INFO Row 102: StkCode = 2633 Equity, Split Length = 2
+2024-09-23 09:43:33.3838 INFO Row 103: StkCode = 5269 Equity, Split Length = 2
+2024-09-23 09:43:33.3838 INFO Row 104: StkCode = 2610 Equity, Split Length = 2
+2024-09-23 09:43:33.3838 INFO Row 105: StkCode = 2049 Equity, Split Length = 2
+2024-09-23 09:43:33.3838 INFO Row 106: StkCode = 4966 Equity, Split Length = 2
+2024-09-23 09:43:33.3838 INFO Row 107: StkCode = 3105 Equity, Split Length = 2
+2024-09-23 09:43:33.3838 INFO Row 108: StkCode = 4743 Equity, Split Length = 2
+2024-09-23 09:43:33.3838 INFO Row 109: StkCode = 2408 Equity, Split Length = 2
+2024-09-23 09:43:33.3997 INFO Row 110: StkCode = 6005 Equity, Split Length = 2
+2024-09-23 09:43:33.3997 INFO Row 111: StkCode = 1722 Equity, Split Length = 2
+2024-09-23 09:43:33.3997 INFO Row 112: StkCode = 3406 Equity, Split Length = 2
+2024-09-23 09:43:33.3997 INFO Row 113: StkCode = 9917 Equity, Split Length = 2
+2024-09-23 09:43:33.3997 INFO Row 114: StkCode = 2492 Equity, Split Length = 2
+2024-09-23 09:43:33.3997 INFO Row 115: StkCode = 2201 Equity, Split Length = 2
+2024-09-23 09:43:33.3997 INFO Row 116: StkCode = 2498 Equity, Split Length = 2
+2024-09-23 09:43:33.3997 INFO Row 117: StkCode = 2845 Equity, Split Length = 2
+2024-09-23 09:43:33.3997 INFO Row 118: StkCode = 3714 Equity, Split Length = 2
+2024-09-23 09:43:33.3997 INFO Row 119: StkCode = 1717 Equity, Split Length = 2
+2024-09-23 09:43:33.3997 INFO Row 120: StkCode = 8454 Equity, Split Length = 2
+2024-09-23 09:43:33.3997 INFO Row 121: StkCode = 8046 Equity, Split Length = 2
+2024-09-23 09:43:33.4157 INFO Row 122: StkCode = 2451 Equity, Split Length = 2
+2024-09-23 09:43:33.4157 INFO Row 123: StkCode = 2606 Equity, Split Length = 2
+2024-09-23 09:43:33.4157 INFO Row 124: StkCode = 1802 Equity, Split Length = 2
+2024-09-23 09:43:33.4157 INFO Row 125: StkCode = 1434 Equity, Split Length = 2
+2024-09-23 09:43:33.4157 INFO Row 126: StkCode = 2204 Equity, Split Length = 2
+2024-09-23 09:43:33.4157 INFO Row 127: StkCode = 6781 Equity, Split Length = 2
+2024-09-23 09:43:33.4157 INFO Row 128: StkCode = 3532 Equity, Split Length = 2
+2024-09-23 09:43:33.4157 INFO Row 129: StkCode = 2227 Equity, Split Length = 2
+2024-09-23 09:43:33.4326 INFO Loading Now File: D:\Allen\FTSE_BBG_Version\FTCRTWRP as of Sep 23 20241.xlsx
+2024-09-23 09:43:34.4908 INFO Now File rowCount: 123, colCount: 6
+2024-09-23 09:43:34.4908 INFO Row 2: StkCode = 2881 TT Equity, Split Length = 3
+2024-09-23 09:43:34.4908 INFO Stock Code 2881 not found in moTWNStockTbl
+2024-09-23 09:43:34.4928 INFO Row 3: StkCode = 2884 TT Equity, Split Length = 3
+2024-09-23 09:43:34.4928 INFO Stock Code 2884 not found in moTWNStockTbl
+2024-09-23 09:43:34.4928 INFO Row 4: StkCode = 2330 TT Equity, Split Length = 3
+2024-09-23 09:43:34.4928 INFO Stock Code 2330 not found in moTWNStockTbl
+2024-09-23 09:43:34.4928 INFO Row 5: StkCode = 2891 TT Equity, Split Length = 3
+2024-09-23 09:43:34.4928 INFO Stock Code 2891 not found in moTWNStockTbl
+2024-09-23 09:43:34.4928 INFO Row 6: StkCode = 2618 TT Equity, Split Length = 3
+2024-09-23 09:43:34.4928 INFO Stock Code 2618 not found in moTWNStockTbl
+2024-09-23 09:43:34.4928 INFO Row 7: StkCode = 2883 TT Equity, Split Length = 3
+2024-09-23 09:43:34.4928 INFO Stock Code 2883 not found in moTWNStockTbl
+2024-09-23 09:43:34.4928 INFO Row 8: StkCode = 2633 TT Equity, Split Length = 3
+2024-09-23 09:43:34.4928 INFO Stock Code 2633 not found in moTWNStockTbl
+2024-09-23 09:43:34.4928 INFO Row 9: StkCode = 5876 TT Equity, Split Length = 3
+2024-09-23 09:43:34.4928 INFO Stock Code 5876 not found in moTWNStockTbl
+2024-09-23 09:43:34.4928 INFO Row 10: StkCode = 2885 TT Equity, Split Length = 3
+2024-09-23 09:43:34.4928 INFO Stock Code 2885 not found in moTWNStockTbl
+2024-09-23 09:43:34.4928 INFO Row 11: StkCode = 4938 TT Equity, Split Length = 3
+2024-09-23 09:43:34.4928 INFO Stock Code 4938 not found in moTWNStockTbl
+2024-09-23 09:43:34.4928 INFO Row 12: StkCode = 6770 TT Equity, Split Length = 3
+2024-09-23 09:43:34.4928 INFO Stock Code 6770 not found in moTWNStockTbl
+2024-09-23 09:43:34.4928 INFO Row 13: StkCode = 1605 TT Equity, Split Length = 3
+2024-09-23 09:43:34.4928 INFO Stock Code 1605 not found in moTWNStockTbl
+2024-09-23 09:43:34.4928 INFO Row 14: StkCode = 2834 TT Equity, Split Length = 3
+2024-09-23 09:43:34.4928 INFO Stock Code 2834 not found in moTWNStockTbl
+2024-09-23 09:43:34.5098 INFO Row 15: StkCode = 5871 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5098 INFO Stock Code 5871 not found in moTWNStockTbl
+2024-09-23 09:43:34.5098 INFO Row 16: StkCode = 6005 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5098 INFO Stock Code 6005 not found in moTWNStockTbl
+2024-09-23 09:43:34.5098 INFO Row 17: StkCode = 4904 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5098 INFO Stock Code 4904 not found in moTWNStockTbl
+2024-09-23 09:43:34.5098 INFO Row 18: StkCode = 4958 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5098 INFO Stock Code 4958 not found in moTWNStockTbl
+2024-09-23 09:43:34.5098 INFO Row 19: StkCode = 1301 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5098 INFO Stock Code 1301 not found in moTWNStockTbl
+2024-09-23 09:43:34.5098 INFO Row 20: StkCode = 1802 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5098 INFO Stock Code 1802 not found in moTWNStockTbl
+2024-09-23 09:43:34.5098 INFO Row 21: StkCode = 1102 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5098 INFO Stock Code 1102 not found in moTWNStockTbl
+2024-09-23 09:43:34.5098 INFO Row 22: StkCode = 2886 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5098 INFO Stock Code 2886 not found in moTWNStockTbl
+2024-09-23 09:43:34.5257 INFO Row 23: StkCode = 2887 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5257 INFO Stock Code 2887 not found in moTWNStockTbl
+2024-09-23 09:43:34.5257 INFO Row 24: StkCode = 2408 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5257 INFO Stock Code 2408 not found in moTWNStockTbl
+2024-09-23 09:43:34.5257 INFO Row 25: StkCode = 2845 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5257 INFO Stock Code 2845 not found in moTWNStockTbl
+2024-09-23 09:43:34.5257 INFO Row 26: StkCode = 1717 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5257 INFO Stock Code 1717 not found in moTWNStockTbl
+2024-09-23 09:43:34.5257 INFO Row 27: StkCode = 2888 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5257 INFO Stock Code 2888 not found in moTWNStockTbl
+2024-09-23 09:43:34.5257 INFO Row 28: StkCode = 2303 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5257 INFO Stock Code 2303 not found in moTWNStockTbl
+2024-09-23 09:43:34.5257 INFO Row 29: StkCode = 3702 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5257 INFO Stock Code 3702 not found in moTWNStockTbl
+2024-09-23 09:43:34.5257 INFO Row 30: StkCode = 2892 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5257 INFO Stock Code 2892 not found in moTWNStockTbl
+2024-09-23 09:43:34.5407 INFO Row 31: StkCode = 1101 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5407 INFO Stock Code 1101 not found in moTWNStockTbl
+2024-09-23 09:43:34.5407 INFO Row 32: StkCode = 2002 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5407 INFO Stock Code 2002 not found in moTWNStockTbl
+2024-09-23 09:43:34.5407 INFO Row 33: StkCode = 1326 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5407 INFO Stock Code 1326 not found in moTWNStockTbl
+2024-09-23 09:43:34.5407 INFO Row 34: StkCode = 9910 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5407 INFO Stock Code 9910 not found in moTWNStockTbl
+2024-09-23 09:43:34.5407 INFO Row 35: StkCode = 2317 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5407 INFO Stock Code 2317 not found in moTWNStockTbl
+2024-09-23 09:43:34.5407 INFO Row 36: StkCode = 1590 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5407 INFO Stock Code 1590 not found in moTWNStockTbl
+2024-09-23 09:43:34.5407 INFO Row 37: StkCode = 2801 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5407 INFO Stock Code 2801 not found in moTWNStockTbl
+2024-09-23 09:43:34.5407 INFO Row 38: StkCode = 2890 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5407 INFO Stock Code 2890 not found in moTWNStockTbl
+2024-09-23 09:43:34.5407 INFO Row 39: StkCode = 1216 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5407 INFO Stock Code 1216 not found in moTWNStockTbl
+2024-09-23 09:43:34.5556 INFO Row 40: StkCode = 1303 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5556 INFO Stock Code 1303 not found in moTWNStockTbl
+2024-09-23 09:43:34.5556 INFO Row 41: StkCode = 8464 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5556 INFO Stock Code 8464 not found in moTWNStockTbl
+2024-09-23 09:43:34.5556 INFO Row 42: StkCode = 3037 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5556 INFO Stock Code 3037 not found in moTWNStockTbl
+2024-09-23 09:43:34.5556 INFO Row 43: StkCode = 2105 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5556 INFO Stock Code 2105 not found in moTWNStockTbl
+2024-09-23 09:43:34.5556 INFO Row 44: StkCode = 2356 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5556 INFO Stock Code 2356 not found in moTWNStockTbl
+2024-09-23 09:43:34.5556 INFO Row 45: StkCode = 2201 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5556 INFO Stock Code 2201 not found in moTWNStockTbl
+2024-09-23 09:43:34.5556 INFO Row 46: StkCode = 2882 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5556 INFO Stock Code 2882 not found in moTWNStockTbl
+2024-09-23 09:43:34.5556 INFO Row 47: StkCode = 2880 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5556 INFO Stock Code 2880 not found in moTWNStockTbl
+2024-09-23 09:43:34.5711 INFO Row 48: StkCode = 5269 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5711 INFO Stock Code 5269 not found in moTWNStockTbl
+2024-09-23 09:43:34.5711 INFO Row 49: StkCode = 1503 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5711 INFO Stock Code 1503 not found in moTWNStockTbl
+2024-09-23 09:43:34.5711 INFO Row 50: StkCode = 2353 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5711 INFO Stock Code 2353 not found in moTWNStockTbl
+2024-09-23 09:43:34.5711 INFO Row 51: StkCode = 9904 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5711 INFO Stock Code 9904 not found in moTWNStockTbl
+2024-09-23 09:43:34.5711 INFO Row 52: StkCode = 3481 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5711 INFO Stock Code 3481 not found in moTWNStockTbl
+2024-09-23 09:43:34.5711 INFO Row 53: StkCode = 3529 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5711 INFO Stock Code 3529 not found in moTWNStockTbl
+2024-09-23 09:43:34.5711 INFO Row 54: StkCode = 2347 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5711 INFO Stock Code 2347 not found in moTWNStockTbl
+2024-09-23 09:43:34.5711 INFO Row 55: StkCode = 1402 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5711 INFO Stock Code 1402 not found in moTWNStockTbl
+2024-09-23 09:43:34.5711 INFO Row 56: StkCode = 2301 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5711 INFO Stock Code 2301 not found in moTWNStockTbl
+2024-09-23 09:43:34.5881 INFO Row 57: StkCode = 6488 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5881 INFO Stock Code 6488 not found in moTWNStockTbl
+2024-09-23 09:43:34.5881 INFO Row 58: StkCode = 6415 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5881 INFO Stock Code 6415 not found in moTWNStockTbl
+2024-09-23 09:43:34.5881 INFO Row 59: StkCode = 2412 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5881 INFO Stock Code 2412 not found in moTWNStockTbl
+2024-09-23 09:43:34.5881 INFO Row 60: StkCode = 2379 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5881 INFO Stock Code 2379 not found in moTWNStockTbl
+2024-09-23 09:43:34.5881 INFO Row 61: StkCode = 3711 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5881 INFO Stock Code 3711 not found in moTWNStockTbl
+2024-09-23 09:43:34.5881 INFO Row 62: StkCode = 2327 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5881 INFO Stock Code 2327 not found in moTWNStockTbl
+2024-09-23 09:43:34.5881 INFO Row 63: StkCode = 2324 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5881 INFO Stock Code 2324 not found in moTWNStockTbl
+2024-09-23 09:43:34.5881 INFO Row 64: StkCode = 2382 TT Equity, Split Length = 3
+2024-09-23 09:43:34.5881 INFO Stock Code 2382 not found in moTWNStockTbl
+2024-09-23 09:43:34.6024 INFO Row 65: StkCode = 2409 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6024 INFO Stock Code 2409 not found in moTWNStockTbl
+2024-09-23 09:43:34.6024 INFO Row 66: StkCode = 1504 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6024 INFO Stock Code 1504 not found in moTWNStockTbl
+2024-09-23 09:43:34.6024 INFO Row 67: StkCode = 9921 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6024 INFO Stock Code 9921 not found in moTWNStockTbl
+2024-09-23 09:43:34.6024 INFO Row 68: StkCode = 6669 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6024 INFO Stock Code 6669 not found in moTWNStockTbl
+2024-09-23 09:43:34.6024 INFO Row 69: StkCode = 2354 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6024 INFO Stock Code 2354 not found in moTWNStockTbl
+2024-09-23 09:43:34.6024 INFO Row 70: StkCode = 9945 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6024 INFO Stock Code 9945 not found in moTWNStockTbl
+2024-09-23 09:43:34.6024 INFO Row 71: StkCode = 2376 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6024 INFO Stock Code 2376 not found in moTWNStockTbl
+2024-09-23 09:43:34.6024 INFO Row 72: StkCode = 2912 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6024 INFO Stock Code 2912 not found in moTWNStockTbl
+2024-09-23 09:43:34.6024 INFO Row 73: StkCode = 2308 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6024 INFO Stock Code 2308 not found in moTWNStockTbl
+2024-09-23 09:43:34.6024 INFO Row 74: StkCode = 2609 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6024 INFO Stock Code 2609 not found in moTWNStockTbl
+2024-09-23 09:43:34.6024 INFO Row 75: StkCode = 5274 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6024 INFO Stock Code 5274 not found in moTWNStockTbl
+2024-09-23 09:43:34.6024 INFO Row 76: StkCode = 2344 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6024 INFO Stock Code 2344 not found in moTWNStockTbl
+2024-09-23 09:43:34.6024 INFO Row 77: StkCode = 2049 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6024 INFO Stock Code 2049 not found in moTWNStockTbl
+2024-09-23 09:43:34.6024 INFO Row 78: StkCode = 3105 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6024 INFO Stock Code 3105 not found in moTWNStockTbl
+2024-09-23 09:43:34.6184 INFO Row 79: StkCode = 2610 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6184 INFO Stock Code 2610 not found in moTWNStockTbl
+2024-09-23 09:43:34.6184 INFO Row 80: StkCode = 8454 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6184 INFO Stock Code 8454 not found in moTWNStockTbl
+2024-09-23 09:43:34.6184 INFO Row 81: StkCode = 1722 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6184 INFO Stock Code 1722 not found in moTWNStockTbl
+2024-09-23 09:43:34.6184 INFO Row 82: StkCode = 2474 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6184 INFO Stock Code 2474 not found in moTWNStockTbl
+2024-09-23 09:43:34.6184 INFO Row 83: StkCode = 3034 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6184 INFO Stock Code 3034 not found in moTWNStockTbl
+2024-09-23 09:43:34.6184 INFO Row 84: StkCode = 5483 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6184 INFO Stock Code 5483 not found in moTWNStockTbl
+2024-09-23 09:43:34.6184 INFO Row 85: StkCode = 2383 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6184 INFO Stock Code 2383 not found in moTWNStockTbl
+2024-09-23 09:43:34.6184 INFO Row 86: StkCode = 2454 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6184 INFO Stock Code 2454 not found in moTWNStockTbl
+2024-09-23 09:43:34.6184 INFO Row 87: StkCode = 1434 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6184 INFO Stock Code 1434 not found in moTWNStockTbl
+2024-09-23 09:43:34.6184 INFO Row 88: StkCode = 3406 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6184 INFO Stock Code 3406 not found in moTWNStockTbl
+2024-09-23 09:43:34.6184 INFO Row 89: StkCode = 4743 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6184 INFO Stock Code 4743 not found in moTWNStockTbl
+2024-09-23 09:43:34.6184 INFO Row 90: StkCode = 2498 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6184 INFO Stock Code 2498 not found in moTWNStockTbl
+2024-09-23 09:43:34.6184 INFO Row 91: StkCode = 2492 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6184 INFO Stock Code 2492 not found in moTWNStockTbl
+2024-09-23 09:43:34.6349 INFO Row 92: StkCode = 9917 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6349 INFO Stock Code 9917 not found in moTWNStockTbl
+2024-09-23 09:43:34.6349 INFO Row 93: StkCode = 2615 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6349 INFO Stock Code 2615 not found in moTWNStockTbl
+2024-09-23 09:43:34.6349 INFO Row 94: StkCode = 2377 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6349 INFO Stock Code 2377 not found in moTWNStockTbl
+2024-09-23 09:43:34.6349 INFO Row 95: StkCode = 2603 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6349 INFO Stock Code 2603 not found in moTWNStockTbl
+2024-09-23 09:43:34.6349 INFO Row 96: StkCode = 3017 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6349 INFO Stock Code 3017 not found in moTWNStockTbl
+2024-09-23 09:43:34.6349 INFO Row 97: StkCode = 8046 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6349 INFO Stock Code 8046 not found in moTWNStockTbl
+2024-09-23 09:43:34.6349 INFO Row 98: StkCode = 6409 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6349 INFO Stock Code 6409 not found in moTWNStockTbl
+2024-09-23 09:43:34.6349 INFO Row 99: StkCode = 3045 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6349 INFO Stock Code 3045 not found in moTWNStockTbl
+2024-09-23 09:43:34.6349 INFO Row 100: StkCode = 2449 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6349 INFO Stock Code 2449 not found in moTWNStockTbl
+2024-09-23 09:43:34.6349 INFO Row 101: StkCode = 2385 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6349 INFO Stock Code 2385 not found in moTWNStockTbl
+2024-09-23 09:43:34.6349 INFO Row 102: StkCode = 2371 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6349 INFO Stock Code 2371 not found in moTWNStockTbl
+2024-09-23 09:43:34.6349 INFO Row 103: StkCode = 3714 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6349 INFO Stock Code 3714 not found in moTWNStockTbl
+2024-09-23 09:43:34.6349 INFO Row 104: StkCode = 1476 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6349 INFO Stock Code 1476 not found in moTWNStockTbl
+2024-09-23 09:43:34.6508 INFO Row 105: StkCode = 5347 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6508 INFO Stock Code 5347 not found in moTWNStockTbl
+2024-09-23 09:43:34.6508 INFO Row 106: StkCode = 2207 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6508 INFO Stock Code 2207 not found in moTWNStockTbl
+2024-09-23 09:43:34.6508 INFO Row 107: StkCode = 3653 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6508 INFO Stock Code 3653 not found in moTWNStockTbl
+2024-09-23 09:43:34.6508 INFO Row 108: StkCode = 2357 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6508 INFO Stock Code 2357 not found in moTWNStockTbl
+2024-09-23 09:43:34.6508 INFO Row 109: StkCode = 3008 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6508 INFO Stock Code 3008 not found in moTWNStockTbl
+2024-09-23 09:43:34.6508 INFO Row 110: StkCode = 3661 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6508 INFO Stock Code 3661 not found in moTWNStockTbl
+2024-09-23 09:43:34.6508 INFO Row 111: StkCode = 6446 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6508 INFO Stock Code 6446 not found in moTWNStockTbl
+2024-09-23 09:43:34.6508 INFO Row 112: StkCode = 2606 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6508 INFO Stock Code 2606 not found in moTWNStockTbl
+2024-09-23 09:43:34.6508 INFO Row 113: StkCode = 4966 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6508 INFO Stock Code 4966 not found in moTWNStockTbl
+2024-09-23 09:43:34.6508 INFO Row 114: StkCode = 2345 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6508 INFO Stock Code 2345 not found in moTWNStockTbl
+2024-09-23 09:43:34.6508 INFO Row 115: StkCode = 2451 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6508 INFO Stock Code 2451 not found in moTWNStockTbl
+2024-09-23 09:43:34.6508 INFO Row 116: StkCode = 2395 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6508 INFO Stock Code 2395 not found in moTWNStockTbl
+2024-09-23 09:43:34.6508 INFO Row 117: StkCode = 1519 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6508 INFO Stock Code 1519 not found in moTWNStockTbl
+2024-09-23 09:43:34.6508 INFO Row 118: StkCode = 2204 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6508 INFO Stock Code 2204 not found in moTWNStockTbl
+2024-09-23 09:43:34.6674 INFO Row 119: StkCode = 3532 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6674 INFO Stock Code 3532 not found in moTWNStockTbl
+2024-09-23 09:43:34.6674 INFO Row 120: StkCode = 3533 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6674 INFO Stock Code 3533 not found in moTWNStockTbl
+2024-09-23 09:43:34.6674 INFO Row 121: StkCode = 3443 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6674 INFO Stock Code 3443 not found in moTWNStockTbl
+2024-09-23 09:43:34.6674 INFO Row 122: StkCode = 6781 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6674 INFO Stock Code 6781 not found in moTWNStockTbl
+2024-09-23 09:43:34.6674 INFO Row 123: StkCode = 3293 TT Equity, Split Length = 3
+2024-09-23 09:43:34.6674 INFO Stock Code 3293 not found in moTWNStockTbl
+2024-09-23 10:59:10.1531 INFO System started
+2024-09-23 10:59:19.7545 INFO Loading Pre File: D:\Allen\FTSE_BBG_Version_DQ2\FTCRTWRPNU as of Sep 23 20241.xlsx
+2024-09-23 10:59:20.7715 INFO Pre File rowCount: 129, colCount: 6
+2024-09-23 10:59:20.7715 INFO Row 2: StkCode = 2330 Equity, Split Length = 2
+2024-09-23 10:59:20.7745 INFO Row 3: StkCode = 2317 Equity, Split Length = 2
+2024-09-23 10:59:20.7745 INFO Row 4: StkCode = 2454 Equity, Split Length = 2
+2024-09-23 10:59:20.7745 INFO Row 5: StkCode = 2308 Equity, Split Length = 2
+2024-09-23 10:59:20.7745 INFO Row 6: StkCode = 2881 Equity, Split Length = 2
+2024-09-23 10:59:20.7745 INFO Row 7: StkCode = 2382 Equity, Split Length = 2
+2024-09-23 10:59:20.7745 INFO Row 8: StkCode = 2303 Equity, Split Length = 2
+2024-09-23 10:59:20.7745 INFO Row 9: StkCode = 2882 Equity, Split Length = 2
+2024-09-23 10:59:20.7745 INFO Row 10: StkCode = 2891 Equity, Split Length = 2
+2024-09-23 10:59:20.7745 INFO Row 11: StkCode = 3711 Equity, Split Length = 2
+2024-09-23 10:59:20.7745 INFO Row 12: StkCode = 2412 Equity, Split Length = 2
+2024-09-23 10:59:20.7745 INFO Row 13: StkCode = 2886 Equity, Split Length = 2
+2024-09-23 10:59:20.7745 INFO Row 14: StkCode = 2884 Equity, Split Length = 2
+2024-09-23 10:59:20.7904 INFO Row 15: StkCode = 1216 Equity, Split Length = 2
+2024-09-23 10:59:20.7904 INFO Row 16: StkCode = 2357 Equity, Split Length = 2
+2024-09-23 10:59:20.7904 INFO Row 17: StkCode = 2885 Equity, Split Length = 2
+2024-09-23 10:59:20.7904 INFO Row 18: StkCode = 2892 Equity, Split Length = 2
+2024-09-23 10:59:20.7904 INFO Row 19: StkCode = 3034 Equity, Split Length = 2
+2024-09-23 10:59:20.7904 INFO Row 20: StkCode = 2345 Equity, Split Length = 2
+2024-09-23 10:59:20.7904 INFO Row 21: StkCode = 2890 Equity, Split Length = 2
+2024-09-23 10:59:20.7904 INFO Row 22: StkCode = 5880 Equity, Split Length = 2
+2024-09-23 10:59:20.7904 INFO Row 23: StkCode = 2327 Equity, Split Length = 2
+2024-09-23 10:59:20.7904 INFO Row 24: StkCode = 3231 Equity, Split Length = 2
+2024-09-23 10:59:20.7904 INFO Row 25: StkCode = 2880 Equity, Split Length = 2
+2024-09-23 10:59:20.7904 INFO Row 26: StkCode = 3008 Equity, Split Length = 2
+2024-09-23 10:59:20.8054 INFO Row 27: StkCode = 2883 Equity, Split Length = 2
+2024-09-23 10:59:20.8054 INFO Row 28: StkCode = 8069 Equity, Split Length = 2
+2024-09-23 10:59:20.8054 INFO Row 29: StkCode = 2002 Equity, Split Length = 2
+2024-09-23 10:59:20.8054 INFO Row 30: StkCode = 2887 Equity, Split Length = 2
+2024-09-23 10:59:20.8054 INFO Row 31: StkCode = 2379 Equity, Split Length = 2
+2024-09-23 10:59:20.8054 INFO Row 32: StkCode = 1303 Equity, Split Length = 2
+2024-09-23 10:59:20.8054 INFO Row 33: StkCode = 2207 Equity, Split Length = 2
+2024-09-23 10:59:20.8054 INFO Row 34: StkCode = 1101 Equity, Split Length = 2
+2024-09-23 10:59:20.8054 INFO Row 35: StkCode = 5871 Equity, Split Length = 2
+2024-09-23 10:59:20.8054 INFO Row 36: StkCode = 4938 Equity, Split Length = 2
+2024-09-23 10:59:20.8054 INFO Row 37: StkCode = 2888 Equity, Split Length = 2
+2024-09-23 10:59:20.8214 INFO Row 38: StkCode = 2301 Equity, Split Length = 2
+2024-09-23 10:59:20.8214 INFO Row 39: StkCode = 2603 Equity, Split Length = 2
+2024-09-23 10:59:20.8214 INFO Row 40: StkCode = 3037 Equity, Split Length = 2
+2024-09-23 10:59:20.8214 INFO Row 41: StkCode = 6446 Equity, Split Length = 2
+2024-09-23 10:59:20.8214 INFO Row 42: StkCode = 1301 Equity, Split Length = 2
+2024-09-23 10:59:20.8214 INFO Row 43: StkCode = 3661 Equity, Split Length = 2
+2024-09-23 10:59:20.8214 INFO Row 44: StkCode = 3045 Equity, Split Length = 2
+2024-09-23 10:59:20.8214 INFO Row 45: StkCode = 2912 Equity, Split Length = 2
+2024-09-23 10:59:20.8214 INFO Row 46: StkCode = 4904 Equity, Split Length = 2
+2024-09-23 10:59:20.8214 INFO Row 47: StkCode = 3293 Equity, Split Length = 2
+2024-09-23 10:59:20.8214 INFO Row 48: StkCode = 3017 Equity, Split Length = 2
+2024-09-23 10:59:20.8214 INFO Row 49: StkCode = 6669 Equity, Split Length = 2
+2024-09-23 10:59:20.8214 INFO Row 50: StkCode = 2395 Equity, Split Length = 2
+2024-09-23 10:59:20.8383 INFO Row 51: StkCode = 3653 Equity, Split Length = 2
+2024-09-23 10:59:20.8383 INFO Row 52: StkCode = 5876 Equity, Split Length = 2
+2024-09-23 10:59:20.8383 INFO Row 53: StkCode = 2383 Equity, Split Length = 2
+2024-09-23 10:59:20.8383 INFO Row 54: StkCode = 6409 Equity, Split Length = 2
+2024-09-23 10:59:20.8383 INFO Row 55: StkCode = 3529 Equity, Split Length = 2
+2024-09-23 10:59:20.8383 INFO Row 56: StkCode = 2474 Equity, Split Length = 2
+2024-09-23 10:59:20.8383 INFO Row 57: StkCode = 6415 Equity, Split Length = 2
+2024-09-23 10:59:20.8383 INFO Row 58: StkCode = 1326 Equity, Split Length = 2
+2024-09-23 10:59:20.8383 INFO Row 59: StkCode = 2324 Equity, Split Length = 2
+2024-09-23 10:59:20.8383 INFO Row 60: StkCode = 5274 Equity, Split Length = 2
+2024-09-23 10:59:20.8383 INFO Row 61: StkCode = 2801 Equity, Split Length = 2
+2024-09-23 10:59:20.8523 INFO Row 62: StkCode = 2376 Equity, Split Length = 2
+2024-09-23 10:59:20.8523 INFO Row 63: StkCode = 2449 Equity, Split Length = 2
+2024-09-23 10:59:20.8523 INFO Row 64: StkCode = 2377 Equity, Split Length = 2
+2024-09-23 10:59:20.8523 INFO Row 65: StkCode = 2353 Equity, Split Length = 2
+2024-09-23 10:59:20.8523 INFO Row 66: StkCode = 2409 Equity, Split Length = 2
+2024-09-23 10:59:20.8523 INFO Row 67: StkCode = 3481 Equity, Split Length = 2
+2024-09-23 10:59:20.8523 INFO Row 68: StkCode = 6488 Equity, Split Length = 2
+2024-09-23 10:59:20.8523 INFO Row 69: StkCode = 2609 Equity, Split Length = 2
+2024-09-23 10:59:20.8523 INFO Row 70: StkCode = 2356 Equity, Split Length = 2
+2024-09-23 10:59:20.8523 INFO Row 71: StkCode = 3702 Equity, Split Length = 2
+2024-09-23 10:59:20.8523 INFO Row 72: StkCode = 1476 Equity, Split Length = 2
+2024-09-23 10:59:20.8523 INFO Row 73: StkCode = 1102 Equity, Split Length = 2
+2024-09-23 10:59:20.8523 INFO Row 74: StkCode = 1402 Equity, Split Length = 2
+2024-09-23 10:59:20.8523 INFO Row 75: StkCode = 1590 Equity, Split Length = 2
+2024-09-23 10:59:20.8682 INFO Row 76: StkCode = 3533 Equity, Split Length = 2
+2024-09-23 10:59:20.8682 INFO Row 77: StkCode = 2371 Equity, Split Length = 2
+2024-09-23 10:59:20.8682 INFO Row 78: StkCode = 2618 Equity, Split Length = 2
+2024-09-23 10:59:20.8682 INFO Row 79: StkCode = 2347 Equity, Split Length = 2
+2024-09-23 10:59:20.8682 INFO Row 80: StkCode = 5347 Equity, Split Length = 2
+2024-09-23 10:59:20.8682 INFO Row 81: StkCode = 2834 Equity, Split Length = 2
+2024-09-23 10:59:20.8682 INFO Row 82: StkCode = 2385 Equity, Split Length = 2
+2024-09-23 10:59:20.8682 INFO Row 83: StkCode = 6239 Equity, Split Length = 2
+2024-09-23 10:59:20.8682 INFO Row 84: StkCode = 2105 Equity, Split Length = 2
+2024-09-23 10:59:20.8682 INFO Row 85: StkCode = 3443 Equity, Split Length = 2
+2024-09-23 10:59:20.8682 INFO Row 86: StkCode = 5483 Equity, Split Length = 2
+2024-09-23 10:59:20.8682 INFO Row 87: StkCode = 1605 Equity, Split Length = 2
+2024-09-23 10:59:20.8682 INFO Row 88: StkCode = 9904 Equity, Split Length = 2
+2024-09-23 10:59:20.8837 INFO Row 89: StkCode = 9910 Equity, Split Length = 2
+2024-09-23 10:59:20.8837 INFO Row 90: StkCode = 1519 Equity, Split Length = 2
+2024-09-23 10:59:20.8837 INFO Row 91: StkCode = 2615 Equity, Split Length = 2
+2024-09-23 10:59:20.8837 INFO Row 92: StkCode = 9945 Equity, Split Length = 2
+2024-09-23 10:59:20.8837 INFO Row 93: StkCode = 4958 Equity, Split Length = 2
+2024-09-23 10:59:20.8837 INFO Row 94: StkCode = 2354 Equity, Split Length = 2
+2024-09-23 10:59:20.8837 INFO Row 95: StkCode = 9921 Equity, Split Length = 2
+2024-09-23 10:59:20.8837 INFO Row 96: StkCode = 6505 Equity, Split Length = 2
+2024-09-23 10:59:20.8837 INFO Row 97: StkCode = 8464 Equity, Split Length = 2
+2024-09-23 10:59:20.8837 INFO Row 98: StkCode = 1504 Equity, Split Length = 2
+2024-09-23 10:59:20.8837 INFO Row 99: StkCode = 6770 Equity, Split Length = 2
+2024-09-23 10:59:20.8837 INFO Row 100: StkCode = 2344 Equity, Split Length = 2
+2024-09-23 10:59:20.8837 INFO Row 101: StkCode = 1503 Equity, Split Length = 2
+2024-09-23 10:59:20.8837 INFO Row 102: StkCode = 2633 Equity, Split Length = 2
+2024-09-23 10:59:20.8837 INFO Row 103: StkCode = 5269 Equity, Split Length = 2
+2024-09-23 10:59:20.9006 INFO Row 104: StkCode = 2610 Equity, Split Length = 2
+2024-09-23 10:59:20.9006 INFO Row 105: StkCode = 2049 Equity, Split Length = 2
+2024-09-23 10:59:20.9006 INFO Row 106: StkCode = 4966 Equity, Split Length = 2
+2024-09-23 10:59:20.9006 INFO Row 107: StkCode = 3105 Equity, Split Length = 2
+2024-09-23 10:59:20.9006 INFO Row 108: StkCode = 4743 Equity, Split Length = 2
+2024-09-23 10:59:20.9006 INFO Row 109: StkCode = 2408 Equity, Split Length = 2
+2024-09-23 10:59:20.9006 INFO Row 110: StkCode = 6005 Equity, Split Length = 2
+2024-09-23 10:59:20.9006 INFO Row 111: StkCode = 1722 Equity, Split Length = 2
+2024-09-23 10:59:20.9006 INFO Row 112: StkCode = 3406 Equity, Split Length = 2
+2024-09-23 10:59:20.9006 INFO Row 113: StkCode = 9917 Equity, Split Length = 2
+2024-09-23 10:59:20.9006 INFO Row 114: StkCode = 2492 Equity, Split Length = 2
+2024-09-23 10:59:20.9006 INFO Row 115: StkCode = 2201 Equity, Split Length = 2
+2024-09-23 10:59:20.9006 INFO Row 116: StkCode = 2498 Equity, Split Length = 2
+2024-09-23 10:59:20.9006 INFO Row 117: StkCode = 2845 Equity, Split Length = 2
+2024-09-23 10:59:20.9006 INFO Row 118: StkCode = 3714 Equity, Split Length = 2
+2024-09-23 10:59:20.9176 INFO Row 119: StkCode = 1717 Equity, Split Length = 2
+2024-09-23 10:59:20.9176 INFO Row 120: StkCode = 8454 Equity, Split Length = 2
+2024-09-23 10:59:20.9176 INFO Row 121: StkCode = 8046 Equity, Split Length = 2
+2024-09-23 10:59:20.9176 INFO Row 122: StkCode = 2451 Equity, Split Length = 2
+2024-09-23 10:59:20.9176 INFO Row 123: StkCode = 2606 Equity, Split Length = 2
+2024-09-23 10:59:20.9176 INFO Row 124: StkCode = 1802 Equity, Split Length = 2
+2024-09-23 10:59:20.9176 INFO Row 125: StkCode = 1434 Equity, Split Length = 2
+2024-09-23 10:59:20.9176 INFO Row 126: StkCode = 2204 Equity, Split Length = 2
+2024-09-23 10:59:20.9176 INFO Row 127: StkCode = 6781 Equity, Split Length = 2
+2024-09-23 10:59:20.9176 INFO Row 128: StkCode = 3532 Equity, Split Length = 2
+2024-09-23 10:59:20.9176 INFO Row 129: StkCode = 2227 Equity, Split Length = 2
+2024-09-23 10:59:20.9405 INFO Loading Now File: D:\Allen\FTSE_BBG_Version\FTCRTWRP as of Sep 23 20241.xlsx
+2024-09-23 10:59:22.0847 INFO Now File rowCount: 123, colCount: 6
+2024-09-23 10:59:22.0867 INFO Row 2: StkCode = 2881 TT Equity, Split Length = 3
+2024-09-23 10:59:22.0867 INFO Stock Code 2881 not found in moTWNStockTbl
+2024-09-23 10:59:22.0867 INFO Row 3: StkCode = 2884 TT Equity, Split Length = 3
+2024-09-23 10:59:22.0867 INFO Stock Code 2884 not found in moTWNStockTbl
+2024-09-23 10:59:22.0867 INFO Row 4: StkCode = 2330 TT Equity, Split Length = 3
+2024-09-23 10:59:22.0867 INFO Stock Code 2330 not found in moTWNStockTbl
+2024-09-23 10:59:22.0867 INFO Row 5: StkCode = 2891 TT Equity, Split Length = 3
+2024-09-23 10:59:22.0867 INFO Stock Code 2891 not found in moTWNStockTbl
+2024-09-23 10:59:22.0867 INFO Row 6: StkCode = 2618 TT Equity, Split Length = 3
+2024-09-23 10:59:22.0867 INFO Stock Code 2618 not found in moTWNStockTbl
+2024-09-23 10:59:22.0867 INFO Row 7: StkCode = 2883 TT Equity, Split Length = 3
+2024-09-23 10:59:22.0867 INFO Stock Code 2883 not found in moTWNStockTbl
+2024-09-23 10:59:22.0867 INFO Row 8: StkCode = 2633 TT Equity, Split Length = 3
+2024-09-23 10:59:22.0867 INFO Stock Code 2633 not found in moTWNStockTbl
+2024-09-23 10:59:22.0867 INFO Row 9: StkCode = 5876 TT Equity, Split Length = 3
+2024-09-23 10:59:22.0867 INFO Stock Code 5876 not found in moTWNStockTbl
+2024-09-23 10:59:22.0867 INFO Row 10: StkCode = 2885 TT Equity, Split Length = 3
+2024-09-23 10:59:22.0867 INFO Stock Code 2885 not found in moTWNStockTbl
+2024-09-23 10:59:22.0867 INFO Row 11: StkCode = 4938 TT Equity, Split Length = 3
+2024-09-23 10:59:22.0867 INFO Stock Code 4938 not found in moTWNStockTbl
+2024-09-23 10:59:22.0867 INFO Row 12: StkCode = 6770 TT Equity, Split Length = 3
+2024-09-23 10:59:22.0867 INFO Stock Code 6770 not found in moTWNStockTbl
+2024-09-23 10:59:22.0867 INFO Row 13: StkCode = 1605 TT Equity, Split Length = 3
+2024-09-23 10:59:22.0867 INFO Stock Code 1605 not found in moTWNStockTbl
+2024-09-23 10:59:22.0867 INFO Row 14: StkCode = 2834 TT Equity, Split Length = 3
+2024-09-23 10:59:22.0867 INFO Stock Code 2834 not found in moTWNStockTbl
+2024-09-23 10:59:22.0867 INFO Row 15: StkCode = 5871 TT Equity, Split Length = 3
+2024-09-23 10:59:22.0867 INFO Stock Code 5871 not found in moTWNStockTbl
+2024-09-23 10:59:22.1026 INFO Row 16: StkCode = 6005 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1026 INFO Stock Code 6005 not found in moTWNStockTbl
+2024-09-23 10:59:22.1026 INFO Row 17: StkCode = 4904 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1026 INFO Stock Code 4904 not found in moTWNStockTbl
+2024-09-23 10:59:22.1026 INFO Row 18: StkCode = 4958 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1026 INFO Stock Code 4958 not found in moTWNStockTbl
+2024-09-23 10:59:22.1026 INFO Row 19: StkCode = 1301 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1026 INFO Stock Code 1301 not found in moTWNStockTbl
+2024-09-23 10:59:22.1026 INFO Row 20: StkCode = 1802 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1026 INFO Stock Code 1802 not found in moTWNStockTbl
+2024-09-23 10:59:22.1026 INFO Row 21: StkCode = 1102 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1026 INFO Stock Code 1102 not found in moTWNStockTbl
+2024-09-23 10:59:22.1026 INFO Row 22: StkCode = 2886 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1026 INFO Stock Code 2886 not found in moTWNStockTbl
+2024-09-23 10:59:22.1026 INFO Row 23: StkCode = 2887 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1026 INFO Stock Code 2887 not found in moTWNStockTbl
+2024-09-23 10:59:22.1026 INFO Row 24: StkCode = 2408 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1026 INFO Stock Code 2408 not found in moTWNStockTbl
+2024-09-23 10:59:22.1026 INFO Row 25: StkCode = 2845 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1026 INFO Stock Code 2845 not found in moTWNStockTbl
+2024-09-23 10:59:22.1026 INFO Row 26: StkCode = 1717 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1186 INFO Stock Code 1717 not found in moTWNStockTbl
+2024-09-23 10:59:22.1186 INFO Row 27: StkCode = 2888 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1186 INFO Stock Code 2888 not found in moTWNStockTbl
+2024-09-23 10:59:22.1186 INFO Row 28: StkCode = 2303 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1186 INFO Stock Code 2303 not found in moTWNStockTbl
+2024-09-23 10:59:22.1186 INFO Row 29: StkCode = 3702 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1186 INFO Stock Code 3702 not found in moTWNStockTbl
+2024-09-23 10:59:22.1186 INFO Row 30: StkCode = 2892 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1186 INFO Stock Code 2892 not found in moTWNStockTbl
+2024-09-23 10:59:22.1186 INFO Row 31: StkCode = 1101 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1186 INFO Stock Code 1101 not found in moTWNStockTbl
+2024-09-23 10:59:22.1186 INFO Row 32: StkCode = 2002 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1186 INFO Stock Code 2002 not found in moTWNStockTbl
+2024-09-23 10:59:22.1186 INFO Row 33: StkCode = 1326 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1186 INFO Stock Code 1326 not found in moTWNStockTbl
+2024-09-23 10:59:22.1186 INFO Row 34: StkCode = 9910 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1186 INFO Stock Code 9910 not found in moTWNStockTbl
+2024-09-23 10:59:22.1186 INFO Row 35: StkCode = 2317 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1186 INFO Stock Code 2317 not found in moTWNStockTbl
+2024-09-23 10:59:22.1186 INFO Row 36: StkCode = 1590 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1186 INFO Stock Code 1590 not found in moTWNStockTbl
+2024-09-23 10:59:22.1186 INFO Row 37: StkCode = 2801 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1186 INFO Stock Code 2801 not found in moTWNStockTbl
+2024-09-23 10:59:22.1186 INFO Row 38: StkCode = 2890 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1186 INFO Stock Code 2890 not found in moTWNStockTbl
+2024-09-23 10:59:22.1336 INFO Row 39: StkCode = 1216 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1336 INFO Stock Code 1216 not found in moTWNStockTbl
+2024-09-23 10:59:22.1336 INFO Row 40: StkCode = 1303 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1336 INFO Stock Code 1303 not found in moTWNStockTbl
+2024-09-23 10:59:22.1336 INFO Row 41: StkCode = 8464 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1336 INFO Stock Code 8464 not found in moTWNStockTbl
+2024-09-23 10:59:22.1336 INFO Row 42: StkCode = 3037 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1336 INFO Stock Code 3037 not found in moTWNStockTbl
+2024-09-23 10:59:22.1336 INFO Row 43: StkCode = 2105 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1336 INFO Stock Code 2105 not found in moTWNStockTbl
+2024-09-23 10:59:22.1336 INFO Row 44: StkCode = 2356 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1336 INFO Stock Code 2356 not found in moTWNStockTbl
+2024-09-23 10:59:22.1336 INFO Row 45: StkCode = 2201 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1336 INFO Stock Code 2201 not found in moTWNStockTbl
+2024-09-23 10:59:22.1336 INFO Row 46: StkCode = 2882 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1336 INFO Stock Code 2882 not found in moTWNStockTbl
+2024-09-23 10:59:22.1336 INFO Row 47: StkCode = 2880 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1336 INFO Stock Code 2880 not found in moTWNStockTbl
+2024-09-23 10:59:22.1336 INFO Row 48: StkCode = 5269 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1336 INFO Stock Code 5269 not found in moTWNStockTbl
+2024-09-23 10:59:22.1336 INFO Row 49: StkCode = 1503 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1336 INFO Stock Code 1503 not found in moTWNStockTbl
+2024-09-23 10:59:22.1336 INFO Row 50: StkCode = 2353 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1336 INFO Stock Code 2353 not found in moTWNStockTbl
+2024-09-23 10:59:22.1495 INFO Row 51: StkCode = 9904 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1495 INFO Stock Code 9904 not found in moTWNStockTbl
+2024-09-23 10:59:22.1495 INFO Row 52: StkCode = 3481 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1495 INFO Stock Code 3481 not found in moTWNStockTbl
+2024-09-23 10:59:22.1495 INFO Row 53: StkCode = 3529 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1495 INFO Stock Code 3529 not found in moTWNStockTbl
+2024-09-23 10:59:22.1495 INFO Row 54: StkCode = 2347 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1495 INFO Stock Code 2347 not found in moTWNStockTbl
+2024-09-23 10:59:22.1495 INFO Row 55: StkCode = 1402 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1495 INFO Stock Code 1402 not found in moTWNStockTbl
+2024-09-23 10:59:22.1495 INFO Row 56: StkCode = 2301 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1495 INFO Stock Code 2301 not found in moTWNStockTbl
+2024-09-23 10:59:22.1495 INFO Row 57: StkCode = 6488 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1495 INFO Stock Code 6488 not found in moTWNStockTbl
+2024-09-23 10:59:22.1495 INFO Row 58: StkCode = 6415 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1495 INFO Stock Code 6415 not found in moTWNStockTbl
+2024-09-23 10:59:22.1495 INFO Row 59: StkCode = 2412 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1495 INFO Stock Code 2412 not found in moTWNStockTbl
+2024-09-23 10:59:22.1665 INFO Row 60: StkCode = 2379 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1665 INFO Stock Code 2379 not found in moTWNStockTbl
+2024-09-23 10:59:22.1665 INFO Row 61: StkCode = 3711 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1665 INFO Stock Code 3711 not found in moTWNStockTbl
+2024-09-23 10:59:22.1665 INFO Row 62: StkCode = 2327 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1665 INFO Stock Code 2327 not found in moTWNStockTbl
+2024-09-23 10:59:22.1665 INFO Row 63: StkCode = 2324 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1665 INFO Stock Code 2324 not found in moTWNStockTbl
+2024-09-23 10:59:22.1665 INFO Row 64: StkCode = 2382 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1665 INFO Stock Code 2382 not found in moTWNStockTbl
+2024-09-23 10:59:22.1665 INFO Row 65: StkCode = 2409 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1665 INFO Stock Code 2409 not found in moTWNStockTbl
+2024-09-23 10:59:22.1665 INFO Row 66: StkCode = 1504 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1665 INFO Stock Code 1504 not found in moTWNStockTbl
+2024-09-23 10:59:22.1665 INFO Row 67: StkCode = 9921 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1665 INFO Stock Code 9921 not found in moTWNStockTbl
+2024-09-23 10:59:22.1665 INFO Row 68: StkCode = 6669 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1665 INFO Stock Code 6669 not found in moTWNStockTbl
+2024-09-23 10:59:22.1665 INFO Row 69: StkCode = 2354 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1665 INFO Stock Code 2354 not found in moTWNStockTbl
+2024-09-23 10:59:22.1814 INFO Row 70: StkCode = 9945 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1814 INFO Stock Code 9945 not found in moTWNStockTbl
+2024-09-23 10:59:22.1814 INFO Row 71: StkCode = 2376 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1814 INFO Stock Code 2376 not found in moTWNStockTbl
+2024-09-23 10:59:22.1814 INFO Row 72: StkCode = 2912 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1814 INFO Stock Code 2912 not found in moTWNStockTbl
+2024-09-23 10:59:22.1814 INFO Row 73: StkCode = 2308 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1814 INFO Stock Code 2308 not found in moTWNStockTbl
+2024-09-23 10:59:22.1814 INFO Row 74: StkCode = 2609 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1814 INFO Stock Code 2609 not found in moTWNStockTbl
+2024-09-23 10:59:22.1814 INFO Row 75: StkCode = 5274 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1814 INFO Stock Code 5274 not found in moTWNStockTbl
+2024-09-23 10:59:22.1814 INFO Row 76: StkCode = 2344 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1814 INFO Stock Code 2344 not found in moTWNStockTbl
+2024-09-23 10:59:22.1814 INFO Row 77: StkCode = 2049 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1814 INFO Stock Code 2049 not found in moTWNStockTbl
+2024-09-23 10:59:22.1814 INFO Row 78: StkCode = 3105 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1814 INFO Stock Code 3105 not found in moTWNStockTbl
+2024-09-23 10:59:22.1814 INFO Row 79: StkCode = 2610 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1814 INFO Stock Code 2610 not found in moTWNStockTbl
+2024-09-23 10:59:22.1964 INFO Row 80: StkCode = 8454 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1964 INFO Stock Code 8454 not found in moTWNStockTbl
+2024-09-23 10:59:22.1964 INFO Row 81: StkCode = 1722 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1964 INFO Stock Code 1722 not found in moTWNStockTbl
+2024-09-23 10:59:22.1964 INFO Row 82: StkCode = 2474 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1964 INFO Stock Code 2474 not found in moTWNStockTbl
+2024-09-23 10:59:22.1964 INFO Row 83: StkCode = 3034 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1964 INFO Stock Code 3034 not found in moTWNStockTbl
+2024-09-23 10:59:22.1964 INFO Row 84: StkCode = 5483 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1964 INFO Stock Code 5483 not found in moTWNStockTbl
+2024-09-23 10:59:22.1964 INFO Row 85: StkCode = 2383 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1964 INFO Stock Code 2383 not found in moTWNStockTbl
+2024-09-23 10:59:22.1964 INFO Row 86: StkCode = 2454 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1964 INFO Stock Code 2454 not found in moTWNStockTbl
+2024-09-23 10:59:22.1964 INFO Row 87: StkCode = 1434 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1964 INFO Stock Code 1434 not found in moTWNStockTbl
+2024-09-23 10:59:22.1964 INFO Row 88: StkCode = 3406 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1964 INFO Stock Code 3406 not found in moTWNStockTbl
+2024-09-23 10:59:22.1964 INFO Row 89: StkCode = 4743 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1964 INFO Stock Code 4743 not found in moTWNStockTbl
+2024-09-23 10:59:22.1964 INFO Row 90: StkCode = 2498 TT Equity, Split Length = 3
+2024-09-23 10:59:22.1964 INFO Stock Code 2498 not found in moTWNStockTbl
+2024-09-23 10:59:22.2123 INFO Row 91: StkCode = 2492 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2123 INFO Stock Code 2492 not found in moTWNStockTbl
+2024-09-23 10:59:22.2123 INFO Row 92: StkCode = 9917 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2123 INFO Stock Code 9917 not found in moTWNStockTbl
+2024-09-23 10:59:22.2123 INFO Row 93: StkCode = 2615 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2123 INFO Stock Code 2615 not found in moTWNStockTbl
+2024-09-23 10:59:22.2123 INFO Row 94: StkCode = 2377 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2123 INFO Stock Code 2377 not found in moTWNStockTbl
+2024-09-23 10:59:22.2123 INFO Row 95: StkCode = 2603 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2123 INFO Stock Code 2603 not found in moTWNStockTbl
+2024-09-23 10:59:22.2123 INFO Row 96: StkCode = 3017 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2123 INFO Stock Code 3017 not found in moTWNStockTbl
+2024-09-23 10:59:22.2123 INFO Row 97: StkCode = 8046 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2123 INFO Stock Code 8046 not found in moTWNStockTbl
+2024-09-23 10:59:22.2123 INFO Row 98: StkCode = 6409 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2123 INFO Stock Code 6409 not found in moTWNStockTbl
+2024-09-23 10:59:22.2123 INFO Row 99: StkCode = 3045 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2123 INFO Stock Code 3045 not found in moTWNStockTbl
+2024-09-23 10:59:22.2123 INFO Row 100: StkCode = 2449 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2123 INFO Stock Code 2449 not found in moTWNStockTbl
+2024-09-23 10:59:22.2123 INFO Row 101: StkCode = 2385 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2123 INFO Stock Code 2385 not found in moTWNStockTbl
+2024-09-23 10:59:22.2283 INFO Row 102: StkCode = 2371 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2283 INFO Stock Code 2371 not found in moTWNStockTbl
+2024-09-23 10:59:22.2283 INFO Row 103: StkCode = 3714 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2283 INFO Stock Code 3714 not found in moTWNStockTbl
+2024-09-23 10:59:22.2283 INFO Row 104: StkCode = 1476 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2283 INFO Stock Code 1476 not found in moTWNStockTbl
+2024-09-23 10:59:22.2283 INFO Row 105: StkCode = 5347 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2283 INFO Stock Code 5347 not found in moTWNStockTbl
+2024-09-23 10:59:22.2283 INFO Row 106: StkCode = 2207 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2283 INFO Stock Code 2207 not found in moTWNStockTbl
+2024-09-23 10:59:22.2283 INFO Row 107: StkCode = 3653 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2283 INFO Stock Code 3653 not found in moTWNStockTbl
+2024-09-23 10:59:22.2283 INFO Row 108: StkCode = 2357 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2283 INFO Stock Code 2357 not found in moTWNStockTbl
+2024-09-23 10:59:22.2283 INFO Row 109: StkCode = 3008 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2283 INFO Stock Code 3008 not found in moTWNStockTbl
+2024-09-23 10:59:22.2283 INFO Row 110: StkCode = 3661 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2283 INFO Stock Code 3661 not found in moTWNStockTbl
+2024-09-23 10:59:22.2283 INFO Row 111: StkCode = 6446 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2283 INFO Stock Code 6446 not found in moTWNStockTbl
+2024-09-23 10:59:22.2433 INFO Row 112: StkCode = 2606 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2433 INFO Stock Code 2606 not found in moTWNStockTbl
+2024-09-23 10:59:22.2433 INFO Row 113: StkCode = 4966 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2433 INFO Stock Code 4966 not found in moTWNStockTbl
+2024-09-23 10:59:22.2433 INFO Row 114: StkCode = 2345 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2433 INFO Stock Code 2345 not found in moTWNStockTbl
+2024-09-23 10:59:22.2433 INFO Row 115: StkCode = 2451 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2433 INFO Stock Code 2451 not found in moTWNStockTbl
+2024-09-23 10:59:22.2433 INFO Row 116: StkCode = 2395 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2433 INFO Stock Code 2395 not found in moTWNStockTbl
+2024-09-23 10:59:22.2433 INFO Row 117: StkCode = 1519 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2433 INFO Stock Code 1519 not found in moTWNStockTbl
+2024-09-23 10:59:22.2433 INFO Row 118: StkCode = 2204 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2433 INFO Stock Code 2204 not found in moTWNStockTbl
+2024-09-23 10:59:22.2433 INFO Row 119: StkCode = 3532 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2433 INFO Stock Code 3532 not found in moTWNStockTbl
+2024-09-23 10:59:22.2433 INFO Row 120: StkCode = 3533 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2433 INFO Stock Code 3533 not found in moTWNStockTbl
+2024-09-23 10:59:22.2433 INFO Row 121: StkCode = 3443 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2433 INFO Stock Code 3443 not found in moTWNStockTbl
+2024-09-23 10:59:22.2592 INFO Row 122: StkCode = 6781 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2592 INFO Stock Code 6781 not found in moTWNStockTbl
+2024-09-23 10:59:22.2592 INFO Row 123: StkCode = 3293 TT Equity, Split Length = 3
+2024-09-23 10:59:22.2592 INFO Stock Code 3293 not found in moTWNStockTbl
+2024-09-23 10:59:46.2502 INFO Loading Pre File: D:\Allen\FTSE_BBG_Version\FTCRTWRPNU as of Sep 23 20241.xlsx
+2024-09-23 10:59:47.2903 INFO Pre File rowCount: 123, colCount: 7
+2024-09-23 10:59:47.2903 INFO Row 2: StkCode = 2330 TT Equity, Split Length = 3
+2024-09-23 10:59:47.2903 INFO Row 2: YesterdayShares = 10276.786039
+2024-09-23 10:59:47.2903 INFO Row 2: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.2903 INFO Row 3: StkCode = 2317 TT Equity, Split Length = 3
+2024-09-23 10:59:47.2903 INFO Row 3: YesterdayShares = 17903.067658
+2024-09-23 10:59:47.2903 INFO Row 3: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.2903 INFO Row 4: StkCode = 2454 TT Equity, Split Length = 3
+2024-09-23 10:59:47.2903 INFO Row 4: YesterdayShares = 2221.895407
+2024-09-23 10:59:47.2903 INFO Row 4: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.2903 INFO Row 5: StkCode = 2308 TT Equity, Split Length = 3
+2024-09-23 10:59:47.2903 INFO Row 5: YesterdayShares = 3241.420691
+2024-09-23 10:59:47.2903 INFO Row 5: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.2903 INFO Row 6: StkCode = 2881 TT Equity, Split Length = 3
+2024-09-23 10:59:47.3063 INFO Row 6: YesterdayShares = 12196.871863
+2024-09-23 10:59:47.3063 INFO Row 6: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.3063 INFO Row 7: StkCode = 2382 TT Equity, Split Length = 3
+2024-09-23 10:59:47.3063 INFO Row 7: YesterdayShares = 3983.621487
+2024-09-23 10:59:47.3063 INFO Row 7: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.3063 INFO Row 8: StkCode = 2303 TT Equity, Split Length = 3
+2024-09-23 10:59:47.3063 INFO Row 8: YesterdayShares = 17632.325759
+2024-09-23 10:59:47.3063 INFO Row 8: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.3063 INFO Row 9: StkCode = 2891 TT Equity, Split Length = 3
+2024-09-23 10:59:47.3063 INFO Row 9: YesterdayShares = 27396.398623
+2024-09-23 10:59:47.3063 INFO Row 9: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.3063 INFO Row 10: StkCode = 2882 TT Equity, Split Length = 3
+2024-09-23 10:59:47.3063 INFO Row 10: YesterdayShares = 13810.537937
+2024-09-23 10:59:47.3222 INFO Row 10: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.3222 INFO Row 11: StkCode = 3711 TT Equity, Split Length = 3
+2024-09-23 10:59:47.3222 INFO Row 11: YesterdayShares = 5062.856926
+2024-09-23 10:59:47.3222 INFO Row 11: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.3222 INFO Row 12: StkCode = 2412 TT Equity, Split Length = 3
+2024-09-23 10:59:47.3222 INFO Row 12: YesterdayShares = 5706.659188
+2024-09-23 10:59:47.3222 INFO Row 12: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.3222 INFO Row 13: StkCode = 2886 TT Equity, Split Length = 3
+2024-09-23 10:59:47.3222 INFO Row 13: YesterdayShares = 17678.059794
+2024-09-23 10:59:47.3222 INFO Row 13: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.3222 INFO Row 14: StkCode = 2884 TT Equity, Split Length = 3
+2024-09-23 10:59:47.3222 INFO Row 14: YesterdayShares = 22788.075552
+2024-09-23 10:59:47.3222 INFO Row 14: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.3372 INFO Row 15: StkCode = 1216 TT Equity, Split Length = 3
+2024-09-23 10:59:47.3372 INFO Row 15: YesterdayShares = 7192.834549
+2024-09-23 10:59:47.3372 INFO Row 15: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.3372 INFO Row 16: StkCode = 2357 TT Equity, Split Length = 3
+2024-09-23 10:59:47.3372 INFO Row 16: YesterdayShares = 1058.234579
+2024-09-23 10:59:47.3372 INFO Row 16: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.3372 INFO Row 17: StkCode = 2885 TT Equity, Split Length = 3
+2024-09-23 10:59:47.3372 INFO Row 17: YesterdayShares = 18605.203376
+2024-09-23 10:59:47.3372 INFO Row 17: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.3372 INFO Row 18: StkCode = 2892 TT Equity, Split Length = 3
+2024-09-23 10:59:47.3372 INFO Row 18: YesterdayShares = 16590.018991
+2024-09-23 10:59:47.3372 INFO Row 18: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.3372 INFO Row 19: StkCode = 3034 TT Equity, Split Length = 3
+2024-09-23 10:59:47.3541 INFO Row 19: YesterdayShares = 858.743942
+2024-09-23 10:59:47.3541 INFO Row 19: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.3541 INFO Row 20: StkCode = 2345 TT Equity, Split Length = 3
+2024-09-23 10:59:47.3541 INFO Row 20: YesterdayShares = 795.398638
+2024-09-23 10:59:47.3541 INFO Row 20: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.3541 INFO Row 21: StkCode = 2890 TT Equity, Split Length = 3
+2024-09-23 10:59:47.3541 INFO Row 21: YesterdayShares = 17712.082133
+2024-09-23 10:59:47.3541 INFO Row 21: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.3541 INFO Row 22: StkCode = 3231 TT Equity, Split Length = 3
+2024-09-23 10:59:47.3541 INFO Row 22: YesterdayShares = 4228.347185
+2024-09-23 10:59:47.3541 INFO Row 22: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.3541 INFO Row 23: StkCode = 5880 TT Equity, Split Length = 3
+2024-09-23 10:59:47.3541 INFO Row 23: YesterdayShares = 16456.381397
+2024-09-23 10:59:47.3541 INFO Row 23: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.3691 INFO Row 24: StkCode = 2327 TT Equity, Split Length = 3
+2024-09-23 10:59:47.3691 INFO Row 24: YesterdayShares = 697.374045
+2024-09-23 10:59:47.3691 INFO Row 24: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.3691 INFO Row 25: StkCode = 2880 TT Equity, Split Length = 3
+2024-09-23 10:59:47.3691 INFO Row 25: YesterdayShares = 15395.007136
+2024-09-23 10:59:47.3691 INFO Row 25: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.3691 INFO Row 26: StkCode = 3008 TT Equity, Split Length = 3
+2024-09-23 10:59:47.3691 INFO Row 26: YesterdayShares = 153.026854
+2024-09-23 10:59:47.3691 INFO Row 26: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.3691 INFO Row 27: StkCode = 2883 TT Equity, Split Length = 3
+2024-09-23 10:59:47.3691 INFO Row 27: YesterdayShares = 23616.86987
+2024-09-23 10:59:47.3691 INFO Row 27: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.3840 INFO Row 28: StkCode = 2002 TT Equity, Split Length = 3
+2024-09-23 10:59:47.3840 INFO Row 28: YesterdayShares = 17725.528116
+2024-09-23 10:59:47.3840 INFO Row 28: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.3840 INFO Row 29: StkCode = 8069 TT Equity, Split Length = 3
+2024-09-23 10:59:47.3840 INFO Row 29: YesterdayShares = 1186.352035
+2024-09-23 10:59:47.3840 INFO Row 29: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.3840 INFO Row 30: StkCode = 2887 TT Equity, Split Length = 3
+2024-09-23 10:59:47.3840 INFO Row 30: YesterdayShares = 18481.687906
+2024-09-23 10:59:47.3840 INFO Row 30: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.3840 INFO Row 31: StkCode = 2379 TT Equity, Split Length = 3
+2024-09-23 10:59:47.3840 INFO Row 31: YesterdayShares = 713.600263
+2024-09-23 10:59:47.3840 INFO Row 31: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.3840 INFO Row 32: StkCode = 1303 TT Equity, Split Length = 3
+2024-09-23 10:59:47.3840 INFO Row 32: YesterdayShares = 7790.971226
+2024-09-23 10:59:47.3840 INFO Row 32: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.3840 INFO Row 33: StkCode = 2207 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4000 INFO Row 33: YesterdayShares = 488.196975
+2024-09-23 10:59:47.4000 INFO Row 33: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4000 INFO Row 34: StkCode = 1101 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4000 INFO Row 34: YesterdayShares = 9969.171914
+2024-09-23 10:59:47.4000 INFO Row 34: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4000 INFO Row 35: StkCode = 5871 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4000 INFO Row 35: YesterdayShares = 2181.702434
+2024-09-23 10:59:47.4000 INFO Row 35: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4000 INFO Row 36: StkCode = 4938 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4000 INFO Row 36: YesterdayShares = 3064.267545
+2024-09-23 10:59:47.4000 INFO Row 36: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4000 INFO Row 37: StkCode = 2301 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4000 INFO Row 37: YesterdayShares = 3130.159858
+2024-09-23 10:59:47.4000 INFO Row 37: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4160 INFO Row 38: StkCode = 2603 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4160 INFO Row 38: YesterdayShares = 1523.435244
+2024-09-23 10:59:47.4160 INFO Row 38: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4160 INFO Row 39: StkCode = 3037 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4160 INFO Row 39: YesterdayShares = 1950.068872
+2024-09-23 10:59:47.4160 INFO Row 39: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4160 INFO Row 40: StkCode = 1301 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4160 INFO Row 40: YesterdayShares = 5596.866627
+2024-09-23 10:59:47.4160 INFO Row 40: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4160 INFO Row 41: StkCode = 2888 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4160 INFO Row 41: YesterdayShares = 21713.465629
+2024-09-23 10:59:47.4160 INFO Row 41: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4160 INFO Row 42: StkCode = 3661 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4160 INFO Row 42: YesterdayShares = 114.151847
+2024-09-23 10:59:47.4160 INFO Row 42: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4319 INFO Row 43: StkCode = 3045 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4319 INFO Row 43: YesterdayShares = 2224.939467
+2024-09-23 10:59:47.4319 INFO Row 43: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4319 INFO Row 44: StkCode = 2912 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4319 INFO Row 44: YesterdayShares = 842.198713
+2024-09-23 10:59:47.4319 INFO Row 44: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4319 INFO Row 45: StkCode = 4904 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4319 INFO Row 45: YesterdayShares = 2652.487708
+2024-09-23 10:59:47.4319 INFO Row 45: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4319 INFO Row 46: StkCode = 6446 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4319 INFO Row 46: YesterdayShares = 330.281377
+2024-09-23 10:59:47.4319 INFO Row 46: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4319 INFO Row 47: StkCode = 3017 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4319 INFO Row 47: YesterdayShares = 427.281264
+2024-09-23 10:59:47.4469 INFO Row 47: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4469 INFO Row 48: StkCode = 6669 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4469 INFO Row 48: YesterdayShares = 130.04335
+2024-09-23 10:59:47.4469 INFO Row 48: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4469 INFO Row 49: StkCode = 2395 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4469 INFO Row 49: YesterdayShares = 686.924417
+2024-09-23 10:59:47.4469 INFO Row 49: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4469 INFO Row 50: StkCode = 5876 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4469 INFO Row 50: YesterdayShares = 5596.260018
+2024-09-23 10:59:47.4469 INFO Row 50: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4469 INFO Row 51: StkCode = 2383 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4469 INFO Row 51: YesterdayShares = 455.362152
+2024-09-23 10:59:47.4469 INFO Row 51: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4469 INFO Row 52: StkCode = 6409 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4469 INFO Row 52: YesterdayShares = 98.066385
+2024-09-23 10:59:47.4618 INFO Row 52: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4618 INFO Row 53: StkCode = 3529 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4618 INFO Row 53: YesterdayShares = 99.202822
+2024-09-23 10:59:47.4618 INFO Row 53: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4618 INFO Row 54: StkCode = 2474 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4618 INFO Row 54: YesterdayShares = 907.27624
+2024-09-23 10:59:47.4618 INFO Row 54: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4618 INFO Row 55: StkCode = 6415 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4618 INFO Row 55: YesterdayShares = 493.385207
+2024-09-23 10:59:47.4618 INFO Row 55: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4618 INFO Row 56: StkCode = 1326 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4618 INFO Row 56: YesterdayShares = 5126.055872
+2024-09-23 10:59:47.4618 INFO Row 56: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4618 INFO Row 57: StkCode = 2324 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4618 INFO Row 57: YesterdayShares = 6098.502223
+2024-09-23 10:59:47.4778 INFO Row 57: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4778 INFO Row 58: StkCode = 5274 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4778 INFO Row 58: YesterdayShares = 45.645547
+2024-09-23 10:59:47.4778 INFO Row 58: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4778 INFO Row 59: StkCode = 2801 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4778 INFO Row 59: YesterdayShares = 10517.857595
+2024-09-23 10:59:47.4778 INFO Row 59: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4778 INFO Row 60: StkCode = 2376 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4778 INFO Row 60: YesterdayShares = 734.856278
+2024-09-23 10:59:47.4778 INFO Row 60: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4778 INFO Row 61: StkCode = 2377 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4778 INFO Row 61: YesterdayShares = 1027.388922
+2024-09-23 10:59:47.4778 INFO Row 61: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4778 INFO Row 62: StkCode = 2353 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4778 INFO Row 62: YesterdayShares = 4301.883209
+2024-09-23 10:59:47.4778 INFO Row 62: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4947 INFO Row 63: StkCode = 2409 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4947 INFO Row 63: YesterdayShares = 10520.61444
+2024-09-23 10:59:47.4947 INFO Row 63: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4947 INFO Row 64: StkCode = 3481 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4947 INFO Row 64: YesterdayShares = 11167.871432
+2024-09-23 10:59:47.4947 INFO Row 64: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4947 INFO Row 65: StkCode = 2609 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4947 INFO Row 65: YesterdayShares = 2620.821267
+2024-09-23 10:59:47.4947 INFO Row 65: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4947 INFO Row 66: StkCode = 2356 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4947 INFO Row 66: YesterdayShares = 3854.041232
+2024-09-23 10:59:47.4947 INFO Row 66: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.4947 INFO Row 67: StkCode = 3702 TT Equity, Split Length = 3
+2024-09-23 10:59:47.4947 INFO Row 67: YesterdayShares = 2219.786176
+2024-09-23 10:59:47.4947 INFO Row 67: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5092 INFO Row 68: StkCode = 1476 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5092 INFO Row 68: YesterdayShares = 298.154723
+2024-09-23 10:59:47.5092 INFO Row 68: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5092 INFO Row 69: StkCode = 1102 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5092 INFO Row 69: YesterdayShares = 3671.740517
+2024-09-23 10:59:47.5092 INFO Row 69: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5092 INFO Row 70: StkCode = 1402 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5092 INFO Row 70: YesterdayShares = 4384.706439
+2024-09-23 10:59:47.5092 INFO Row 70: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5092 INFO Row 71: StkCode = 6488 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5092 INFO Row 71: YesterdayShares = 348.119876
+2024-09-23 10:59:47.5092 INFO Row 71: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5092 INFO Row 72: StkCode = 1590 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5092 INFO Row 72: YesterdayShares = 203.735602
+2024-09-23 10:59:47.5092 INFO Row 72: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5252 INFO Row 73: StkCode = 2371 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5252 INFO Row 73: YesterdayShares = 3289.409658
+2024-09-23 10:59:47.5252 INFO Row 73: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5252 INFO Row 74: StkCode = 2618 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5252 INFO Row 74: YesterdayShares = 4053.028853
+2024-09-23 10:59:47.5252 INFO Row 74: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5252 INFO Row 75: StkCode = 2347 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5252 INFO Row 75: YesterdayShares = 2032.066083
+2024-09-23 10:59:47.5252 INFO Row 75: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5252 INFO Row 76: StkCode = 5347 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5252 INFO Row 76: YesterdayShares = 1353.330934
+2024-09-23 10:59:47.5252 INFO Row 76: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5252 INFO Row 77: StkCode = 2834 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5252 INFO Row 77: YesterdayShares = 9086.91317
+2024-09-23 10:59:47.5401 INFO Row 77: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5401 INFO Row 78: StkCode = 2385 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5401 INFO Row 78: YesterdayShares = 880.980831
+2024-09-23 10:59:47.5401 INFO Row 78: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5401 INFO Row 79: StkCode = 6239 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5401 INFO Row 79: YesterdayShares = 1014.167138
+2024-09-23 10:59:47.5401 INFO Row 79: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5401 INFO Row 80: StkCode = 2105 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5401 INFO Row 80: YesterdayShares = 2750.937728
+2024-09-23 10:59:47.5401 INFO Row 80: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5401 INFO Row 81: StkCode = 3443 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5401 INFO Row 81: YesterdayShares = 131.098152
+2024-09-23 10:59:47.5401 INFO Row 81: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5401 INFO Row 82: StkCode = 5483 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5401 INFO Row 82: YesterdayShares = 761.843948
+2024-09-23 10:59:47.5571 INFO Row 82: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5571 INFO Row 83: StkCode = 1605 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5571 INFO Row 83: YesterdayShares = 4059.219126
+2024-09-23 10:59:47.5571 INFO Row 83: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5571 INFO Row 84: StkCode = 9904 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5571 INFO Row 84: YesterdayShares = 3335.970088
+2024-09-23 10:59:47.5571 INFO Row 84: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5571 INFO Row 85: StkCode = 9910 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5571 INFO Row 85: YesterdayShares = 741.253271
+2024-09-23 10:59:47.5571 INFO Row 85: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5571 INFO Row 86: StkCode = 2615 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5571 INFO Row 86: YesterdayShares = 1381.650667
+2024-09-23 10:59:47.5571 INFO Row 86: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5721 INFO Row 87: StkCode = 9945 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5721 INFO Row 87: YesterdayShares = 2317.41433
+2024-09-23 10:59:47.5721 INFO Row 87: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5721 INFO Row 88: StkCode = 4958 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5721 INFO Row 88: YesterdayShares = 944.571071
+2024-09-23 10:59:47.5721 INFO Row 88: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5721 INFO Row 89: StkCode = 2354 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5721 INFO Row 89: YesterdayShares = 1655.743292
+2024-09-23 10:59:47.5721 INFO Row 89: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5721 INFO Row 90: StkCode = 9921 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5721 INFO Row 90: YesterdayShares = 468.329971
+2024-09-23 10:59:47.5721 INFO Row 90: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5721 INFO Row 91: StkCode = 6505 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5721 INFO Row 91: YesterdayShares = 2047.947506
+2024-09-23 10:59:47.5721 INFO Row 91: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5870 INFO Row 92: StkCode = 8464 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5870 INFO Row 92: YesterdayShares = 206.758076
+2024-09-23 10:59:47.5870 INFO Row 92: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5870 INFO Row 93: StkCode = 2344 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5870 INFO Row 93: YesterdayShares = 4920.897146
+2024-09-23 10:59:47.5870 INFO Row 93: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5870 INFO Row 94: StkCode = 2633 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5870 INFO Row 94: YesterdayShares = 3126.406834
+2024-09-23 10:59:47.5870 INFO Row 94: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5870 INFO Row 95: StkCode = 2610 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5870 INFO Row 95: YesterdayShares = 4313.670928
+2024-09-23 10:59:47.5870 INFO Row 95: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.5870 INFO Row 96: StkCode = 6770 TT Equity, Split Length = 3
+2024-09-23 10:59:47.5870 INFO Row 96: YesterdayShares = 4437.713143
+2024-09-23 10:59:47.6035 INFO Row 96: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.6035 INFO Row 97: StkCode = 2049 TT Equity, Split Length = 3
+2024-09-23 10:59:47.6035 INFO Row 97: YesterdayShares = 431.823142
+2024-09-23 10:59:47.6035 INFO Row 97: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.6035 INFO Row 98: StkCode = 1504 TT Equity, Split Length = 3
+2024-09-23 10:59:47.6035 INFO Row 98: YesterdayShares = 1772.569433
+2024-09-23 10:59:47.6035 INFO Row 98: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.6035 INFO Row 99: StkCode = 5269 TT Equity, Split Length = 3
+2024-09-23 10:59:47.6035 INFO Row 99: YesterdayShares = 58.25578
+2024-09-23 10:59:47.6035 INFO Row 99: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.6035 INFO Row 100: StkCode = 3105 TT Equity, Split Length = 3
+2024-09-23 10:59:47.6035 INFO Row 100: YesterdayShares = 604.638029
+2024-09-23 10:59:47.6035 INFO Row 100: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.6035 INFO Row 101: StkCode = 4743 TT Equity, Split Length = 3
+2024-09-23 10:59:47.6035 INFO Row 101: YesterdayShares = 553.978821
+2024-09-23 10:59:47.6189 INFO Row 101: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.6189 INFO Row 102: StkCode = 2408 TT Equity, Split Length = 3
+2024-09-23 10:59:47.6189 INFO Row 102: YesterdayShares = 1737.187746
+2024-09-23 10:59:47.6189 INFO Row 102: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.6189 INFO Row 103: StkCode = 4966 TT Equity, Split Length = 3
+2024-09-23 10:59:47.6189 INFO Row 103: YesterdayShares = 103.206456
+2024-09-23 10:59:47.6189 INFO Row 103: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.6189 INFO Row 104: StkCode = 6005 TT Equity, Split Length = 3
+2024-09-23 10:59:47.6189 INFO Row 104: YesterdayShares = 2998.7726
+2024-09-23 10:59:47.6189 INFO Row 104: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.6189 INFO Row 105: StkCode = 1722 TT Equity, Split Length = 3
+2024-09-23 10:59:47.6189 INFO Row 105: YesterdayShares = 1106.396978
+2024-09-23 10:59:47.6189 INFO Row 105: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.6189 INFO Row 106: StkCode = 3406 TT Equity, Split Length = 3
+2024-09-23 10:59:47.6368 INFO Row 106: YesterdayShares = 126.200999
+2024-09-23 10:59:47.6368 INFO Row 106: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.6368 INFO Row 107: StkCode = 9917 TT Equity, Split Length = 3
+2024-09-23 10:59:47.6368 INFO Row 107: YesterdayShares = 414.279496
+2024-09-23 10:59:47.6368 INFO Row 107: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.6368 INFO Row 108: StkCode = 2492 TT Equity, Split Length = 3
+2024-09-23 10:59:47.6368 INFO Row 108: YesterdayShares = 478.725444
+2024-09-23 10:59:47.6368 INFO Row 108: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.6368 INFO Row 109: StkCode = 2201 TT Equity, Split Length = 3
+2024-09-23 10:59:47.6518 INFO Row 109: YesterdayShares = 877.300548
+2024-09-23 10:59:47.6518 INFO Row 109: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.6518 INFO Row 110: StkCode = 2498 TT Equity, Split Length = 3
+2024-09-23 10:59:47.6518 INFO Row 110: YesterdayShares = 1095.743346
+2024-09-23 10:59:47.6518 INFO Row 110: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.6518 INFO Row 111: StkCode = 2845 TT Equity, Split Length = 3
+2024-09-23 10:59:47.6518 INFO Row 111: YesterdayShares = 3528.292247
+2024-09-23 10:59:47.6657 INFO Row 111: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.6657 INFO Row 112: StkCode = 3714 TT Equity, Split Length = 3
+2024-09-23 10:59:47.6657 INFO Row 112: YesterdayShares = 1052.752418
+2024-09-23 10:59:47.6657 INFO Row 112: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.6657 INFO Row 113: StkCode = 1717 TT Equity, Split Length = 3
+2024-09-23 10:59:47.6657 INFO Row 113: YesterdayShares = 1429.647819
+2024-09-23 10:59:47.6657 INFO Row 113: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.6657 INFO Row 114: StkCode = 8454 TT Equity, Split Length = 3
+2024-09-23 10:59:47.6657 INFO Row 114: YesterdayShares = 115.661102
+2024-09-23 10:59:47.6657 INFO Row 114: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.6657 INFO Row 115: StkCode = 8046 TT Equity, Split Length = 3
+2024-09-23 10:59:47.6657 INFO Row 115: YesterdayShares = 315.181366
+2024-09-23 10:59:47.6657 INFO Row 115: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.6807 INFO Row 116: StkCode = 2451 TT Equity, Split Length = 3
+2024-09-23 10:59:47.6807 INFO Row 116: YesterdayShares = 419.985585
+2024-09-23 10:59:47.6807 INFO Row 116: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.6807 INFO Row 117: StkCode = 2606 TT Equity, Split Length = 3
+2024-09-23 10:59:47.6807 INFO Row 117: YesterdayShares = 634.213589
+2024-09-23 10:59:47.6807 INFO Row 117: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.6807 INFO Row 118: StkCode = 1802 TT Equity, Split Length = 3
+2024-09-23 10:59:47.6807 INFO Row 118: YesterdayShares = 1986.62352
+2024-09-23 10:59:47.6807 INFO Row 118: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.6807 INFO Row 119: StkCode = 1434 TT Equity, Split Length = 3
+2024-09-23 10:59:47.6807 INFO Row 119: YesterdayShares = 1528.417179
+2024-09-23 10:59:47.6807 INFO Row 119: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.6807 INFO Row 120: StkCode = 2204 TT Equity, Split Length = 3
+2024-09-23 10:59:47.6807 INFO Row 120: YesterdayShares = 385.985789
+2024-09-23 10:59:47.6967 INFO Row 120: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.6967 INFO Row 121: StkCode = 6781 TT Equity, Split Length = 3
+2024-09-23 10:59:47.6967 INFO Row 121: YesterdayShares = 36.073242
+2024-09-23 10:59:47.6967 INFO Row 121: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.6967 INFO Row 122: StkCode = 3532 TT Equity, Split Length = 3
+2024-09-23 10:59:47.6967 INFO Row 122: YesterdayShares = 92.830088
+2024-09-23 10:59:47.6967 INFO Row 122: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.6967 INFO Row 123: StkCode = 2227 TT Equity, Split Length = 3
+2024-09-23 10:59:47.6967 INFO Row 123: YesterdayShares = 34.679996
+2024-09-23 10:59:47.6967 INFO Row 123: YesterdayChangedMarketCap = 0
+2024-09-23 10:59:47.7196 INFO Loading Now File: D:\Allen\FTSE_BBG_Version\FTCRTWRP as of Sep 23 20241.xlsx
+2024-09-23 10:59:48.9113 INFO Now File rowCount: 123, colCount: 6
+2024-09-23 10:59:48.9113 INFO Row 2: StkCode = 2881 TT Equity, Split Length = 3
+2024-09-23 10:59:48.9113 INFO Row 2: YesterdayPrice = 2570
+2024-09-23 10:59:48.9113 INFO Row 2: YesterdayMarketCap = 31345960.68791
+2024-09-23 10:59:48.9113 INFO Row 2: Shares = 12607.305775
+2024-09-23 10:59:48.9162 INFO Row 2: Price = 90.8
+2024-09-23 10:59:48.9162 INFO Row 2: MarketCap = 1144743.36437
+2024-09-23 10:59:48.9162 INFO Row 3: StkCode = 2884 TT Equity, Split Length = 3
+2024-09-23 10:59:48.9162 INFO Row 3: YesterdayPrice = 311
+2024-09-23 10:59:48.9162 INFO Row 3: YesterdayMarketCap = 7087091.496672
+2024-09-23 10:59:48.9162 INFO Row 3: Shares = 23554.911435
+2024-09-23 10:59:48.9162 INFO Row 3: Price = 28.2
+2024-09-23 10:59:48.9162 INFO Row 3: MarketCap = 664248.502467
+2024-09-23 10:59:48.9162 INFO Row 4: StkCode = 2330 TT Equity, Split Length = 3
+2024-09-23 10:59:48.9162 INFO Row 4: YesterdayPrice = 591
+2024-09-23 10:59:48.9162 INFO Row 4: YesterdayMarketCap = 6073580.549049
+2024-09-23 10:59:48.9162 INFO Row 4: Shares = 9908.801863
+2024-09-23 10:59:48.9162 INFO Row 4: Price = 973
+2024-09-23 10:59:48.9162 INFO Row 4: MarketCap = 9641264.212699
+2024-09-23 10:59:48.9162 INFO Row 5: StkCode = 2891 TT Equity, Split Length = 3
+2024-09-23 10:59:48.9162 INFO Row 5: YesterdayPrice = 189
+2024-09-23 10:59:48.9162 INFO Row 5: YesterdayMarketCap = 5177919.339747
+2024-09-23 10:59:48.9162 INFO Row 5: Shares = 25392.431851
+2024-09-23 10:59:48.9162 INFO Row 5: Price = 34
+2024-09-23 10:59:48.9162 INFO Row 5: MarketCap = 863342.682934
+2024-09-23 10:59:48.9322 INFO Row 6: StkCode = 2618 TT Equity, Split Length = 3
+2024-09-23 10:59:48.9322 INFO Row 6: YesterdayPrice = 1125
+2024-09-23 10:59:48.9322 INFO Row 6: YesterdayMarketCap = 4559657.459625
+2024-09-23 10:59:48.9322 INFO Row 6: Shares = 4189.416323
+2024-09-23 10:59:48.9322 INFO Row 6: Price = 37.2
+2024-09-23 10:59:48.9322 INFO Row 6: MarketCap = 155846.2872156
+2024-09-23 10:59:48.9322 INFO Row 7: StkCode = 2883 TT Equity, Split Length = 3
+2024-09-23 10:59:48.9322 INFO Row 7: YesterdayPrice = 154.5
+2024-09-23 10:59:48.9322 INFO Row 7: YesterdayMarketCap = 3648806.394915
+2024-09-23 10:59:48.9322 INFO Row 7: Shares = 24411.595305
+2024-09-23 10:59:48.9322 INFO Row 7: Price = 16.45
+2024-09-23 10:59:48.9322 INFO Row 7: MarketCap = 401570.74276725
+2024-09-23 10:59:48.9322 INFO Row 8: StkCode = 2633 TT Equity, Split Length = 3
+2024-09-23 10:59:48.9322 INFO Row 8: YesterdayPrice = 973
+2024-09-23 10:59:48.9322 INFO Row 8: YesterdayMarketCap = 3041993.849482
+2024-09-23 10:59:48.9322 INFO Row 8: Shares = 3231.612776
+2024-09-23 10:59:48.9322 INFO Row 8: Price = 29.8
+2024-09-23 10:59:48.9322 INFO Row 8: MarketCap = 96302.0607248
+2024-09-23 10:59:48.9472 INFO Row 9: StkCode = 5876 TT Equity, Split Length = 3
+2024-09-23 10:59:48.9472 INFO Row 9: YesterdayPrice = 464
+2024-09-23 10:59:48.9472 INFO Row 9: YesterdayMarketCap = 2596664.648352
+2024-09-23 10:59:48.9472 INFO Row 9: Shares = 5784.578378
+2024-09-23 10:59:48.9472 INFO Row 9: Price = 38.6
+2024-09-23 10:59:48.9472 INFO Row 9: MarketCap = 223284.7253908
+2024-09-23 10:59:48.9472 INFO Row 10: StkCode = 2885 TT Equity, Split Length = 3
+2024-09-23 10:59:48.9472 INFO Row 10: YesterdayPrice = 137.5
+2024-09-23 10:59:48.9472 INFO Row 10: YesterdayMarketCap = 2558215.4642
+2024-09-23 10:59:48.9472 INFO Row 10: Shares = 19231.282465
+2024-09-23 10:59:48.9472 INFO Row 10: Price = 31
+2024-09-23 10:59:48.9472 INFO Row 10: MarketCap = 596169.756415
+2024-09-23 10:59:48.9472 INFO Row 11: StkCode = 4938 TT Equity, Split Length = 3
+2024-09-23 10:59:48.9472 INFO Row 11: YesterdayPrice = 783
+2024-09-23 10:59:48.9472 INFO Row 11: YesterdayMarketCap = 2399321.487735
+2024-09-23 10:59:48.9472 INFO Row 11: Shares = 3167.382453
+2024-09-23 10:59:48.9621 INFO Row 11: Price = 103
+2024-09-23 10:59:48.9621 INFO Row 11: MarketCap = 326240.392659
+2024-09-23 10:59:48.9621 INFO Row 12: StkCode = 6770 TT Equity, Split Length = 3
+2024-09-23 10:59:48.9621 INFO Row 12: YesterdayPrice = 485
+2024-09-23 10:59:48.9621 INFO Row 12: YesterdayMarketCap = 2152290.874355
+2024-09-23 10:59:48.9621 INFO Row 12: Shares = 4884.744279
+2024-09-23 10:59:48.9621 INFO Row 12: Price = 20.7
+2024-09-23 10:59:48.9621 INFO Row 12: MarketCap = 101114.2065753
+2024-09-23 10:59:48.9621 INFO Row 13: StkCode = 1605 TT Equity, Split Length = 3
+2024-09-23 10:59:48.9621 INFO Row 13: YesterdayPrice = 545
+2024-09-23 10:59:48.9621 INFO Row 13: YesterdayMarketCap = 2212274.42367
+2024-09-23 10:59:48.9621 INFO Row 13: Shares = 4195.814903
+2024-09-23 10:59:48.9621 INFO Row 13: Price = 32.4
+2024-09-23 10:59:48.9621 INFO Row 13: MarketCap = 135944.4028572
+2024-09-23 10:59:48.9621 INFO Row 14: StkCode = 2834 TT Equity, Split Length = 3
+2024-09-23 10:59:48.9621 INFO Row 14: YesterdayPrice = 177
+2024-09-23 10:59:48.9621 INFO Row 14: YesterdayMarketCap = 1608383.63109
+2024-09-23 10:59:48.9773 INFO Row 14: Shares = 9392.694634
+2024-09-23 10:59:48.9773 INFO Row 14: Price = 15.85
+2024-09-23 10:59:48.9773 INFO Row 14: MarketCap = 148874.2099489
+2024-09-23 10:59:48.9773 INFO Row 15: StkCode = 5871 TT Equity, Split Length = 3
+2024-09-23 10:59:48.9773 INFO Row 15: YesterdayPrice = 732
+2024-09-23 10:59:48.9773 INFO Row 15: YesterdayMarketCap = 1597006.181688
+2024-09-23 10:59:48.9773 INFO Row 15: Shares = 2255.118362
+2024-09-23 10:59:48.9773 INFO Row 15: Price = 146
+2024-09-23 10:59:48.9773 INFO Row 15: MarketCap = 329247.280852
+2024-09-23 10:59:48.9773 INFO Row 16: StkCode = 6005 TT Equity, Split Length = 3
+2024-09-23 10:59:48.9773 INFO Row 16: YesterdayPrice = 509
+2024-09-23 10:59:48.9773 INFO Row 16: YesterdayMarketCap = 1526375.2534
+2024-09-23 10:59:48.9773 INFO Row 16: Shares = 3099.683553
+2024-09-23 10:59:48.9773 INFO Row 16: Price = 21.4
+2024-09-23 10:59:48.9773 INFO Row 16: MarketCap = 66333.2280342
+2024-09-23 10:59:48.9773 INFO Row 17: StkCode = 4904 TT Equity, Split Length = 3
+2024-09-23 10:59:48.9773 INFO Row 17: YesterdayPrice = 558
+2024-09-23 10:59:48.9773 INFO Row 17: YesterdayMarketCap = 1480088.141064
+2024-09-23 10:59:48.9773 INFO Row 17: Shares = 2741.745914
+2024-09-23 10:59:48.9773 INFO Row 17: Price = 93.7
+2024-09-23 10:59:48.9773 INFO Row 17: MarketCap = 256901.5921418
+2024-09-23 10:59:48.9932 INFO Row 18: StkCode = 4958 TT Equity, Split Length = 3
+2024-09-23 10:59:48.9932 INFO Row 18: YesterdayPrice = 1480
+2024-09-23 10:59:48.9932 INFO Row 18: YesterdayMarketCap = 1397965.18508
+2024-09-23 10:59:48.9932 INFO Row 18: Shares = 976.356598
+2024-09-23 10:59:48.9932 INFO Row 18: Price = 115
+2024-09-23 10:59:48.9932 INFO Row 18: MarketCap = 112281.00877
+2024-09-23 10:59:48.9932 INFO Row 19: StkCode = 1301 TT Equity, Split Length = 3
+2024-09-23 10:59:48.9932 INFO Row 19: YesterdayPrice = 177
+2024-09-23 10:59:48.9932 INFO Row 19: YesterdayMarketCap = 990645.392979
+2024-09-23 10:59:48.9932 INFO Row 19: Shares = 5785.205399
+2024-09-23 10:59:48.9932 INFO Row 19: Price = 48.75
+2024-09-23 10:59:48.9932 INFO Row 19: MarketCap = 282028.76320125
+2024-09-23 10:59:48.9932 INFO Row 20: StkCode = 1802 TT Equity, Split Length = 3
+2024-09-23 10:59:48.9932 INFO Row 20: YesterdayPrice = 470
+2024-09-23 10:59:48.9932 INFO Row 20: YesterdayMarketCap = 933713.0544
+2024-09-23 10:59:48.9932 INFO Row 20: Shares = 2053.474896
+2024-09-23 10:59:48.9932 INFO Row 20: Price = 16.15
+2024-09-23 10:59:48.9932 INFO Row 20: MarketCap = 33163.6195704
+2024-09-23 10:59:49.0085 INFO Row 21: StkCode = 1102 TT Equity, Split Length = 3
+2024-09-23 10:59:49.0085 INFO Row 21: YesterdayPrice = 252.5
+2024-09-23 10:59:49.0085 INFO Row 21: YesterdayMarketCap = 927114.4805425
+2024-09-23 10:59:49.0085 INFO Row 21: Shares = 3795.297348
+2024-09-23 10:59:49.0085 INFO Row 21: Price = 45
+2024-09-23 10:59:49.0085 INFO Row 21: MarketCap = 170788.38066
+2024-09-23 10:59:49.0085 INFO Row 22: StkCode = 2886 TT Equity, Split Length = 3
+2024-09-23 10:59:49.0085 INFO Row 22: YesterdayPrice = 49.05
+2024-09-23 10:59:49.0085 INFO Row 22: YesterdayMarketCap = 867108.8328957
+2024-09-23 10:59:49.0085 INFO Row 22: Shares = 18272.939804
+2024-09-23 10:59:49.0085 INFO Row 22: Price = 39.35
+2024-09-23 10:59:49.0085 INFO Row 22: MarketCap = 719040.1812874
+2024-09-23 10:59:49.0085 INFO Row 23: StkCode = 2887 TT Equity, Split Length = 3
+2024-09-23 10:59:49.0085 INFO Row 23: YesterdayPrice = 44.65
+2024-09-23 10:59:49.0085 INFO Row 23: YesterdayMarketCap = 825207.3650029
+2024-09-23 10:59:49.0085 INFO Row 23: Shares = 19103.610606
+2024-09-23 10:59:49.0085 INFO Row 23: Price = 18.25
+2024-09-23 10:59:49.0085 INFO Row 23: MarketCap = 348640.8935595
+2024-09-23 10:59:49.0085 INFO Row 24: StkCode = 2408 TT Equity, Split Length = 3
+2024-09-23 10:59:49.0245 INFO Row 24: YesterdayPrice = 472
+2024-09-23 10:59:49.0245 INFO Row 24: YesterdayMarketCap = 819952.616112
+2024-09-23 10:59:49.0245 INFO Row 24: Shares = 1795.64542
+2024-09-23 10:59:49.0245 INFO Row 24: Price = 45.8
+2024-09-23 10:59:49.0245 INFO Row 24: MarketCap = 82240.560236
+2024-09-23 10:59:49.0245 INFO Row 25: StkCode = 2845 TT Equity, Split Length = 3
+2024-09-23 10:59:49.0245 INFO Row 25: YesterdayPrice = 227
+2024-09-23 10:59:49.0245 INFO Row 25: YesterdayMarketCap = 800922.340069
+2024-09-23 10:59:49.0245 INFO Row 25: Shares = 3647.021935
+2024-09-23 10:59:49.0245 INFO Row 25: Price = 13.7
+2024-09-23 10:59:49.0245 INFO Row 25: MarketCap = 49964.2005095
+2024-09-23 10:59:49.0245 INFO Row 26: StkCode = 1717 TT Equity, Split Length = 3
+2024-09-23 10:59:49.0245 INFO Row 26: YesterdayPrice = 555
+2024-09-23 10:59:49.0245 INFO Row 26: YesterdayMarketCap = 793454.539545
+2024-09-23 10:59:49.0245 INFO Row 26: Shares = 1477.756544
+2024-09-23 10:59:49.0245 INFO Row 26: Price = 33.05
+2024-09-23 10:59:49.0245 INFO Row 26: MarketCap = 48839.8537792
+2024-09-23 10:59:49.0245 INFO Row 27: StkCode = 2888 TT Equity, Split Length = 3
+2024-09-23 10:59:49.0245 INFO Row 27: YesterdayPrice = 32.3
+2024-09-23 10:59:49.0245 INFO Row 27: YesterdayMarketCap = 701344.9398167
+2024-09-23 10:59:49.0404 INFO Row 27: Shares = 25258.628974
+2024-09-23 10:59:49.0404 INFO Row 27: Price = 12.25
+2024-09-23 10:59:49.0404 INFO Row 27: MarketCap = 309418.2049315
+2024-09-23 10:59:49.0404 INFO Row 28: StkCode = 2303 TT Equity, Split Length = 3
+2024-09-23 10:59:49.0404 INFO Row 28: YesterdayPrice = 42.9
+2024-09-23 10:59:49.0404 INFO Row 28: YesterdayMarketCap = 756426.7750611
+2024-09-23 10:59:49.0404 INFO Row 28: Shares = 18225.666784
+2024-09-23 10:59:49.0404 INFO Row 28: Price = 53.8
+2024-09-23 10:59:49.0404 INFO Row 28: MarketCap = 980540.8729792
+2024-09-23 10:59:49.0404 INFO Row 29: StkCode = 3702 TT Equity, Split Length = 3
+2024-09-23 10:59:49.0404 INFO Row 29: YesterdayPrice = 332.5
+2024-09-23 10:59:49.0404 INFO Row 29: YesterdayMarketCap = 738078.90352
+2024-09-23 10:59:49.0404 INFO Row 29: Shares = 2294.48365
+2024-09-23 10:59:49.0404 INFO Row 29: Price = 74.8
+2024-09-23 10:59:49.0404 INFO Row 29: MarketCap = 171627.37702
+2024-09-23 10:59:49.0404 INFO Row 30: StkCode = 2892 TT Equity, Split Length = 3
+2024-09-23 10:59:49.0404 INFO Row 30: YesterdayPrice = 43.2
+2024-09-23 10:59:49.0404 INFO Row 30: YesterdayMarketCap = 716688.8204112
+2024-09-23 10:59:49.0404 INFO Row 30: Shares = 17148.285609
+2024-09-23 10:59:49.0584 INFO Row 30: Price = 27.3
+2024-09-23 10:59:49.0584 INFO Row 30: MarketCap = 468148.1971257
+2024-09-23 10:59:49.0584 INFO Row 31: StkCode = 1101 TT Equity, Split Length = 3
+2024-09-23 10:59:49.0584 INFO Row 31: YesterdayPrice = 63.6
+2024-09-23 10:59:49.0584 INFO Row 31: YesterdayMarketCap = 634039.3337304
+2024-09-23 10:59:49.0584 INFO Row 31: Shares = 10304.642048
+2024-09-23 10:59:49.0584 INFO Row 31: Price = 32.3
+2024-09-23 10:59:49.0584 INFO Row 31: MarketCap = 332839.9381504
+2024-09-23 10:59:49.0584 INFO Row 32: StkCode = 2002 TT Equity, Split Length = 3
+2024-09-23 10:59:49.0584 INFO Row 32: YesterdayPrice = 37.15
+2024-09-23 10:59:49.0584 INFO Row 32: YesterdayMarketCap = 658503.3695094
+2024-09-23 10:59:49.0584 INFO Row 32: Shares = 17549.966998
+2024-09-23 10:59:49.0584 INFO Row 32: Price = 21.15
+2024-09-23 10:59:49.0584 INFO Row 32: MarketCap = 371181.8020077
+2024-09-23 10:59:49.0584 INFO Row 33: StkCode = 1326 TT Equity, Split Length = 3
+2024-09-23 10:59:49.0584 INFO Row 33: YesterdayPrice = 106.5
+2024-09-23 10:59:49.0584 INFO Row 33: YesterdayMarketCap = 545924.950368
+2024-09-23 10:59:49.0714 INFO Row 33: Shares = 5298.551508
+2024-09-23 10:59:49.0714 INFO Row 33: Price = 41.2
+2024-09-23 10:59:49.0714 INFO Row 33: MarketCap = 218300.3221296
+2024-09-23 10:59:49.0714 INFO Row 34: StkCode = 9910 TT Equity, Split Length = 3
+2024-09-23 10:59:49.0714 INFO Row 34: YesterdayPrice = 663
+2024-09-23 10:59:49.0714 INFO Row 34: YesterdayMarketCap = 491450.918673
+2024-09-23 10:59:49.0714 INFO Row 34: Shares = 766.197001
+2024-09-23 10:59:49.0714 INFO Row 34: Price = 157
+2024-09-23 10:59:49.0714 INFO Row 34: MarketCap = 120292.929157
+2024-09-23 10:59:49.0714 INFO Row 35: StkCode = 2317 TT Equity, Split Length = 3
+2024-09-23 10:59:49.0714 INFO Row 35: YesterdayPrice = 27.3
+2024-09-23 10:59:49.0714 INFO Row 35: YesterdayMarketCap = 488753.7470634
+2024-09-23 10:59:49.0714 INFO Row 35: Shares = 18505.519352
+2024-09-23 10:59:49.0714 INFO Row 35: Price = 177
+2024-09-23 10:59:49.0714 INFO Row 35: MarketCap = 3275476.925304
+2024-09-23 10:59:49.0714 INFO Row 36: StkCode = 1590 TT Equity, Split Length = 3
+2024-09-23 10:59:49.0714 INFO Row 36: YesterdayPrice = 2325
+2024-09-23 10:59:49.0714 INFO Row 36: YesterdayMarketCap = 473685.27465
+2024-09-23 10:59:49.0714 INFO Row 36: Shares = 210.591458
+2024-09-23 10:59:49.0714 INFO Row 36: Price = 783
+2024-09-23 10:59:49.0714 INFO Row 36: MarketCap = 164893.111614
+2024-09-23 10:59:49.0883 INFO Row 37: StkCode = 2801 TT Equity, Split Length = 3
+2024-09-23 10:59:49.0883 INFO Row 37: YesterdayPrice = 45
+2024-09-23 10:59:49.0883 INFO Row 37: YesterdayMarketCap = 473303.591775
+2024-09-23 10:59:49.0883 INFO Row 37: Shares = 10871.791415
+2024-09-23 10:59:49.0883 INFO Row 37: Price = 17.9
+2024-09-23 10:59:49.0883 INFO Row 37: MarketCap = 194605.0663285
+2024-09-23 10:59:49.0883 INFO Row 38: StkCode = 2890 TT Equity, Split Length = 3
+2024-09-23 10:59:49.0883 INFO Row 38: YesterdayPrice = 25.7
+2024-09-23 10:59:49.0883 INFO Row 38: YesterdayMarketCap = 455200.5108181
+2024-09-23 10:59:49.0883 INFO Row 38: Shares = 18308.10702
+2024-09-23 10:59:49.0883 INFO Row 38: Price = 24.25
+2024-09-23 10:59:49.0883 INFO Row 38: MarketCap = 443971.595235
+2024-09-23 10:59:49.0883 INFO Row 39: StkCode = 1216 TT Equity, Split Length = 3
+2024-09-23 10:59:49.0883 INFO Row 39: YesterdayPrice = 56.5
+2024-09-23 10:59:49.0883 INFO Row 39: YesterdayMarketCap = 406395.1520185
+2024-09-23 10:59:49.0883 INFO Row 39: Shares = 7434.878843
+2024-09-23 10:59:49.0883 INFO Row 39: Price = 88.1
+2024-09-23 10:59:49.0883 INFO Row 39: MarketCap = 655012.8260683
+2024-09-23 10:59:49.1023 INFO Row 40: StkCode = 1303 TT Equity, Split Length = 3
+2024-09-23 10:59:49.1023 INFO Row 40: YesterdayPrice = 48.75
+2024-09-23 10:59:49.1023 INFO Row 40: YesterdayMarketCap = 379809.8472675
+2024-09-23 10:59:49.1023 INFO Row 40: Shares = 8053.143269
+2024-09-23 10:59:49.1023 INFO Row 40: Price = 42.9
+2024-09-23 10:59:49.1023 INFO Row 40: MarketCap = 345479.8462401
+2024-09-23 10:59:49.1023 INFO Row 41: StkCode = 8464 TT Equity, Split Length = 3
+2024-09-23 10:59:49.1023 INFO Row 41: YesterdayPrice = 1770
+2024-09-23 10:59:49.1023 INFO Row 41: YesterdayMarketCap = 365961.79452
+2024-09-23 10:59:49.1023 INFO Row 41: Shares = 213.715641
+2024-09-23 10:59:49.1023 INFO Row 41: Price = 508
+2024-09-23 10:59:49.1023 INFO Row 41: MarketCap = 108567.545628
+2024-09-23 10:59:49.1023 INFO Row 42: StkCode = 3037 TT Equity, Split Length = 3
+2024-09-23 10:59:49.1023 INFO Row 42: YesterdayPrice = 178.5
+2024-09-23 10:59:49.1023 INFO Row 42: YesterdayMarketCap = 348087.293652
+2024-09-23 10:59:49.1023 INFO Row 42: Shares = 2015.690156
+2024-09-23 10:59:49.1023 INFO Row 42: Price = 147
+2024-09-23 10:59:49.1023 INFO Row 42: MarketCap = 296306.452932
+2024-09-23 10:59:49.1023 INFO Row 43: StkCode = 2105 TT Equity, Split Length = 3
+2024-09-23 10:59:49.1182 INFO Row 43: YesterdayPrice = 126
+2024-09-23 10:59:49.1182 INFO Row 43: YesterdayMarketCap = 346618.153728
+2024-09-23 10:59:49.1182 INFO Row 43: Shares = 2843.508852
+2024-09-23 10:59:49.1182 INFO Row 43: Price = 49.75
+2024-09-23 10:59:49.1182 INFO Row 43: MarketCap = 141464.565387
+2024-09-23 10:59:49.1182 INFO Row 44: StkCode = 2356 TT Equity, Split Length = 3
+2024-09-23 10:59:49.1182 INFO Row 44: YesterdayPrice = 88.1
+2024-09-23 10:59:49.1182 INFO Row 44: YesterdayMarketCap = 339541.0325392
+2024-09-23 10:59:49.1182 INFO Row 44: Shares = 3983.732619
+2024-09-23 10:59:49.1182 INFO Row 44: Price = 43.2
+2024-09-23 10:59:49.1182 INFO Row 44: MarketCap = 172097.2491408
+2024-09-23 10:59:49.1182 INFO Row 45: StkCode = 2201 TT Equity, Split Length = 3
+2024-09-23 10:59:49.1182 INFO Row 45: YesterdayPrice = 387
+2024-09-23 10:59:49.1182 INFO Row 45: YesterdayMarketCap = 339515.312076
+2024-09-23 10:59:49.1182 INFO Row 45: Shares = 906.822371
+2024-09-23 10:59:49.1182 INFO Row 45: Price = 56.5
+2024-09-23 10:59:49.1182 INFO Row 45: MarketCap = 51235.4639615
+2024-09-23 10:59:49.1182 INFO Row 46: StkCode = 2882 TT Equity, Split Length = 3
+2024-09-23 10:59:49.1182 INFO Row 46: YesterdayPrice = 20.45
+2024-09-23 10:59:49.1182 INFO Row 46: YesterdayMarketCap = 282425.50081165
+2024-09-23 10:59:49.1352 INFO Row 46: Shares = 14275.272927
+2024-09-23 10:59:49.1352 INFO Row 46: Price = 64.7
+2024-09-23 10:59:49.1352 INFO Row 46: MarketCap = 923610.1583769
+2024-09-23 10:59:49.1352 INFO Row 47: StkCode = 2880 TT Equity, Split Length = 3
+2024-09-23 10:59:49.1352 INFO Row 47: YesterdayPrice = 17.9
+2024-09-23 10:59:49.1352 INFO Row 47: YesterdayMarketCap = 275570.6277344
+2024-09-23 10:59:49.1352 INFO Row 47: Shares = 15913.060706
+2024-09-23 10:59:49.1352 INFO Row 47: Price = 25.8
+2024-09-23 10:59:49.1352 INFO Row 47: MarketCap = 410556.9662148
+2024-09-23 10:59:49.1352 INFO Row 48: StkCode = 5269 TT Equity, Split Length = 3
+2024-09-23 10:59:49.1352 INFO Row 48: YesterdayPrice = 4255
+2024-09-23 10:59:49.1352 INFO Row 48: YesterdayMarketCap = 247878.3439
+2024-09-23 10:59:49.1352 INFO Row 48: Shares = 64.816204
+2024-09-23 10:59:49.1352 INFO Row 48: Price = 1480
+2024-09-23 10:59:49.1352 INFO Row 48: MarketCap = 95927.98192
+2024-09-23 10:59:49.1352 INFO Row 49: StkCode = 1503 TT Equity, Split Length = 3
+2024-09-23 10:59:49.1352 INFO Stock Code 1503 not found in moTWNStockTbl
+2024-09-23 10:59:49.1352 INFO Row 50: StkCode = 2353 TT Equity, Split Length = 3
+2024-09-23 10:59:49.1501 INFO Row 50: YesterdayPrice = 57.8
+2024-09-23 10:59:49.1501 INFO Row 50: YesterdayMarketCap = 248648.8494802
+2024-09-23 10:59:49.1501 INFO Row 50: Shares = 4446.644815
+2024-09-23 10:59:49.1501 INFO Row 50: Price = 42.1
+2024-09-23 10:59:49.1501 INFO Row 50: MarketCap = 187203.7467115
+2024-09-23 10:59:49.1501 INFO Row 51: StkCode = 9904 TT Equity, Split Length = 3
+2024-09-23 10:59:49.1501 INFO Row 51: YesterdayPrice = 72.7
+2024-09-23 10:59:49.1501 INFO Row 51: YesterdayMarketCap = 242525.0253976
+2024-09-23 10:59:49.1501 INFO Row 51: Shares = 3448.22799
+2024-09-23 10:59:49.1501 INFO Row 51: Price = 35.25
+2024-09-23 10:59:49.1501 INFO Row 51: MarketCap = 121550.0366475
+2024-09-23 10:59:49.1501 INFO Row 52: StkCode = 3481 TT Equity, Split Length = 3
+2024-09-23 10:59:49.1501 INFO Row 52: YesterdayPrice = 20.7
+2024-09-23 10:59:49.1501 INFO Row 52: YesterdayMarketCap = 231174.9386424
+2024-09-23 10:59:49.1501 INFO Row 52: Shares = 11543.678706
+2024-09-23 10:59:49.1501 INFO Row 52: Price = 15.8
+2024-09-23 10:59:49.1501 INFO Row 52: MarketCap = 182390.1235548
+2024-09-23 10:59:49.1501 INFO Row 53: StkCode = 3529 TT Equity, Split Length = 3
+2024-09-23 10:59:49.1661 INFO Row 53: YesterdayPrice = 2155
+2024-09-23 10:59:49.1661 INFO Row 53: YesterdayMarketCap = 213782.08141
+2024-09-23 10:59:49.1661 INFO Row 53: Shares = 102.541072
+2024-09-23 10:59:49.1661 INFO Row 53: Price = 2155
+2024-09-23 10:59:49.1661 INFO Row 53: MarketCap = 220976.01016
+2024-09-23 10:59:49.1661 INFO Row 54: StkCode = 2347 TT Equity, Split Length = 3
+2024-09-23 10:59:49.1661 INFO Row 54: YesterdayPrice = 104
+2024-09-23 10:59:49.1661 INFO Row 54: YesterdayMarketCap = 211334.872632
+2024-09-23 10:59:49.1661 INFO Row 54: Shares = 2100.446635
+2024-09-23 10:59:49.1661 INFO Row 54: Price = 72.7
+2024-09-23 10:59:49.1661 INFO Row 54: MarketCap = 152702.4703645
+2024-09-23 10:59:49.1661 INFO Row 55: StkCode = 1402 TT Equity, Split Length = 3
+2024-09-23 10:59:49.1661 INFO Row 55: YesterdayPrice = 47.8
+2024-09-23 10:59:49.1661 INFO Row 55: YesterdayMarketCap = 209588.9677842
+2024-09-23 10:59:49.1661 INFO Row 55: Shares = 4532.255109
+2024-09-23 10:59:49.1661 INFO Row 55: Price = 37.15
+2024-09-23 10:59:49.1661 INFO Row 55: MarketCap = 168373.27729935
+2024-09-23 10:59:49.1661 INFO Row 56: StkCode = 2301 TT Equity, Split Length = 3
+2024-09-23 10:59:49.1661 INFO Row 56: YesterdayPrice = 65
+2024-09-23 10:59:49.1661 INFO Row 56: YesterdayMarketCap = 203460.39077
+2024-09-23 10:59:49.1811 INFO Row 56: Shares = 3092.31888
+2024-09-23 10:59:49.1811 INFO Row 56: Price = 98.7
+2024-09-23 10:59:49.1811 INFO Row 56: MarketCap = 305211.873456
+2024-09-23 10:59:49.1811 INFO Row 57: StkCode = 6488 TT Equity, Split Length = 3
+2024-09-23 10:59:49.1811 INFO Row 57: YesterdayPrice = 508
+2024-09-23 10:59:49.1811 INFO Row 57: YesterdayMarketCap = 176844.897008
+2024-09-23 10:59:49.1811 INFO Row 57: Shares = 391.140886
+2024-09-23 10:59:49.1811 INFO Row 57: Price = 464
+2024-09-23 10:59:49.1811 INFO Row 57: MarketCap = 181489.371104
+2024-09-23 10:59:49.1811 INFO Row 58: StkCode = 6415 TT Equity, Split Length = 3
+2024-09-23 10:59:49.1811 INFO Row 58: YesterdayPrice = 383
+2024-09-23 10:59:49.1811 INFO Row 58: YesterdayMarketCap = 188966.534281
+2024-09-23 10:59:49.1811 INFO Row 58: Shares = 509.987991
+2024-09-23 10:59:49.1811 INFO Row 58: Price = 429
+2024-09-23 10:59:49.1811 INFO Row 58: MarketCap = 218784.848139
+2024-09-23 10:59:49.1811 INFO Row 59: StkCode = 2412 TT Equity, Split Length = 3
+2024-09-23 10:59:49.1811 INFO Row 59: YesterdayPrice = 33.05
+2024-09-23 10:59:49.1811 INFO Row 59: YesterdayMarketCap = 188605.0861634
+2024-09-23 10:59:49.1811 INFO Row 59: Shares = 5898.692562
+2024-09-23 10:59:49.1960 INFO Row 59: Price = 126
+2024-09-23 10:59:49.1960 INFO Row 59: MarketCap = 743235.262812
+2024-09-23 10:59:49.1960 INFO Row 60: StkCode = 2379 TT Equity, Split Length = 3
+2024-09-23 10:59:49.1960 INFO Row 60: YesterdayPrice = 255
+2024-09-23 10:59:49.1960 INFO Row 60: YesterdayMarketCap = 181968.067065
+2024-09-23 10:59:49.1960 INFO Row 60: Shares = 737.613448
+2024-09-23 10:59:49.1960 INFO Row 60: Price = 470
+2024-09-23 10:59:49.1960 INFO Row 60: MarketCap = 346678.32056
+2024-09-23 10:59:49.1960 INFO Row 61: StkCode = 3711 TT Equity, Split Length = 3
+2024-09-23 10:59:49.1960 INFO Row 61: YesterdayPrice = 33.5
+2024-09-23 10:59:49.1960 INFO Row 61: YesterdayMarketCap = 169605.707021
+2024-09-23 10:59:49.1960 INFO Row 61: Shares = 5233.225869
+2024-09-23 10:59:49.1960 INFO Row 61: Price = 154.5
+2024-09-23 10:59:49.1960 INFO Row 61: MarketCap = 808533.3967605
+2024-09-23 10:59:49.1960 INFO Row 62: StkCode = 2327 TT Equity, Split Length = 3
+2024-09-23 10:59:49.1960 INFO Row 62: YesterdayPrice = 235.5
+2024-09-23 10:59:49.1960 INFO Row 62: YesterdayMarketCap = 164231.5875975
+2024-09-23 10:59:49.1960 INFO Row 62: Shares = 720.841207
+2024-09-23 10:59:49.1960 INFO Row 62: Price = 604
+2024-09-23 10:59:49.1960 INFO Row 62: MarketCap = 435388.089028
+2024-09-23 10:59:49.1960 INFO Row 63: StkCode = 2324 TT Equity, Split Length = 3
+2024-09-23 10:59:49.1960 INFO Row 63: YesterdayPrice = 25.8
+2024-09-23 10:59:49.1960 INFO Row 63: YesterdayMarketCap = 157341.3573534
+2024-09-23 10:59:49.2130 INFO Row 63: Shares = 6303.72141
+2024-09-23 10:59:49.2130 INFO Row 63: Price = 33.5
+2024-09-23 10:59:49.2130 INFO Row 63: MarketCap = 211174.667235
+2024-09-23 10:59:49.2130 INFO Row 64: StkCode = 2382 TT Equity, Split Length = 3
+2024-09-23 10:59:49.2130 INFO Row 64: YesterdayPrice = 39.35
+2024-09-23 10:59:49.2130 INFO Row 64: YesterdayMarketCap = 156755.50551345
+2024-09-23 10:59:49.2130 INFO Row 64: Shares = 4117.673346
+2024-09-23 10:59:49.2130 INFO Row 64: Price = 252.5
+2024-09-23 10:59:49.2130 INFO Row 64: MarketCap = 1039712.519865
+2024-09-23 10:59:49.2130 INFO Row 65: StkCode = 2409 TT Equity, Split Length = 3
+2024-09-23 10:59:49.2130 INFO Row 65: YesterdayPrice = 13.7
+2024-09-23 10:59:49.2130 INFO Row 65: YesterdayMarketCap = 144132.417828
+2024-09-23 10:59:49.2130 INFO Row 65: Shares = 10874.641029
+2024-09-23 10:59:49.2130 INFO Row 65: Price = 17.05
+2024-09-23 10:59:49.2130 INFO Row 65: MarketCap = 185412.62954445
+2024-09-23 10:59:49.2130 INFO Row 66: StkCode = 1504 TT Equity, Split Length = 3
+2024-09-23 10:59:49.2130 INFO Row 66: YesterdayPrice = 69.4
+2024-09-23 10:59:49.2130 INFO Row 66: YesterdayMarketCap = 123016.3186502
+2024-09-23 10:59:49.2130 INFO Row 66: Shares = 2099.375487
+2024-09-23 10:59:49.2130 INFO Row 66: Price = 49.05
+2024-09-23 10:59:49.2130 INFO Row 66: MarketCap = 102974.36763735
+2024-09-23 10:59:49.2289 INFO Row 67: StkCode = 9921 TT Equity, Split Length = 3
+2024-09-23 10:59:49.2289 INFO Row 67: YesterdayPrice = 298
+2024-09-23 10:59:49.2289 INFO Row 67: YesterdayMarketCap = 139562.331358
+2024-09-23 10:59:49.2289 INFO Row 67: Shares = 484.089627
+2024-09-23 10:59:49.2289 INFO Row 67: Price = 227
+2024-09-23 10:59:49.2289 INFO Row 67: MarketCap = 109888.345329
+2024-09-23 10:59:49.2289 INFO Row 68: StkCode = 6669 TT Equity, Split Length = 3
+2024-09-23 10:59:49.2289 INFO Row 68: YesterdayPrice = 1040
+2024-09-23 10:59:49.2289 INFO Row 68: YesterdayMarketCap = 135245.084
+2024-09-23 10:59:49.2289 INFO Row 68: Shares = 134.419406
+2024-09-23 10:59:49.2289 INFO Row 68: Price = 1770
+2024-09-23 10:59:49.2289 INFO Row 68: MarketCap = 237922.34862
+2024-09-23 10:59:49.2289 INFO Row 69: StkCode = 2354 TT Equity, Split Length = 3
+2024-09-23 10:59:49.2289 INFO Row 69: YesterdayPrice = 81.1
+2024-09-23 10:59:49.2289 INFO Row 69: YesterdayMarketCap = 134280.7809812
+2024-09-23 10:59:49.2289 INFO Row 69: Shares = 1711.460299
+2024-09-23 10:59:49.2289 INFO Row 69: Price = 65
+2024-09-23 10:59:49.2289 INFO Row 69: MarketCap = 111244.919435
+2024-09-23 10:59:49.2429 INFO Row 70: StkCode = 9945 TT Equity, Split Length = 3
+2024-09-23 10:59:49.2429 INFO Row 70: YesterdayPrice = 52.2
+2024-09-23 10:59:49.2429 INFO Row 70: YesterdayMarketCap = 120969.028026
+2024-09-23 10:59:49.2429 INFO Row 70: Shares = 2395.397066
+2024-09-23 10:59:49.2429 INFO Row 70: Price = 47.5
+2024-09-23 10:59:49.2429 INFO Row 70: MarketCap = 113781.360635
+2024-09-23 10:59:49.2429 INFO Row 71: StkCode = 2376 TT Equity, Split Length = 3
+2024-09-23 10:59:49.2429 INFO Row 71: YesterdayPrice = 162.5
+2024-09-23 10:59:49.2429 INFO Row 71: YesterdayMarketCap = 119414.145175
+2024-09-23 10:59:49.2429 INFO Row 71: Shares = 759.584744
+2024-09-23 10:59:49.2429 INFO Row 71: Price = 255
+2024-09-23 10:59:49.2429 INFO Row 71: MarketCap = 193694.10972
+2024-09-23 10:59:49.2429 INFO Row 72: StkCode = 2912 TT Equity, Split Length = 3
+2024-09-23 10:59:49.2429 INFO Row 72: YesterdayPrice = 139.5
+2024-09-23 10:59:49.2429 INFO Row 72: YesterdayMarketCap = 117486.7204635
+2024-09-23 10:59:49.2429 INFO Row 72: Shares = 870.539334
+2024-09-23 10:59:49.2429 INFO Row 72: Price = 298
+2024-09-23 10:59:49.2429 INFO Row 72: MarketCap = 259420.721532
+2024-09-23 10:59:49.2429 INFO Row 73: StkCode = 2308 TT Equity, Split Length = 3
+2024-09-23 10:59:49.2598 INFO Row 73: YesterdayPrice = 34
+2024-09-23 10:59:49.2598 INFO Row 73: YesterdayMarketCap = 110208.303494
+2024-09-23 10:59:49.2598 INFO Row 73: Shares = 3350.496935
+2024-09-23 10:59:49.2598 INFO Row 73: Price = 387
+2024-09-23 10:59:49.2598 INFO Row 73: MarketCap = 1296642.313845
+2024-09-23 10:59:49.2598 INFO Row 74: StkCode = 2609 TT Equity, Split Length = 3
+2024-09-23 10:59:49.2598 INFO Row 74: YesterdayPrice = 41.2
+2024-09-23 10:59:49.2598 INFO Row 74: YesterdayMarketCap = 107977.8362004
+2024-09-23 10:59:49.2598 INFO Row 74: Shares = 2709.013874
+2024-09-23 10:59:49.2598 INFO Row 74: Price = 63.6
+2024-09-23 10:59:49.2598 INFO Row 74: MarketCap = 172293.2823864
+2024-09-23 10:59:49.2598 INFO Row 75: StkCode = 5274 TT Equity, Split Length = 3
+2024-09-23 10:59:49.2598 INFO Row 75: YesterdayPrice = 2180
+2024-09-23 10:59:49.2598 INFO Row 75: YesterdayMarketCap = 99507.29246
+2024-09-23 10:59:49.2598 INFO Row 75: Shares = 47.181554
+2024-09-23 10:59:49.2598 INFO Row 75: Price = 4255
+2024-09-23 10:59:49.2598 INFO Row 75: MarketCap = 200757.51227
+2024-09-23 10:59:49.2598 INFO Row 76: StkCode = 2344 TT Equity, Split Length = 3
+2024-09-23 10:59:49.2598 INFO Row 76: YesterdayPrice = 21.15
+2024-09-23 10:59:49.2598 INFO Row 76: YesterdayMarketCap = 104076.9746379
+2024-09-23 10:59:49.2598 INFO Row 76: Shares = 4760.718419
+2024-09-23 10:59:49.2748 INFO Row 76: Price = 20.45
+2024-09-23 10:59:49.2748 INFO Row 76: MarketCap = 97356.69166855
+2024-09-23 10:59:49.2748 INFO Row 77: StkCode = 2049 TT Equity, Split Length = 3
+2024-09-23 10:59:49.2748 INFO Row 77: YesterdayPrice = 205
+2024-09-23 10:59:49.2748 INFO Row 77: YesterdayMarketCap = 88523.74411
+2024-09-23 10:59:49.2748 INFO Row 77: Shares = 446.354316
+2024-09-23 10:59:49.2748 INFO Row 77: Price = 205
+2024-09-23 10:59:49.2748 INFO Row 77: MarketCap = 91502.63478
+2024-09-23 10:59:49.2748 INFO Row 78: StkCode = 3105 TT Equity, Split Length = 3
+2024-09-23 10:59:49.2748 INFO Row 78: YesterdayPrice = 146
+2024-09-23 10:59:49.2748 INFO Row 78: YesterdayMarketCap = 88277.152234
+2024-09-23 10:59:49.2748 INFO Row 78: Shares = 624.984554
+2024-09-23 10:59:49.2748 INFO Row 78: Price = 134
+2024-09-23 10:59:49.2748 INFO Row 78: MarketCap = 83747.930236
+2024-09-23 10:59:49.2748 INFO Row 79: StkCode = 2610 TT Equity, Split Length = 3
+2024-09-23 10:59:49.2748 INFO Row 79: YesterdayPrice = 19.8
+2024-09-23 10:59:49.2748 INFO Row 79: YesterdayMarketCap = 85410.6843744
+2024-09-23 10:59:49.2748 INFO Row 79: Shares = 4458.829199
+2024-09-23 10:59:49.2748 INFO Row 79: Price = 21.3
+2024-09-23 10:59:49.2748 INFO Row 79: MarketCap = 94973.0619387
+2024-09-23 10:59:49.2908 INFO Row 80: StkCode = 8454 TT Equity, Split Length = 3
+2024-09-23 10:59:49.2908 INFO Row 80: YesterdayPrice = 734
+2024-09-23 10:59:49.2908 INFO Row 80: YesterdayMarketCap = 84895.248868
+2024-09-23 10:59:49.2908 INFO Row 80: Shares = 119.553185
+2024-09-23 10:59:49.2908 INFO Row 80: Price = 383
+2024-09-23 10:59:49.2908 INFO Row 80: MarketCap = 45788.869855
+2024-09-23 10:59:49.2908 INFO Row 81: StkCode = 1722 TT Equity, Split Length = 3
+2024-09-23 10:59:49.2908 INFO Row 81: YesterdayPrice = 74.8
+2024-09-23 10:59:49.2908 INFO Row 81: YesterdayMarketCap = 82758.4939544
+2024-09-23 10:59:49.2908 INFO Row 81: Shares = 1143.628069
+2024-09-23 10:59:49.2908 INFO Row 81: Price = 57.8
+2024-09-23 10:59:49.2908 INFO Row 81: MarketCap = 66101.7023882
+2024-09-23 10:59:49.2908 INFO Row 82: StkCode = 2474 TT Equity, Split Length = 3
+2024-09-23 10:59:49.2908 INFO Row 82: YesterdayPrice = 90.8
+2024-09-23 10:59:49.2908 INFO Row 82: YesterdayMarketCap = 82380.682592
+2024-09-23 10:59:49.2908 INFO Row 82: Shares = 937.806768
+2024-09-23 10:59:49.2908 INFO Row 82: Price = 235.5
+2024-09-23 10:59:49.2908 INFO Row 82: MarketCap = 220853.493864
+2024-09-23 10:59:49.2908 INFO Row 83: StkCode = 3034 TT Equity, Split Length = 3
+2024-09-23 10:59:49.3057 INFO Row 83: YesterdayPrice = 93.7
+2024-09-23 10:59:49.3057 INFO Row 83: YesterdayMarketCap = 80464.3073654
+2024-09-23 10:59:49.3057 INFO Row 83: Shares = 887.641322
+2024-09-23 10:59:49.3057 INFO Row 83: Price = 509
+2024-09-23 10:59:49.3057 INFO Row 83: MarketCap = 451809.432898
+2024-09-23 10:59:49.3057 INFO Row 84: StkCode = 5483 TT Equity, Split Length = 3
+2024-09-23 10:59:49.3057 INFO Row 84: YesterdayPrice = 97.8
+2024-09-23 10:59:49.3057 INFO Row 84: YesterdayMarketCap = 74508.3381144
+2024-09-23 10:59:49.3057 INFO Row 84: Shares = 787.48057
+2024-09-23 10:59:49.3057 INFO Row 84: Price = 178.5
+2024-09-23 10:59:49.3057 INFO Row 84: MarketCap = 140565.281745
+2024-09-23 10:59:49.3057 INFO Row 85: StkCode = 2383 TT Equity, Split Length = 3
+2024-09-23 10:59:49.3057 INFO Row 85: YesterdayPrice = 157
+2024-09-23 10:59:49.3057 INFO Row 85: YesterdayMarketCap = 71491.857864
+2024-09-23 10:59:49.3057 INFO Row 85: Shares = 470.685431
+2024-09-23 10:59:49.3057 INFO Row 85: Price = 472
+2024-09-23 10:59:49.3057 INFO Row 85: MarketCap = 222163.523432
+2024-09-23 10:59:49.3217 INFO Row 86: StkCode = 2454 TT Equity, Split Length = 3
+2024-09-23 10:59:49.3217 INFO Row 86: YesterdayPrice = 31
+2024-09-23 10:59:49.3217 INFO Row 86: YesterdayMarketCap = 68878.757617
+2024-09-23 10:59:49.3217 INFO Row 86: Shares = 2296.663859
+2024-09-23 10:59:49.3217 INFO Row 86: Price = 1125
+2024-09-23 10:59:49.3217 INFO Row 86: MarketCap = 2583746.841375
+2024-09-23 10:59:49.3217 INFO Row 87: StkCode = 1434 TT Equity, Split Length = 3
+2024-09-23 10:59:49.3217 INFO Row 87: YesterdayPrice = 42.1
+2024-09-23 10:59:49.3217 INFO Row 87: YesterdayMarketCap = 64346.3632359
+2024-09-23 10:59:49.3217 INFO Row 87: Shares = 1579.849567
+2024-09-23 10:59:49.3217 INFO Row 87: Price = 19.8
+2024-09-23 10:59:49.3217 INFO Row 87: MarketCap = 31281.0214266
+2024-09-23 10:59:49.3217 INFO Row 88: StkCode = 3406 TT Equity, Split Length = 3
+2024-09-23 10:59:49.3217 INFO Row 88: YesterdayPrice = 484.5
+2024-09-23 10:59:49.3217 INFO Row 88: YesterdayMarketCap = 61144.3840155
+2024-09-23 10:59:49.3217 INFO Row 88: Shares = 130.447758
+2024-09-23 10:59:49.3366 INFO Row 88: Price = 484.5
+2024-09-23 10:59:49.3366 INFO Row 88: MarketCap = 63201.938751
+2024-09-23 10:59:49.3366 INFO Row 89: StkCode = 4743 TT Equity, Split Length = 3
+2024-09-23 10:59:49.3366 INFO Row 89: YesterdayPrice = 103
+2024-09-23 10:59:49.3366 INFO Row 89: YesterdayMarketCap = 57059.818563
+2024-09-23 10:59:49.3366 INFO Row 89: Shares = 572.620625
+2024-09-23 10:59:49.3366 INFO Row 89: Price = 145
+2024-09-23 10:59:49.3366 INFO Row 89: MarketCap = 83029.990625
+2024-09-23 10:59:49.3366 INFO Row 90: StkCode = 2498 TT Equity, Split Length = 3
+2024-09-23 10:59:49.3366 INFO Row 90: YesterdayPrice = 51.5
+2024-09-23 10:59:49.3366 INFO Row 90: YesterdayMarketCap = 56430.782319
+2024-09-23 10:59:49.3366 INFO Row 90: Shares = 1132.615933
+2024-09-23 10:59:49.3366 INFO Row 90: Price = 44.65
+2024-09-23 10:59:49.3366 INFO Row 90: MarketCap = 50571.30140845
+2024-09-23 10:59:49.3366 INFO Row 91: StkCode = 2492 TT Equity, Split Length = 3
+2024-09-23 10:59:49.3366 INFO Row 91: YesterdayPrice = 116.5
+2024-09-23 10:59:49.3366 INFO Row 91: YesterdayMarketCap = 55771.514226
+2024-09-23 10:59:49.3526 INFO Row 91: Shares = 494.834915
+2024-09-23 10:59:49.3526 INFO Row 91: Price = 104
+2024-09-23 10:59:49.3526 INFO Row 91: MarketCap = 51462.83116
+2024-09-23 10:59:49.3526 INFO Row 92: StkCode = 9917 TT Equity, Split Length = 3
+2024-09-23 10:59:49.3526 INFO Row 92: YesterdayPrice = 147
+2024-09-23 10:59:49.3526 INFO Row 92: YesterdayMarketCap = 60899.085912
+2024-09-23 10:59:49.3526 INFO Row 92: Shares = 385.786216
+2024-09-23 10:59:49.3526 INFO Row 92: Price = 139.5
+2024-09-23 10:59:49.3526 INFO Row 92: MarketCap = 53817.177132
+2024-09-23 10:59:49.3526 INFO Row 93: StkCode = 2615 TT Equity, Split Length = 3
+2024-09-23 10:59:49.3526 INFO Row 93: YesterdayPrice = 37.2
+2024-09-23 10:59:49.3526 INFO Row 93: YesterdayMarketCap = 51397.4048124
+2024-09-23 10:59:49.3696 INFO Row 93: Shares = 1428.144251
+2024-09-23 10:59:49.3696 INFO Row 93: Price = 81.1
+2024-09-23 10:59:49.3696 INFO Row 93: MarketCap = 115822.4987561
+2024-09-23 10:59:49.3696 INFO Row 94: StkCode = 2377 TT Equity, Split Length = 3
+2024-09-23 10:59:49.3696 INFO Row 94: YesterdayPrice = 49.75
+2024-09-23 10:59:49.3696 INFO Row 94: YesterdayMarketCap = 51112.5988695
+2024-09-23 10:59:49.3696 INFO Row 94: Shares = 1061.961332
+2024-09-23 10:59:49.3696 INFO Row 94: Price = 177
+2024-09-23 10:59:49.3696 INFO Row 94: MarketCap = 187967.155764
+2024-09-23 10:59:49.3696 INFO Row 95: StkCode = 2603 TT Equity, Split Length = 3
+2024-09-23 10:59:49.3696 INFO Row 95: YesterdayPrice = 32.4
+2024-09-23 10:59:49.3696 INFO Row 95: YesterdayMarketCap = 49359.3019056
+2024-09-23 10:59:49.3696 INFO Row 95: Shares = 1574.699986
+2024-09-23 10:59:49.3845 INFO Row 95: Price = 189
+2024-09-23 10:59:49.3845 INFO Row 95: MarketCap = 297618.297354
+2024-09-23 10:59:49.3845 INFO Row 96: StkCode = 3017 TT Equity, Split Length = 3
+2024-09-23 10:59:49.3845 INFO Row 96: YesterdayPrice = 112.5
+2024-09-23 10:59:49.3845 INFO Row 96: YesterdayMarketCap = 48069.1422
+2024-09-23 10:59:49.3845 INFO Row 96: Shares = 441.6596
+2024-09-23 10:59:49.3845 INFO Row 96: Price = 558
+2024-09-23 10:59:49.3845 INFO Row 96: MarketCap = 246446.0568
+2024-09-23 10:59:49.3845 INFO Row 97: StkCode = 8046 TT Equity, Split Length = 3
+2024-09-23 10:59:49.3845 INFO Row 97: YesterdayPrice = 137
+2024-09-23 10:59:49.3845 INFO Row 97: YesterdayMarketCap = 43179.847142
+2024-09-23 10:59:49.4005 INFO Row 97: Shares = 325.787456
+2024-09-23 10:59:49.4005 INFO Row 97: Price = 137
+2024-09-23 10:59:49.4005 INFO Row 97: MarketCap = 44632.881472
+2024-09-23 10:59:49.4005 INFO Row 98: StkCode = 6409 TT Equity, Split Length = 3
+2024-09-23 10:59:49.4005 INFO Row 98: YesterdayPrice = 429
+2024-09-23 10:59:49.4005 INFO Row 98: YesterdayMarketCap = 42070.479165
+2024-09-23 10:59:49.4005 INFO Row 98: Shares = 101.366392
+2024-09-23 10:59:49.4005 INFO Row 98: Price = 2180
+2024-09-23 10:59:49.4005 INFO Row 98: MarketCap = 220978.73456
+2024-09-23 10:59:49.4005 INFO Row 99: StkCode = 3045 TT Equity, Split Length = 3
+2024-09-23 10:59:49.4154 INFO Row 99: YesterdayPrice = 18.25
+2024-09-23 10:59:49.4154 INFO Row 99: YesterdayMarketCap = 40605.14527275
+2024-09-23 10:59:49.4154 INFO Row 99: Shares = 2299.810353
+2024-09-23 10:59:49.4154 INFO Row 99: Price = 116.5
+2024-09-23 10:59:49.4154 INFO Row 99: MarketCap = 267927.9061245
+2024-09-23 10:59:49.4334 INFO Row 100: StkCode = 2449 TT Equity, Split Length = 3
+2024-09-23 10:59:49.4334 INFO Stock Code 2449 not found in moTWNStockTbl
+2024-09-23 10:59:49.4334 INFO Row 101: StkCode = 2385 TT Equity, Split Length = 3
+2024-09-23 10:59:49.4334 INFO Row 101: YesterdayPrice = 45.8
+2024-09-23 10:59:49.4334 INFO Row 101: YesterdayMarketCap = 40348.9220598
+2024-09-23 10:59:49.4334 INFO Row 101: Shares = 910.626498
+2024-09-23 10:59:49.4334 INFO Row 101: Price = 162.5
+2024-09-23 10:59:49.4334 INFO Row 101: MarketCap = 147976.805925
+2024-09-23 10:59:49.4334 INFO Row 102: StkCode = 2371 TT Equity, Split Length = 3
+2024-09-23 10:59:49.4334 INFO Row 102: YesterdayPrice = 12.25
+2024-09-23 10:59:49.4334 INFO Row 102: YesterdayMarketCap = 40295.2683105
+2024-09-23 10:59:49.4473 INFO Row 102: Shares = 3279.763556
+2024-09-23 10:59:49.4473 INFO Row 102: Price = 47.8
+2024-09-23 10:59:49.4473 INFO Row 102: MarketCap = 156772.6979768
+2024-09-23 10:59:49.4473 INFO Row 103: StkCode = 3714 TT Equity, Split Length = 3
+2024-09-23 10:59:49.4473 INFO Row 103: YesterdayPrice = 29.8
+2024-09-23 10:59:49.4473 INFO Row 103: YesterdayMarketCap = 31372.0220564
+2024-09-23 10:59:49.4473 INFO Row 103: Shares = 1088.178329
+2024-09-23 10:59:49.4473 INFO Row 103: Price = 45.15
+2024-09-23 10:59:49.4473 INFO Row 103: MarketCap = 49131.25155435
+2024-09-23 10:59:49.4473 INFO Row 104: StkCode = 1476 TT Equity, Split Length = 3
+2024-09-23 10:59:49.4473 INFO Row 104: YesterdayPrice = 98.7
+2024-09-23 10:59:49.4473 INFO Row 104: YesterdayMarketCap = 29427.8711601
+2024-09-23 10:59:49.4473 INFO Row 104: Shares = 308.187854
+2024-09-23 10:59:49.4473 INFO Row 104: Price = 555
+2024-09-23 10:59:49.4473 INFO Row 104: MarketCap = 171044.25897
+2024-09-23 10:59:49.4633 INFO Row 105: StkCode = 5347 TT Equity, Split Length = 3
+2024-09-23 10:59:49.4633 INFO Row 105: YesterdayPrice = 21.3
+2024-09-23 10:59:49.4633 INFO Row 105: YesterdayMarketCap = 28825.9488942
+2024-09-23 10:59:49.4633 INFO Row 105: Shares = 1398.871538
+2024-09-23 10:59:49.4633 INFO Row 105: Price = 106.5
+2024-09-23 10:59:49.4633 INFO Row 105: MarketCap = 148979.818797
+2024-09-23 10:59:49.4633 INFO Row 106: StkCode = 2207 TT Equity, Split Length = 3
+2024-09-23 10:59:49.4633 INFO Row 106: YesterdayPrice = 47.5
+2024-09-23 10:59:49.4633 INFO Row 106: YesterdayMarketCap = 23189.3563125
+2024-09-23 10:59:49.4633 INFO Row 106: Shares = 504.62517
+2024-09-23 10:59:49.4633 INFO Row 106: Price = 663
+2024-09-23 10:59:49.4633 INFO Row 106: MarketCap = 334566.48771
+2024-09-23 10:59:49.4773 INFO Row 107: StkCode = 3653 TT Equity, Split Length = 3
+2024-09-23 10:59:49.4773 INFO Stock Code 3653 not found in moTWNStockTbl
+2024-09-23 10:59:49.4773 INFO Row 108: StkCode = 2357 TT Equity, Split Length = 3
+2024-09-23 10:59:49.4773 INFO Row 108: YesterdayPrice = 16.45
+2024-09-23 10:59:49.4773 INFO Row 108: YesterdayMarketCap = 17407.95882455
+2024-09-23 10:59:49.4773 INFO Row 108: Shares = 1093.844969
+2024-09-23 10:59:49.4773 INFO Row 108: Price = 591
+2024-09-23 10:59:49.4773 INFO Row 108: MarketCap = 646462.376679
+2024-09-23 10:59:49.4773 INFO Row 109: StkCode = 3008 TT Equity, Split Length = 3
+2024-09-23 10:59:49.4773 INFO Row 109: YesterdayPrice = 101
+2024-09-23 10:59:49.4773 INFO Row 109: YesterdayMarketCap = 15455.712254
+2024-09-23 10:59:49.4773 INFO Row 109: Shares = 158.176322
+2024-09-23 10:59:49.4773 INFO Row 109: Price = 2570
+2024-09-23 10:59:49.4773 INFO Row 109: MarketCap = 406513.14754
+2024-09-23 10:59:49.4773 INFO Row 110: StkCode = 3661 TT Equity, Split Length = 3
+2024-09-23 10:59:49.4932 INFO Row 110: YesterdayPrice = 134
+2024-09-23 10:59:49.4932 INFO Row 110: YesterdayMarketCap = 15296.347498
+2024-09-23 10:59:49.4932 INFO Row 110: Shares = 117.993142
+2024-09-23 10:59:49.4932 INFO Row 110: Price = 2325
+2024-09-23 10:59:49.4932 INFO Row 110: MarketCap = 274334.05515
+2024-09-23 10:59:49.4932 INFO Row 111: StkCode = 6446 TT Equity, Split Length = 3
+2024-09-23 10:59:49.4932 INFO Row 111: YesterdayPrice = 38.6
+2024-09-23 10:59:49.4932 INFO Row 111: YesterdayMarketCap = 12748.8611522
+2024-09-23 10:59:49.4932 INFO Row 111: Shares = 396.655136
+2024-09-23 10:59:49.4932 INFO Row 111: Price = 734
+2024-09-23 10:59:49.4932 INFO Row 111: MarketCap = 291144.869824
+2024-09-23 10:59:49.4932 INFO Row 112: StkCode = 2606 TT Equity, Split Length = 3
+2024-09-23 10:59:49.4932 INFO Row 112: YesterdayPrice = 21.4
+2024-09-23 10:59:49.4932 INFO Row 112: YesterdayMarketCap = 13572.1708046
+2024-09-23 10:59:49.4932 INFO Row 112: Shares = 655.555353
+2024-09-23 10:59:49.5102 INFO Row 112: Price = 52.2
+2024-09-23 10:59:49.5102 INFO Row 112: MarketCap = 34219.9894266
+2024-09-23 10:59:49.5102 INFO Row 113: StkCode = 4966 TT Equity, Split Length = 3
+2024-09-23 10:59:49.5102 INFO Row 113: YesterdayPrice = 115
+2024-09-23 10:59:49.5102 INFO Row 113: YesterdayMarketCap = 11868.74244
+2024-09-23 10:59:49.5102 INFO Row 113: Shares = 116.36889
+2024-09-23 10:59:49.5102 INFO Row 113: Price = 732
+2024-09-23 10:59:49.5102 INFO Row 113: MarketCap = 85182.02748
+2024-09-23 10:59:49.5102 INFO Row 114: StkCode = 2345 TT Equity, Split Length = 3
+2024-09-23 10:59:49.5102 INFO Row 114: YesterdayPrice = 15.85
+2024-09-23 10:59:49.5102 INFO Row 114: YesterdayMarketCap = 12607.0684123
+2024-09-23 10:59:49.5102 INFO Row 114: Shares = 822.1644
+2024-09-23 10:59:49.5102 INFO Row 114: Price = 545
+2024-09-23 10:59:49.5102 INFO Row 114: MarketCap = 448079.598
+2024-09-23 10:59:49.5102 INFO Row 115: StkCode = 2451 TT Equity, Split Length = 3
+2024-09-23 10:59:49.5241 INFO Row 115: YesterdayPrice = 28.2
+2024-09-23 10:59:49.5241 INFO Row 115: YesterdayMarketCap = 11843.593497
+2024-09-23 10:59:49.5241 INFO Row 115: Shares = 434.118416
+2024-09-23 10:59:49.5241 INFO Row 115: Price = 97.8
+2024-09-23 10:59:49.5241 INFO Row 115: MarketCap = 42456.7810848
+2024-09-23 10:59:49.5241 INFO Row 116: StkCode = 2395 TT Equity, Split Length = 3
+2024-09-23 10:59:49.5241 INFO Row 116: YesterdayPrice = 17.05
+2024-09-23 10:59:49.5241 INFO Row 116: YesterdayMarketCap = 11712.06130985
+2024-09-23 10:59:49.5241 INFO Row 116: Shares = 710.039941
+2024-09-23 10:59:49.5241 INFO Row 116: Price = 332.5
+2024-09-23 10:59:49.5241 INFO Row 116: MarketCap = 236088.2803825
+2024-09-23 10:59:49.5241 INFO Row 117: StkCode = 1519 TT Equity, Split Length = 3
+2024-09-23 10:59:49.5241 INFO Stock Code 1519 not found in moTWNStockTbl
+2024-09-23 10:59:49.5241 INFO Row 118: StkCode = 2204 TT Equity, Split Length = 3
+2024-09-23 10:59:49.5241 INFO Row 118: YesterdayPrice = 16.15
+2024-09-23 10:59:49.5241 INFO Row 118: YesterdayMarketCap = 6233.67049235
+2024-09-23 10:59:49.5241 INFO Row 118: Shares = 398.974501
+2024-09-23 10:59:49.5241 INFO Row 118: Price = 69.4
+2024-09-23 10:59:49.5241 INFO Row 118: MarketCap = 27688.8303694
+2024-09-23 10:59:49.5411 INFO Row 119: StkCode = 3532 TT Equity, Split Length = 3
+2024-09-23 10:59:49.5411 INFO Row 119: YesterdayPrice = 64.7
+2024-09-23 10:59:49.5411 INFO Row 119: YesterdayMarketCap = 6006.1066936
+2024-09-23 10:59:49.5411 INFO Row 119: Shares = 95.95389
+2024-09-23 10:59:49.5411 INFO Row 119: Price = 132.5
+2024-09-23 10:59:49.5411 INFO Row 119: MarketCap = 12713.890425
+2024-09-23 10:59:49.5411 INFO Row 120: StkCode = 3533 TT Equity, Split Length = 3
+2024-09-23 10:59:49.5411 INFO Stock Code 3533 not found in moTWNStockTbl
+2024-09-23 10:59:49.5411 INFO Row 121: StkCode = 3443 TT Equity, Split Length = 3
+2024-09-23 10:59:49.5411 INFO Row 121: YesterdayPrice = 45.15
+2024-09-23 10:59:49.5411 INFO Row 121: YesterdayMarketCap = 5919.0815628
+2024-09-23 10:59:49.5411 INFO Row 121: Shares = 135.509703
+2024-09-23 10:59:49.5411 INFO Row 121: Price = 1040
+2024-09-23 10:59:49.5411 INFO Row 121: MarketCap = 140930.09112
+2024-09-23 10:59:49.5411 INFO Row 122: StkCode = 6781 TT Equity, Split Length = 3
+2024-09-23 10:59:49.5411 INFO Row 122: YesterdayPrice = 132.5
+2024-09-23 10:59:49.5411 INFO Row 122: YesterdayMarketCap = 4779.704565
+2024-09-23 10:59:49.5561 INFO Row 122: Shares = 37.287134
+2024-09-23 10:59:49.5561 INFO Row 122: Price = 485
+2024-09-23 10:59:49.5561 INFO Row 122: MarketCap = 18084.25999
+2024-09-23 10:59:49.5561 INFO Row 123: StkCode = 3293 TT Equity, Split Length = 3
+2024-09-23 10:59:49.5561 INFO Stock Code 3293 not found in moTWNStockTbl

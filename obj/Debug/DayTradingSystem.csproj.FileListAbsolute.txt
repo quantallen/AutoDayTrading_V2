@@ -1,0 +1,8 @@
+C:\Users\FinLab615_82\AutoDayTradingMgr\obj\Debug\DayTradingSystem.csproj.AssemblyReference.cache
+C:\Users\FinLab615_82\AutoDayTradingMgr\obj\Debug\DayTradingSystem.csproj.SuggestedBindingRedirects.cache
+C:\Users\FinLab615_82\AutoDayTradingMgr\obj\Debug\DayTradingSystem.exe.config
+C:\Users\FinLab615_82\AutoDayTradingMgr\obj\Debug\DayTradingSystem.AutoTradingMainForm.resources
+C:\Users\FinLab615_82\AutoDayTradingMgr\obj\Debug\DayTradingSystem.frmWaiting.resources
+C:\Users\FinLab615_82\AutoDayTradingMgr\obj\Debug\DayTradingSystem.Properties.Resources.resources
+C:\Users\FinLab615_82\AutoDayTradingMgr\obj\Debug\DayTradingSystem.csproj.GenerateResource.cache
+C:\Users\FinLab615_82\AutoDayTradingMgr\obj\Debug\DayTradingSystem.csproj.CoreCompileInputs.cache

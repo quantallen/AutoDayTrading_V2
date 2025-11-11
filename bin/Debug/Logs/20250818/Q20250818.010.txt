@@ -1,0 +1,22 @@
+[23:25:50:385] Created By DayTradingSystem
+[23:25:50:385] PushClient[202004XX.X]
+[23:25:50:387] QuoteCom 元件啟動1.4.1.0 [20220401]
+[23:25:50:388] P:Call Connect [Connecting:False,ConnectReady:False]
+[23:25:50:388] P:Call Connect finished
+[23:25:51:687] P:78092
+[23:25:51:690] P:*78092
+[23:25:51:692] P:Send<7>Subscribe:UN00388
+[23:25:51:692] Q:MT_CONNECT_READY quoteapi.kgi.com.tw:8000
+[23:25:51:698] P:Send:1502
+[23:25:51:699] P:HBThread Start
+[23:25:51:699] P:FeedPkgThreadHB Start
+[23:25:51:699] P:MT_SUBSCRIBE Msg = UN00388
+[23:25:51:730] P:**78092
+[23:25:51:809] P:Send<7>Subscribe:NoticeWebQ
+[23:25:51:809] P:Send<7>Subscribe:TW.INFO
+[23:25:51:810] QuoteCom Login:[G122311116] LOGIN_READY
+[23:25:51:810] 可註冊數[1503]:10000
+[23:25:51:812] P:MT_SUBSCRIBE Msg = NoticeWebQ
+[23:25:51:815] P:MT_SUBSCRIBE Msg = TW.INFO
+[23:25:51:816] CBOE,CBOT,CFE,CME,COMEX,ENXT,EURX,HKEX,ICE_EU,ICE_SG,JPX,KRX,LME,NSE,NYBOT,NYMEX,SGX,TFEX,TOCOM,
+[23:25:53:901] P:Send:30027

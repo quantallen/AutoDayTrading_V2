@@ -1,0 +1,7 @@
+2024-08-14 11:41:34.7777 INFO System started
+2024-08-14 11:42:30.4774 INFO System started
+2024-08-14 11:45:17.2017 INFO 輸入字串格式不正確。
+2024-08-14 13:27:00.0141 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。
+2024-08-14 13:27:00.3326 INFO 資料表 '[AutoTradeDB].dbo.KChartTbl'，資料行 'SymbolCode' 中的字串或二進位資料將會截斷。截斷的值: 'TXID'。
+陳述式已經結束。

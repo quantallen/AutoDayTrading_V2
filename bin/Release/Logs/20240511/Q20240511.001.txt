@@ -1,0 +1,11 @@
+[00:18:01:172] Created By AutoTradeQuoteMgr
+[00:18:01:172] PushClient[202004XX.X]
+[00:18:01:173] QuoteCom ¤¸¥ó±Ò°Ê1.4.1.0 [20220401]
+[00:18:01:175] P:Call Connect [Connecting:False,ConnectReady:False]
+[00:18:01:177] P:Call Connect finished
+[00:18:03:200] Q:MT_CONNECT_FAIL
+[00:18:10:368] QuoteCom : Logout
+[00:18:10:369] Disconnect Enter:
+[00:18:10:370] P:Disconnect :  [HB00:00:00:000;00:00:00:000]
+[00:18:10:370] Q:MT_DISCONNECTED: 
+[00:18:10:373] P:Disconnect Exit :

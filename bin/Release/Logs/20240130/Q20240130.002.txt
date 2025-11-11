@@ -1,0 +1,12 @@
+[15:27:12:201] Created By AutoTradeQuoteMgr
+[15:27:12:201] PushClient[202004XX.X]
+[15:27:12:204] QuoteCom 元件啟動1.4.1.0 [20220401]
+[15:27:12:208] P:Call Connect [Connecting:False,ConnectReady:False]
+[15:27:12:209] P:Call Connect finished
+[15:27:14:228] Q:MT_CONNECT_FAIL
+[15:27:23:293] socket connect Error :執行緒已經中止。
+[15:27:28:693] QuoteCom : Logout
+[15:27:28:694] Disconnect Enter:
+[15:27:28:696] P:Disconnect :  [HB00:00:00:000;00:00:00:000]
+[15:27:28:696] Q:MT_DISCONNECTED: 
+[15:27:28:697] P:Disconnect Exit :

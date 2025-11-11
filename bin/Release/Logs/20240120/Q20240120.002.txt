@@ -1,0 +1,12 @@
+[01:03:40:261] Created By AutoTradeQuoteMgr
+[01:03:40:261] PushClient[202004XX.X]
+[01:03:40:262] QuoteCom 元件啟動1.4.1.0 [20220401]
+[01:03:40:262] P:Call Connect [Connecting:False,ConnectReady:False]
+[01:03:40:262] P:Call Connect finished
+[01:03:42:267] Q:MT_CONNECT_FAIL
+[01:03:44:983] QuoteCom : Logout
+[01:03:44:983] Disconnect Enter:
+[01:03:44:983] P:Disconnect :  [HB00:00:00:000;00:00:00:000]
+[01:03:44:983] Q:MT_DISCONNECTED: 
+[01:03:44:983] socket connect Error :不允許傳送或接收資料的要求，因為通訊端並未連線，而且 (在資料包通訊端使用 sendto 呼叫進行傳送時) 並未提供位址。
+[01:03:44:985] P:Disconnect Exit :

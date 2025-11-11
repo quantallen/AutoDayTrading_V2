@@ -1,0 +1,346 @@
+[15:38:09.314] [Info] 配置載入完成 - Gateway: quoteapi.kgi.com.tw:443
+[15:38:09.349] [Info] 初始化 Gateway 連接模組 - quoteapi.kgi.com.tw:443
+[15:38:09.349] [Info] 自動交易系統啟動
+[15:38:13.068] [Info] 正在連線至 KGI Server...
+[15:38:13.550] [Info] KGI Status: CONNECT_READY, Msg: ?????
+[15:38:13.555] [Info] KGI Status: SUBSCRIBE, Msg: UN00335
+[15:38:13.652] [Info] KGI Status: LOGIN_READY, Msg: ?餃??
+[15:38:13.654] [Info] KGI Status: SUBSCRIBE, Msg: NoticeWebQ
+[15:38:13.702] [Info] KGI Status: SUBSCRIBE, Msg: TW.INFO
+[15:38:19.456] [Info] KGI Status: DISCONNECTED, Msg: 
+[15:38:19.501] [Info] 已中斷 KGI 連線
+[15:38:20.145] [Info] 正在連線至 KGI Server...
+[15:38:21.461] [Info] KGI Status: CONNECT_READY, Msg: ?????
+[15:38:21.492] [Info] KGI Status: SUBSCRIBE, Msg: UN00336
+[15:38:21.554] [Info] KGI Status: LOGIN_READY, Msg: ?餃??
+[15:38:21.555] [Info] KGI Status: SUBSCRIBE, Msg: NoticeWebQ
+[15:38:21.558] [Info] KGI Status: SUBSCRIBE, Msg: TW.INFO
+[15:38:22.144] [Info] 啟動行情監控系統
+[15:38:22.150] [Info] 初始化交易策略
+[15:38:22.153] [Info] 策略初始化完成，共載入 5 個策略實例
+[15:38:22.166] [Info] 開始訂閱市場數據
+[15:38:22.169] [Info] 回補狀態: T30.xml - RS_BEGIN - 0
+[15:38:22.855] [Info] 回補狀態: T30.xml - RS_DONE - 33030
+[15:38:22.856] [Info] 回補狀態: OT30.xml - RS_BEGIN - 0
+[15:38:23.105] [Info] 回補狀態: OT30.xml - RS_DONE - 12295
+[15:38:23.109] [Info] 已訂閱 5 檔股票的市場數據
+[15:38:23.109] [Info] 行情監控系統啟動完成
+[15:38:23.111] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2330
+[15:38:23.114] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2454
+[15:38:23.159] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2317
+[15:38:23.159] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3008
+[15:38:23.160] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2412
+[15:38:23.160] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2330
+[15:38:23.160] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2454
+[15:38:23.161] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2317
+[15:38:23.161] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3008
+[15:38:23.161] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2412
+[15:38:31.317] [Info] 交易策略已啟動
+[15:38:34.455] [Warning] 執行緊急停止
+[15:38:34.457] [Info] 交易策略已停止
+[15:38:34.458] [Info] 停止行情監控系統
+[15:38:34.460] [Info] 已取消市場數據訂閱
+[15:38:34.487] [Info] 行情監控系統已停止
+[15:38:34.496] [Info] KGI Status: DISCONNECTED, Msg: 
+[15:38:36.524] [Info] 所有系統已停止
+[15:38:36.525] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.2330
+[15:38:36.525] [Info] 封包處理執行緒已取消
+[15:59:44.467] [Info] 配置載入完成 - Gateway: quoteapi.kgi.com.tw:443
+[15:59:44.491] [Info] 初始化 Gateway 連接模組 - quoteapi.kgi.com.tw:443
+[15:59:44.492] [Info] 自動交易系統啟動
+[15:59:48.613] [Info] 讀取選股檔案: short_predictions_20250929.csv
+[15:59:48.613] [Info] 從CSV載入 29 檔股票
+[15:59:48.614] [Info] 成功載入 29 檔股票的選股清單
+[15:59:57.203] [Info] 正在連線至 KGI Server...
+[15:59:58.498] [Info] KGI Status: CONNECT_READY, Msg: ?????
+[15:59:58.502] [Info] KGI Status: SUBSCRIBE, Msg: UN00339
+[15:59:58.614] [Info] KGI Status: LOGIN_READY, Msg: ?餃??
+[15:59:58.616] [Info] KGI Status: SUBSCRIBE, Msg: NoticeWebQ
+[15:59:58.664] [Info] KGI Status: SUBSCRIBE, Msg: TW.INFO
+[16:00:08.019] [Info] 讀取選股檔案: short_predictions_20250929.csv
+[16:00:08.020] [Info] 從CSV載入 29 檔股票
+[16:00:08.020] [Info] 成功載入 29 檔股票的選股清單
+[16:06:25.941] [Info] KGI Status: DISCONNECTED, Msg: 
+[16:06:25.952] [Info] 所有系統已停止
+[16:06:25.970] [Info] 配置已保存
+[16:19:58.032] [Info] 配置載入完成 - Gateway: quoteapi.kgi.com.tw:443
+[16:19:58.073] [Info] 初始化 Gateway 連接模組 - quoteapi.kgi.com.tw:443
+[16:19:58.074] [Info] 自動交易系統啟動
+[16:19:58.075] [Info] 請先載入選股清單，再進行連線
+[16:20:01.250] [Info] 讀取選股檔案: short_predictions_20250929.csv
+[16:20:01.250] [Info] 從CSV載入 29 檔股票
+[16:20:01.251] [Info] 成功載入 29 檔股票的選股清單
+[16:20:01.252] [Info] 初始化選股清單顯示
+[16:20:01.265] [Info] 選股清單顯示初始化完成，共 29 檔股票
+[16:20:01.266] [Info] 未連線狀態，僅顯示基本股票清單，連線後將自動載入詳細資料
+[16:20:04.447] [Info] 正在連線至 KGI Server...
+[16:20:04.788] [Info] KGI Status: CONNECT_READY, Msg: ?????
+[16:20:04.816] [Info] KGI Status: SUBSCRIBE, Msg: UN00340
+[16:20:04.886] [Info] KGI Status: LOGIN_READY, Msg: ?餃??
+[16:20:04.888] [Info] 連線成功，開始載入選股資料
+[16:20:04.890] [Info] 載入股票基本資料和歷史數據
+[16:20:04.902] [Info] KGI Status: SUBSCRIBE, Msg: NoticeWebQ
+[16:20:04.904] [Info] KGI Status: SUBSCRIBE, Msg: TW.INFO
+[16:20:04.904] [Info] 正在下載上市商品檔...
+[16:20:04.909] [Info] 回補狀態: T30.xml - RS_BEGIN - 0
+[16:20:05.471] [Info] 回補狀態: T30.xml - RS_DONE - 33030
+[16:20:05.472] [Info] 正在下載上櫃商品檔...
+[16:20:05.472] [Info] 回補狀態: OT30.xml - RS_BEGIN - 0
+[16:20:05.673] [Info] 回補狀態: OT30.xml - RS_DONE - 12295
+[16:20:08.693] [Debug] 已載入 3708 - 上緯投控 參考價: 1335000
+[16:20:08.703] [Debug] 已載入 4743 - 合　一 參考價: 672000
+[16:20:08.711] [Debug] 已載入 6598 - ABC-KY 參考價: 236000
+[16:20:08.721] [Debug] 已載入 4760 - 勤凱 參考價: 1800000
+[16:20:08.730] [Debug] 已載入 8155 - 博　智 參考價: 1575000
+[16:20:08.738] [Debug] 已載入 3317 - 尼克森 參考價: 498500
+[16:20:08.748] [Debug] 已載入 8111 - 立　碁 參考價: 538000
+[16:20:08.754] [Debug] 已載入 2453 - 凌　群 參考價: 620000
+[16:20:08.761] [Debug] 已載入 3450 - 聯　鈞 參考價: 2705000
+[16:20:08.767] [Debug] 已載入 6706 - 惠特 參考價: 811000
+[16:20:08.777] [Debug] 已載入 6953 - 家碩 參考價: 2245000
+[16:20:08.784] [Debug] 已載入 1587 - 吉茂 參考價: 426000
+[16:20:08.793] [Debug] 已載入 1316 - 上　曜 參考價: 150500
+[16:20:08.802] [Debug] 已載入 6482 - 弘煜科 參考價: 457000
+[16:20:08.812] [Debug] 已載入 4722 - 國精化 參考價: 1750000
+[16:20:08.822] [Debug] 已載入 6913 - 鴻呈 參考價: 1350000
+[16:20:08.829] [Debug] 已載入 6449 - 鈺　邦 參考價: 1865000
+[16:20:08.838] [Debug] 已載入 6291 - 沛　亨 參考價: 1640000
+[16:20:08.850] [Debug] 已載入 8937 - 合　騏 參考價: 1800000
+[16:20:08.858] [Debug] 已載入 4549 - 桓　達 參考價: 1185000
+[16:20:08.867] [Debug] 已載入 6733 - 博晟生醫 參考價: 402000
+[16:20:08.875] [Debug] 已載入 6629 - 泰金-KY 參考價: 1195000
+[16:20:08.882] [Debug] 已載入 2258 - 鴻華先進-創 參考價: 390000
+[16:20:08.888] [Debug] 已載入 2413 - 環　科 參考價: 219500
+[16:20:08.896] [Debug] 已載入 2867 - 三商壽 參考價: 57800
+[16:20:08.904] [Debug] 已載入 2493 - 揚　博 參考價: 1070000
+[16:20:08.915] [Debug] 已載入 8390 - 金益鼎 參考價: 667000
+[16:20:08.922] [Debug] 已載入 6885 - 全福生技 參考價: 317500
+[16:20:08.934] [Debug] 已載入 8099 - 大世科 參考價: 790000
+[16:20:08.935] [Info] 開始載入股票最後交易價格和五檔資料
+[16:20:08.936] [Debug] 請求 3708 的最後價格資料
+[16:20:09.151] [Debug] 請求 4743 的最後價格資料
+[16:20:09.365] [Debug] 請求 6598 的最後價格資料
+[16:20:09.579] [Debug] 請求 4760 的最後價格資料
+[16:20:09.790] [Debug] 請求 8155 的最後價格資料
+[16:20:10.004] [Debug] 請求 3317 的最後價格資料
+[16:20:10.220] [Debug] 請求 8111 的最後價格資料
+[16:20:10.432] [Debug] 請求 2453 的最後價格資料
+[16:20:10.640] [Debug] 請求 3450 的最後價格資料
+[16:20:10.853] [Debug] 請求 6706 的最後價格資料
+[16:20:11.064] [Debug] 請求 6953 的最後價格資料
+[16:20:11.278] [Debug] 請求 1587 的最後價格資料
+[16:20:11.494] [Debug] 請求 1316 的最後價格資料
+[16:20:11.706] [Debug] 請求 6482 的最後價格資料
+[16:20:11.919] [Debug] 請求 4722 的最後價格資料
+[16:20:12.135] [Debug] 請求 6913 的最後價格資料
+[16:20:12.348] [Debug] 請求 6449 的最後價格資料
+[16:20:12.563] [Debug] 請求 6291 的最後價格資料
+[16:20:12.777] [Debug] 請求 8937 的最後價格資料
+[16:20:12.994] [Debug] 請求 4549 的最後價格資料
+[16:20:13.147] [Info] 啟動行情監控系統
+[16:20:13.152] [Info] 初始化交易策略
+[16:20:13.154] [Info] 正在載入股票基本資料...
+[16:20:13.155] [Info] 回補狀態: T30.xml - RS_BEGIN - 0
+[16:20:13.201] [Debug] 請求 6733 的最後價格資料
+[16:20:13.408] [Debug] 請求 6629 的最後價格資料
+[16:20:13.623] [Debug] 請求 2258 的最後價格資料
+[16:20:13.678] [Info] 回補狀態: T30.xml - RS_DONE - 33030
+[16:20:13.679] [Info] 回補狀態: OT30.xml - RS_BEGIN - 0
+[16:20:13.837] [Debug] 請求 2413 的最後價格資料
+[16:20:13.851] [Info] 回補狀態: OT30.xml - RS_DONE - 12295
+[16:20:14.050] [Debug] 請求 2867 的最後價格資料
+[16:20:14.262] [Debug] 請求 2493 的最後價格資料
+[16:20:14.477] [Debug] 請求 8390 的最後價格資料
+[16:20:14.690] [Debug] 請求 6885 的最後價格資料
+[16:20:14.903] [Debug] 請求 8099 的最後價格資料
+[16:20:16.087] [Info] 策略初始化完成，共載入 29 個策略實例
+[16:20:16.088] [Info] 開始訂閱市場數據
+[16:20:16.089] [Info] 回補狀態: T30.xml - RS_BEGIN - 0
+[16:20:16.090] [Debug] 收到 3708 的最後價格資料
+[16:20:16.091] [Debug] 已更新 3708 資料 - 價格: 132.5, 買價: 132, 賣價: 132.5
+[16:20:16.091] [Debug] 收到 4743 的最後價格資料
+[16:20:16.092] [Debug] 已更新 4743 資料 - 價格: 68.6, 買價: 68.5, 賣價: 68.6
+[16:20:16.092] [Debug] 收到 6598 的最後價格資料
+[16:20:16.098] [Debug] 已更新 6598 資料 - 價格: 23.65, 買價: 23.65, 賣價: 23.7
+[16:20:16.099] [Debug] 收到 4760 的最後價格資料
+[16:20:16.100] [Debug] 已更新 4760 資料 - 價格: 173, 買價: 173, 賣價: 174
+[16:20:16.360] [Debug] 收到 8155 的最後價格資料
+[16:20:16.361] [Debug] 已更新 8155 資料 - 價格: 154, 買價: 154, 賣價: 154.5
+[16:20:16.361] [Debug] 收到 3317 的最後價格資料
+[16:20:16.362] [Debug] 已更新 3317 資料 - 價格: 53, 買價: 53, 賣價: 53.1
+[16:20:16.382] [Debug] 收到 8111 的最後價格資料
+[16:20:16.383] [Debug] 已更新 8111 資料 - 價格: 55.6, 買價: 55.6, 賣價: 55.7
+[16:20:16.388] [Debug] 收到 2453 的最後價格資料
+[16:20:16.389] [Debug] 已更新 2453 資料 - 價格: 62.3, 買價: 62.3, 賣價: 62.4
+[16:20:16.396] [Debug] 收到 3450 的最後價格資料
+[16:20:16.397] [Debug] 已更新 3450 資料 - 價格: 272, 買價: 272, 賣價: 272.5
+[16:20:16.407] [Debug] 收到 6706 的最後價格資料
+[16:20:16.407] [Debug] 已更新 6706 資料 - 價格: 89.2, 買價: 89.2, 賣價: 0
+[16:20:16.415] [Debug] 收到 6953 的最後價格資料
+[16:20:16.416] [Debug] 已更新 6953 資料 - 價格: 240.5, 買價: 240, 賣價: 241.5
+[16:20:16.423] [Debug] 收到 1587 的最後價格資料
+[16:20:16.423] [Debug] 已更新 1587 資料 - 價格: 42.65, 買價: 42.65, 賣價: 42.7
+[16:20:16.431] [Debug] 收到 1316 的最後價格資料
+[16:20:16.431] [Debug] 已更新 1316 資料 - 價格: 15.25, 買價: 15.2, 賣價: 15.25
+[16:20:16.437] [Debug] 收到 6482 的最後價格資料
+[16:20:16.438] [Debug] 已更新 6482 資料 - 價格: 47.9, 買價: 47.9, 賣價: 47.95
+[16:20:16.445] [Debug] 收到 4722 的最後價格資料
+[16:20:16.446] [Debug] 已更新 4722 資料 - 價格: 192.5, 買價: 192.5, 賣價: 0
+[16:20:16.452] [Debug] 收到 6913 的最後價格資料
+[16:20:16.452] [Debug] 已更新 6913 資料 - 價格: 135.5, 買價: 135.5, 賣價: 136
+[16:20:16.492] [Debug] 收到 6449 的最後價格資料
+[16:20:16.493] [Debug] 已更新 6449 資料 - 價格: 195, 買價: 194.5, 賣價: 195
+[16:20:16.499] [Debug] 收到 6291 的最後價格資料
+[16:20:16.500] [Debug] 已更新 6291 資料 - 價格: 164, 買價: 164, 賣價: 165
+[16:20:16.512] [Debug] 收到 8937 的最後價格資料
+[16:20:16.513] [Debug] 已更新 8937 資料 - 價格: 173, 買價: 173, 賣價: 173.5
+[16:20:16.521] [Debug] 收到 4549 的最後價格資料
+[16:20:16.521] [Debug] 已更新 4549 資料 - 價格: 118, 買價: 118, 賣價: 119
+[16:20:16.527] [Debug] 收到 6733 的最後價格資料
+[16:20:16.528] [Debug] 已更新 6733 資料 - 價格: 41.45, 買價: 41.45, 賣價: 41.5
+[16:20:16.542] [Debug] 收到 6629 的最後價格資料
+[16:20:16.543] [Debug] 已更新 6629 資料 - 價格: 117, 買價: 117, 賣價: 117.5
+[16:20:16.550] [Debug] 收到 2258 的最後價格資料
+[16:20:16.551] [Debug] 已更新 2258 資料 - 價格: 39.15, 買價: 39, 賣價: 39.15
+[16:20:16.557] [Debug] 收到 2413 的最後價格資料
+[16:20:16.557] [Debug] 已更新 2413 資料 - 價格: 21.8, 買價: 21.75, 賣價: 21.8
+[16:20:16.595] [Debug] 收到 2867 的最後價格資料
+[16:20:16.595] [Debug] 已更新 2867 資料 - 價格: 5.85, 買價: 5.83, 賣價: 5.85
+[16:20:16.601] [Debug] 收到 2493 的最後價格資料
+[16:20:16.601] [Debug] 已更新 2493 資料 - 價格: 107, 買價: 106.5, 賣價: 107
+[16:20:16.607] [Debug] 收到 8390 的最後價格資料
+[16:20:16.608] [Debug] 已更新 8390 資料 - 價格: 69.9, 買價: 69.8, 賣價: 69.9
+[16:20:16.619] [Debug] 收到 6885 的最後價格資料
+[16:20:16.619] [Debug] 已更新 6885 資料 - 價格: 32.2, 買價: 32.1, 賣價: 32.25
+[16:20:16.628] [Debug] 收到 8099 的最後價格資料
+[16:20:16.628] [Debug] 已更新 8099 資料 - 價格: 80.9, 買價: 80.8, 賣價: 80.9
+[16:20:16.666] [Info] 回補狀態: T30.xml - RS_DONE - 33030
+[16:20:16.666] [Info] 回補狀態: OT30.xml - RS_BEGIN - 0
+[16:20:16.851] [Info] 回補狀態: OT30.xml - RS_DONE - 12295
+[16:20:16.855] [Info] 已訂閱 29 檔股票的市場數據
+[16:20:16.855] [Info] 行情監控系統啟動完成
+[16:20:16.856] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3708
+[16:20:16.858] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4743
+[16:20:16.911] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6598
+[16:20:16.912] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4760
+[16:20:16.912] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8155
+[16:20:16.914] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3317
+[16:20:16.915] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8111
+[16:20:16.915] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2453
+[16:20:16.915] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.3450
+[16:20:16.916] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6706
+[16:20:16.916] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6953
+[16:20:16.917] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.1587
+[16:20:16.917] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.1316
+[16:20:16.917] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6482
+[16:20:16.918] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4722
+[16:20:16.918] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6913
+[16:20:16.918] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6449
+[16:20:16.919] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6291
+[16:20:16.919] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8937
+[16:20:16.920] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.4549
+[16:20:16.920] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6733
+[16:20:16.920] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6629
+[16:20:16.921] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2258
+[16:20:16.921] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2413
+[16:20:16.921] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2867
+[16:20:16.922] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.2493
+[16:20:16.923] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8390
+[16:20:16.923] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.6885
+[16:20:16.924] [Info] KGI Status: SUBSCRIBE, Msg: TW.MATCH.8099
+[16:20:16.925] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3708
+[16:20:16.925] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4743
+[16:20:16.926] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6598
+[16:20:16.927] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4760
+[16:20:16.927] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8155
+[16:20:16.927] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3317
+[16:20:16.928] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8111
+[16:20:16.929] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2453
+[16:20:16.929] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.3450
+[16:20:16.929] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6706
+[16:20:16.930] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6953
+[16:20:16.930] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.1587
+[16:20:16.931] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.1316
+[16:20:16.931] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6482
+[16:20:16.931] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4722
+[16:20:16.932] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6913
+[16:20:16.932] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6449
+[16:20:16.932] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6291
+[16:20:16.933] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8937
+[16:20:16.933] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.4549
+[16:20:16.933] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6733
+[16:20:16.934] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6629
+[16:20:16.934] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2258
+[16:20:16.934] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2413
+[16:20:16.935] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2867
+[16:20:16.935] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.2493
+[16:20:16.935] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8390
+[16:20:16.936] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.6885
+[16:20:16.936] [Info] KGI Status: SUBSCRIBE, Msg: TW.DEPTH.8099
+[16:24:24.898] [Info] 交易策略已啟動
+[16:24:27.253] [Info] 交易策略已停止
+[16:24:28.371] [Info] 停止行情監控系統
+[16:24:28.373] [Info] 已取消市場數據訂閱
+[16:24:28.396] [Info] 行情監控系統已停止
+[16:24:28.397] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.3708
+[16:24:28.397] [Info] 封包處理執行緒已取消
+[16:24:28.397] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.4743
+[16:24:28.430] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.6598
+[16:24:28.431] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.4760
+[16:24:28.431] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.8155
+[16:24:28.431] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.3317
+[16:24:28.432] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.8111
+[16:24:28.432] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.2453
+[16:24:28.432] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.3450
+[16:24:28.432] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.6706
+[16:24:28.433] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.6953
+[16:24:28.433] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.1587
+[16:24:28.433] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.1316
+[16:24:28.434] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.6482
+[16:24:28.434] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.4722
+[16:24:28.434] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.6913
+[16:24:28.434] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.6449
+[16:24:28.435] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.6291
+[16:24:28.435] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.8937
+[16:24:28.435] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.4549
+[16:24:28.435] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.6733
+[16:24:28.436] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.6629
+[16:24:28.436] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.2258
+[16:24:28.436] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.2413
+[16:24:28.436] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.2867
+[16:24:28.437] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.2493
+[16:24:28.437] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.8390
+[16:24:28.437] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.6885
+[16:24:28.437] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.MATCH.8099
+[16:24:28.438] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.3708
+[16:24:28.438] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.4743
+[16:24:28.438] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.6598
+[16:24:28.439] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.4760
+[16:24:28.439] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.8155
+[16:24:28.439] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.3317
+[16:24:28.439] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.8111
+[16:24:28.440] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.2453
+[16:24:28.440] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.3450
+[16:24:28.440] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.6706
+[16:24:28.440] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.6953
+[16:24:28.441] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.1587
+[16:24:28.441] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.1316
+[16:24:28.441] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.6482
+[16:24:28.441] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.4722
+[16:24:28.442] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.6913
+[16:24:28.442] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.6449
+[16:24:28.442] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.6291
+[16:24:28.442] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.8937
+[16:24:28.443] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.4549
+[16:24:28.443] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.6733
+[16:24:28.444] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.6629
+[16:24:28.444] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.2258
+[16:24:28.445] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.2413
+[16:24:28.445] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.2867
+[16:24:28.445] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.2493
+[16:24:28.446] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.8390
+[16:24:28.446] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.6885
+[16:24:28.446] [Info] KGI Status: UNSUBSCRIBE, Msg: TW.DEPTH.8099
+[17:43:01.106] [Warning] 執行緊急停止
+[17:43:01.120] [Info] KGI Status: DISCONNECTED, Msg: 
+[17:43:01.140] [Info] 所有系統已停止

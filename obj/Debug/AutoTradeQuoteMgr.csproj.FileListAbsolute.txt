@@ -1,0 +1,593 @@
+C:\William\C#\AutoTradeQuoteMgr\obj\Debug\AutoTradeQuoteMgr.Form1.resources
+C:\William\C#\AutoTradeQuoteMgr\obj\Debug\AutoTradeQuoteMgr.frmWaiting.resources
+C:\William\C#\AutoTradeQuoteMgr\obj\Debug\AutoTradeQuoteMgr.Properties.Resources.resources
+C:\William\C#\AutoTradeQuoteMgr\obj\Debug\AutoTradeQuoteMgr.csproj.GenerateResource.cache
+C:\William\C#\AutoTradeQuoteMgr\obj\Debug\AutoTradeQuoteMgr.csproj.CoreCompileInputs.cache
+C:\William\C#\AutoTradeQuoteMgr\bin\Debug\AutoTradeQuoteMgr.exe.config
+C:\William\C#\AutoTradeQuoteMgr\bin\Debug\AutoTradeQuoteMgr.exe
+C:\William\C#\AutoTradeQuoteMgr\bin\Debug\AutoTradeQuoteMgr.pdb
+C:\William\C#\AutoTradeQuoteMgr\bin\Debug\Microsoft.Office.Interop.Excel.dll
+C:\William\C#\AutoTradeQuoteMgr\bin\Debug\NDde.dll
+C:\William\C#\AutoTradeQuoteMgr\bin\Debug\Package.dll
+C:\William\C#\AutoTradeQuoteMgr\bin\Debug\QuoteCom.dll
+C:\William\C#\AutoTradeQuoteMgr\bin\Debug\PushClient.dll
+C:\William\C#\AutoTradeQuoteMgr\bin\Debug\ICSharpCode.SharpZipLib.dll
+C:\William\C#\AutoTradeQuoteMgr\obj\Debug\AutoTradeQuoteMgr.csproj.CopyComplete
+C:\William\C#\AutoTradeQuoteMgr\obj\Debug\AutoTradeQuoteMgr.exe
+C:\William\C#\AutoTradeQuoteMgr\obj\Debug\AutoTradeQuoteMgr.pdb
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\obj\Debug\AutoTradeQuoteMgr.exe
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\obj\Debug\AutoTradeQuoteMgr.pdb
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\AutoTradeQuoteMgr.exe.config
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\AutoTradeQuoteMgr.exe
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\AutoTradeQuoteMgr.pdb
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\Microsoft.Office.Interop.Excel.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\NDde.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\Package.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\QuoteCom.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\PushClient.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\ICSharpCode.SharpZipLib.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\obj\Debug\AutoTradeQuoteMgr.csproj.AssemblyReference.cache
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\obj\Debug\AutoTradeQuoteMgr.Form1.resources
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\obj\Debug\AutoTradeQuoteMgr.frmWaiting.resources
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\obj\Debug\AutoTradeQuoteMgr.Properties.Resources.resources
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\obj\Debug\AutoTradeQuoteMgr.csproj.GenerateResource.cache
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\obj\Debug\AutoTradeQuoteMgr.csproj.CoreCompileInputs.cache
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\obj\Debug\AutoTrad.8E700F41.Up2Date
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\NLog.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\Microsoft.AspNetCore.Hosting.Abstractions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\Microsoft.AspNetCore.Http.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\Microsoft.AspNetCore.Http.Abstractions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\Microsoft.AspNetCore.Http.Features.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\Microsoft.AspNetCore.Routing.Abstractions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\Microsoft.AspNetCore.WebUtilities.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\Microsoft.Extensions.Configuration.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\Microsoft.Extensions.ObjectPool.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\Microsoft.Net.Http.Headers.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\NLog.Extensions.Logging.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\NLog.Web.AspNetCore.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Buffers.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Memory.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\NLog.config
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\Microsoft.Win32.Primitives.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\netstandard.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.AppContext.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Collections.Concurrent.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Collections.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Collections.NonGeneric.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Collections.Specialized.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.ComponentModel.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.ComponentModel.EventBasedAsync.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.ComponentModel.Primitives.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.ComponentModel.TypeConverter.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Console.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Data.Common.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Diagnostics.Contracts.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Diagnostics.Debug.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Diagnostics.FileVersionInfo.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Diagnostics.Process.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Diagnostics.StackTrace.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Diagnostics.TextWriterTraceListener.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Diagnostics.Tools.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Diagnostics.TraceSource.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Diagnostics.Tracing.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Drawing.Primitives.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Dynamic.Runtime.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Globalization.Calendars.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Globalization.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Globalization.Extensions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.IO.Compression.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.IO.Compression.ZipFile.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.IO.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.IO.FileSystem.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.IO.FileSystem.DriveInfo.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.IO.FileSystem.Primitives.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.IO.FileSystem.Watcher.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.IO.IsolatedStorage.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.IO.MemoryMappedFiles.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.IO.Pipes.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.IO.UnmanagedMemoryStream.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Linq.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Linq.Expressions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Linq.Parallel.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Linq.Queryable.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Net.Http.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Net.NameResolution.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Net.NetworkInformation.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Net.Ping.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Net.Primitives.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Net.Requests.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Net.Security.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Net.Sockets.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Net.WebHeaderCollection.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Net.WebSockets.Client.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Net.WebSockets.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.ObjectModel.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Reflection.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Reflection.Extensions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Reflection.Primitives.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Resources.Reader.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Resources.ResourceManager.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Resources.Writer.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Runtime.CompilerServices.VisualC.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Runtime.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Runtime.Extensions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Runtime.Handles.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Runtime.InteropServices.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Runtime.Numerics.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Runtime.Serialization.Formatters.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Runtime.Serialization.Json.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Runtime.Serialization.Primitives.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Runtime.Serialization.Xml.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Security.Claims.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Security.Cryptography.Algorithms.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Security.Cryptography.Csp.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Security.Cryptography.Encoding.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Security.Cryptography.Primitives.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Security.Cryptography.X509Certificates.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Security.Principal.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Security.SecureString.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Text.Encoding.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Text.Encoding.Extensions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Text.RegularExpressions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Threading.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Threading.Overlapped.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Threading.Tasks.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Threading.Tasks.Parallel.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Threading.Thread.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Threading.ThreadPool.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Threading.Timer.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.ValueTuple.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Xml.ReaderWriter.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Xml.XDocument.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Xml.XmlDocument.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Xml.XmlSerializer.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Xml.XPath.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\bin\Debug\System.Xml.XPath.XDocument.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\obj\Debug\AutoTradeQuoteMgr.csproj.SuggestedBindingRedirects.cache
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src\obj\Debug\AutoTradeQuoteMgr.exe.config
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\NLog.config
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\AutoTradeQuoteMgr.exe.config
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\AutoTradeQuoteMgr.exe
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\AutoTradeQuoteMgr.pdb
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\Microsoft.AspNetCore.Hosting.Abstractions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\Microsoft.AspNetCore.Http.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\Microsoft.AspNetCore.Http.Abstractions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\Microsoft.AspNetCore.Http.Features.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\Microsoft.AspNetCore.Routing.Abstractions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\Microsoft.AspNetCore.WebUtilities.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\Microsoft.Extensions.Configuration.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\Microsoft.Extensions.ObjectPool.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\Microsoft.Net.Http.Headers.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\Microsoft.Office.Interop.Excel.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\NLog.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\NLog.Extensions.Logging.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\NLog.Web.AspNetCore.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Buffers.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Memory.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\Microsoft.Win32.Primitives.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\netstandard.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.AppContext.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Collections.Concurrent.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Collections.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Collections.NonGeneric.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Collections.Specialized.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.ComponentModel.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.ComponentModel.EventBasedAsync.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.ComponentModel.Primitives.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.ComponentModel.TypeConverter.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Console.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Data.Common.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Diagnostics.Contracts.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Diagnostics.Debug.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Diagnostics.FileVersionInfo.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Diagnostics.Process.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Diagnostics.StackTrace.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Diagnostics.TextWriterTraceListener.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Diagnostics.Tools.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Diagnostics.TraceSource.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Diagnostics.Tracing.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Drawing.Primitives.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Dynamic.Runtime.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Globalization.Calendars.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Globalization.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Globalization.Extensions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.IO.Compression.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.IO.Compression.ZipFile.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.IO.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.IO.FileSystem.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.IO.FileSystem.DriveInfo.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.IO.FileSystem.Primitives.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.IO.FileSystem.Watcher.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.IO.IsolatedStorage.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.IO.MemoryMappedFiles.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.IO.Pipes.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.IO.UnmanagedMemoryStream.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Linq.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Linq.Expressions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Linq.Parallel.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Linq.Queryable.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Net.Http.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Net.NameResolution.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Net.NetworkInformation.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Net.Ping.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Net.Primitives.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Net.Requests.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Net.Security.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Net.Sockets.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Net.WebHeaderCollection.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Net.WebSockets.Client.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Net.WebSockets.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.ObjectModel.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Reflection.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Reflection.Extensions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Reflection.Primitives.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Resources.Reader.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Resources.ResourceManager.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Resources.Writer.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Runtime.CompilerServices.VisualC.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Runtime.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Runtime.Extensions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Runtime.Handles.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Runtime.InteropServices.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Runtime.Numerics.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Runtime.Serialization.Formatters.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Runtime.Serialization.Json.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Runtime.Serialization.Primitives.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Runtime.Serialization.Xml.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Security.Claims.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Security.Cryptography.Algorithms.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Security.Cryptography.Csp.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Security.Cryptography.Encoding.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Security.Cryptography.Primitives.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Security.Cryptography.X509Certificates.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Security.Principal.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Security.SecureString.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Text.Encoding.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Text.Encoding.Extensions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Text.RegularExpressions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Threading.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Threading.Overlapped.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Threading.Tasks.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Threading.Tasks.Parallel.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Threading.Thread.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Threading.ThreadPool.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Threading.Timer.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.ValueTuple.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Xml.ReaderWriter.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Xml.XDocument.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Xml.XmlDocument.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Xml.XmlSerializer.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Xml.XPath.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\System.Xml.XPath.XDocument.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\NDde.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\Package.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\QuoteCom.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\PushClient.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\bin\Debug\ICSharpCode.SharpZipLib.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\obj\Debug\AutoTradeQuoteMgr.csproj.AssemblyReference.cache
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\obj\Debug\AutoTradeQuoteMgr.csproj.SuggestedBindingRedirects.cache
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\obj\Debug\AutoTradeQuoteMgr.exe.config
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\obj\Debug\AutoTradeQuoteMgr.Form1.resources
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\obj\Debug\AutoTradeQuoteMgr.frmWaiting.resources
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\obj\Debug\AutoTradeQuoteMgr.Properties.Resources.resources
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\obj\Debug\AutoTradeQuoteMgr.csproj.GenerateResource.cache
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\obj\Debug\AutoTradeQuoteMgr.csproj.CoreCompileInputs.cache
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\obj\Debug\AutoTrad.8E700F41.Up2Date
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\obj\Debug\AutoTradeQuoteMgr.exe
+C:\Users\FinLab615_82\AutoTradeQuoteMgr20240528_deliver_src - 複製\obj\Debug\AutoTradeQuoteMgr.pdb
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\obj\Debug\AutoTradeQuoteMgr.csproj.AssemblyReference.cache
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\obj\Debug\AutoTradeQuoteMgr.csproj.SuggestedBindingRedirects.cache
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\obj\Debug\AutoTradeQuoteMgr.exe.config
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\obj\Debug\AutoTradeQuoteMgr.Form1.resources
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\obj\Debug\AutoTradeQuoteMgr.frmWaiting.resources
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\obj\Debug\AutoTradeQuoteMgr.Properties.Resources.resources
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\obj\Debug\AutoTradeQuoteMgr.csproj.GenerateResource.cache
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\obj\Debug\AutoTradeQuoteMgr.csproj.CoreCompileInputs.cache
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\obj\Debug\AutoTradeQuoteMgr.exe
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\obj\Debug\AutoTradeQuoteMgr.pdb
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\NLog.config
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\AutoTradeQuoteMgr.exe.config
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\AutoTradeQuoteMgr.exe
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\AutoTradeQuoteMgr.pdb
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\Microsoft.AspNetCore.Hosting.Abstractions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\Microsoft.AspNetCore.Http.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\Microsoft.AspNetCore.Http.Abstractions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\Microsoft.AspNetCore.Http.Features.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\Microsoft.AspNetCore.Routing.Abstractions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\Microsoft.AspNetCore.WebUtilities.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\Microsoft.Extensions.Configuration.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\Microsoft.Extensions.ObjectPool.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\Microsoft.Net.Http.Headers.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\Microsoft.Office.Interop.Excel.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\NLog.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\NLog.Extensions.Logging.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\NLog.Web.AspNetCore.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Buffers.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Memory.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\Microsoft.Win32.Primitives.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\netstandard.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.AppContext.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Collections.Concurrent.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Collections.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Collections.NonGeneric.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Collections.Specialized.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.ComponentModel.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.ComponentModel.EventBasedAsync.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.ComponentModel.Primitives.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.ComponentModel.TypeConverter.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Console.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Data.Common.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Diagnostics.Contracts.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Diagnostics.Debug.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Diagnostics.FileVersionInfo.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Diagnostics.Process.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Diagnostics.StackTrace.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Diagnostics.TextWriterTraceListener.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Diagnostics.Tools.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Diagnostics.TraceSource.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Diagnostics.Tracing.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Drawing.Primitives.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Dynamic.Runtime.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Globalization.Calendars.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Globalization.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Globalization.Extensions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.IO.Compression.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.IO.Compression.ZipFile.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.IO.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.IO.FileSystem.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.IO.FileSystem.DriveInfo.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.IO.FileSystem.Primitives.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.IO.FileSystem.Watcher.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.IO.IsolatedStorage.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.IO.MemoryMappedFiles.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.IO.Pipes.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.IO.UnmanagedMemoryStream.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Linq.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Linq.Expressions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Linq.Parallel.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Linq.Queryable.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Net.Http.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Net.NameResolution.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Net.NetworkInformation.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Net.Ping.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Net.Primitives.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Net.Requests.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Net.Security.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Net.Sockets.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Net.WebHeaderCollection.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Net.WebSockets.Client.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Net.WebSockets.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.ObjectModel.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Reflection.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Reflection.Extensions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Reflection.Primitives.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Resources.Reader.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Resources.ResourceManager.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Resources.Writer.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Runtime.CompilerServices.VisualC.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Runtime.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Runtime.Extensions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Runtime.Handles.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Runtime.InteropServices.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Runtime.Numerics.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Runtime.Serialization.Formatters.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Runtime.Serialization.Json.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Runtime.Serialization.Primitives.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Runtime.Serialization.Xml.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Security.Claims.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Security.Cryptography.Algorithms.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Security.Cryptography.Csp.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Security.Cryptography.Encoding.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Security.Cryptography.Primitives.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Security.Cryptography.X509Certificates.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Security.Principal.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Security.SecureString.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Text.Encoding.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Text.Encoding.Extensions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Text.RegularExpressions.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Threading.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Threading.Overlapped.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Threading.Tasks.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Threading.Tasks.Parallel.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Threading.Thread.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Threading.ThreadPool.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Threading.Timer.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.ValueTuple.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Xml.ReaderWriter.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Xml.XDocument.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Xml.XmlDocument.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Xml.XmlSerializer.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Xml.XPath.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\System.Xml.XPath.XDocument.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\NDde.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\Package.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\QuoteCom.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\PushClient.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\bin\Debug\ICSharpCode.SharpZipLib.dll
+C:\Users\FinLab615_82\AutoTradeQuoteMgr_noDQ2\obj\Debug\AutoTrad.8E700F41.Up2Date
+C:\Users\FinLab615_82\AutoDayTradingMgr\obj\Debug\AutoTradeQuoteMgr.csproj.AssemblyReference.cache
+C:\Users\FinLab615_82\AutoDayTradingMgr\obj\Debug\AutoTradeQuoteMgr.csproj.SuggestedBindingRedirects.cache
+C:\Users\FinLab615_82\AutoDayTradingMgr\obj\Debug\DayTradingSystem.exe.config
+C:\Users\FinLab615_82\AutoDayTradingMgr\obj\Debug\DayTradingSystem.Form1.resources
+C:\Users\FinLab615_82\AutoDayTradingMgr\obj\Debug\DayTradingSystem.frmWaiting.resources
+C:\Users\FinLab615_82\AutoDayTradingMgr\obj\Debug\DayTradingSystem.Properties.Resources.resources
+C:\Users\FinLab615_82\AutoDayTradingMgr\obj\Debug\AutoTradeQuoteMgr.csproj.GenerateResource.cache
+C:\Users\FinLab615_82\AutoDayTradingMgr\obj\Debug\AutoTradeQuoteMgr.csproj.CoreCompileInputs.cache
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\NLog.config
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\DayTradingSystem.exe.config
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\DayTradingSystem.exe
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\DayTradingSystem.pdb
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\Microsoft.AspNetCore.Hosting.Abstractions.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\Microsoft.AspNetCore.Http.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\Microsoft.AspNetCore.Http.Abstractions.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\Microsoft.AspNetCore.Http.Features.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\Microsoft.AspNetCore.Routing.Abstractions.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\Microsoft.AspNetCore.WebUtilities.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\Microsoft.Extensions.Configuration.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\Microsoft.Extensions.Logging.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\Microsoft.Extensions.ObjectPool.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\Microsoft.Extensions.Options.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\Microsoft.Extensions.Primitives.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\Microsoft.Net.Http.Headers.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\Microsoft.Office.Interop.Excel.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\NLog.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\NLog.Extensions.Logging.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\NLog.Web.AspNetCore.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Buffers.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Memory.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\Microsoft.Win32.Primitives.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\netstandard.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.AppContext.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Collections.Concurrent.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Collections.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Collections.NonGeneric.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Collections.Specialized.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.ComponentModel.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.ComponentModel.EventBasedAsync.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.ComponentModel.Primitives.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.ComponentModel.TypeConverter.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Console.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Data.Common.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Diagnostics.Contracts.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Diagnostics.Debug.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Diagnostics.FileVersionInfo.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Diagnostics.Process.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Diagnostics.StackTrace.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Diagnostics.TextWriterTraceListener.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Diagnostics.Tools.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Diagnostics.TraceSource.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Diagnostics.Tracing.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Drawing.Primitives.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Dynamic.Runtime.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Globalization.Calendars.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Globalization.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Globalization.Extensions.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.IO.Compression.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.IO.Compression.ZipFile.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.IO.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.IO.FileSystem.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.IO.FileSystem.DriveInfo.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.IO.FileSystem.Primitives.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.IO.FileSystem.Watcher.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.IO.IsolatedStorage.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.IO.MemoryMappedFiles.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.IO.Pipes.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.IO.UnmanagedMemoryStream.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Linq.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Linq.Expressions.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Linq.Parallel.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Linq.Queryable.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Net.Http.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Net.NameResolution.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Net.NetworkInformation.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Net.Ping.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Net.Primitives.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Net.Requests.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Net.Security.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Net.Sockets.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Net.WebHeaderCollection.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Net.WebSockets.Client.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Net.WebSockets.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.ObjectModel.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Reflection.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Reflection.Extensions.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Reflection.Primitives.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Resources.Reader.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Resources.ResourceManager.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Resources.Writer.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Runtime.CompilerServices.VisualC.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Runtime.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Runtime.Extensions.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Runtime.Handles.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Runtime.InteropServices.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Runtime.Numerics.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Runtime.Serialization.Formatters.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Runtime.Serialization.Json.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Runtime.Serialization.Primitives.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Runtime.Serialization.Xml.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Security.Claims.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Security.Cryptography.Algorithms.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Security.Cryptography.Csp.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Security.Cryptography.Encoding.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Security.Cryptography.Primitives.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Security.Cryptography.X509Certificates.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Security.Principal.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Security.SecureString.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Text.Encoding.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Text.Encoding.Extensions.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Text.RegularExpressions.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Threading.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Threading.Overlapped.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Threading.Tasks.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Threading.Tasks.Parallel.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Threading.Thread.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Threading.ThreadPool.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Threading.Timer.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.ValueTuple.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Xml.ReaderWriter.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Xml.XDocument.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Xml.XmlDocument.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Xml.XmlSerializer.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Xml.XPath.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\System.Xml.XPath.XDocument.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\NDde.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\Package.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\QuoteCom.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\PushClient.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\bin\Debug\ICSharpCode.SharpZipLib.dll
+C:\Users\FinLab615_82\AutoDayTradingMgr\obj\Debug\AutoTrad.8E700F41.Up2Date
+C:\Users\FinLab615_82\AutoDayTradingMgr\obj\Debug\DayTradingSystem.exe
+C:\Users\FinLab615_82\AutoDayTradingMgr\obj\Debug\DayTradingSystem.pdb

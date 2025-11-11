@@ -1,0 +1,67 @@
+[12:54:12:138] Created By DayTradingSystem
+[12:54:12:146] PushClient[202004XX.X]
+[12:54:12:153] QuoteCom 元件啟動1.4.1.0 [20220401]
+[12:54:12:154] P:Call Connect [Connecting:False,ConnectReady:False]
+[12:54:12:154] P:Call Connect finished
+[12:54:12:554] P:21219176
+[12:54:12:557] P:*21219176
+[12:54:12:557] P:Send<212>Subscribe:UN00285
+[12:54:12:557] Q:MT_CONNECT_READY quoteapi.kgi.com.tw:443
+[12:54:12:704] P:Send:1502
+[12:54:12:705] P:HBThread Start
+[12:54:12:705] P:FeedPkgThreadHB Start
+[12:54:12:706] P:MT_SUBSCRIBE Msg = UN00285
+[12:54:12:708] P:**21219176
+[12:54:12:791] CBOE,CBOT,CFE,CME,COMEX,ENXT,EURX,HKEX,ICE_EU,ICE_SG,JPX,KRX,LME,NSE,NYBOT,NYMEX,SGX,TFEX,TOCOM,
+[12:54:12:792] P:Send<212>Subscribe:NoticeWebQ
+[12:54:12:792] P:Send<212>Subscribe:TW.INFO
+[12:54:12:792] QuoteCom Login:[G122311116] LOGIN_READY
+[12:54:12:792] 可註冊數[1503]:10000
+[12:54:12:794] P:MT_SUBSCRIBE Msg = NoticeWebQ
+[12:54:12:799] P:MT_SUBSCRIBE Msg = TW.INFO
+[12:54:13:509] Q:DownloadFile T30.xml
+[12:54:13:845] T30.xml:2025-10-07 08:30:03
+[12:54:14:044] Q:DownloadFile OT30.xml
+[12:54:14:157] OT30.xml:2025-10-07 08:30:05
+[12:54:17:885] P:Send:30025
+[12:54:17:998] P:Send:30025
+[12:54:18:105] P:Send:30025
+[12:54:18:214] P:Send:30025
+[12:54:18:319] P:Send:30025
+[12:54:18:425] P:Send:30025
+[12:54:18:533] P:Send:30025
+[12:54:18:640] P:Send:30025
+[12:54:18:747] P:Send:30025
+[12:54:18:854] P:Send:30025
+[12:54:18:962] P:Send:30025
+[12:54:19:068] P:Send:30025
+[12:54:19:174] P:Send:30025
+[12:54:19:282] P:Send:30025
+[12:54:19:387] P:Send:30025
+[12:54:19:494] P:Send:30025
+[12:54:19:601] P:Send:30025
+[12:54:19:707] P:Send:30025
+[12:54:19:813] P:Send:30025
+[12:54:19:919] P:Send:30025
+[12:54:20:025] P:Send:30025
+[12:54:20:132] P:Send:30025
+[12:54:20:237] P:Send:30025
+[12:54:20:344] P:Send:30025
+[12:54:20:453] P:Send:30025
+[12:54:20:556] P:Send:30025
+[12:54:20:643] Q:DownloadFile T30.xml
+[12:54:20:661] P:Send:30025
+[12:54:20:767] P:Send:30025
+[12:54:20:873] P:Send:30025
+[12:54:20:951] T30.xml:2025-10-07 08:30:03
+[12:54:21:024] Q:DownloadFile OT30.xml
+[12:54:21:107] OT30.xml:2025-10-07 08:30:05
+[12:54:23:380] QuoteCom : Logout
+[12:54:23:381] Disconnect Enter:
+[12:54:23:394] P:Disconnect :  [HB12:54:17:713;12:54:17:715]
+[12:54:23:394] Q:MT_DISCONNECTED: 
+[12:54:23:416] P:PushClient FeedPkgThread Triger_Queue1 Exception
+[12:54:23:419] P:HEARTBEAT_INTERVAL Sleep Exception :Thread was interrupted from a waiting state.
+[12:54:23:420] P:ReceiveThread_EntryPoint Disconnect:Unable to read data from the transport connection: 連線已被您主機上的軟體中止。.
+[12:54:23:423] P:PushClient FeedPkgThreadHB Triger_Queue1 Exception Thread was interrupted from a waiting state.
+[12:54:23:425] P:Disconnect Exit :

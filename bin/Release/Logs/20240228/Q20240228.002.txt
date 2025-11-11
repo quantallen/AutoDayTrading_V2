@@ -1,0 +1,15 @@
+[11:55:15:495] Created By AutoTradeQuoteMgr
+[11:55:15:495] PushClient[202004XX.X]
+[11:55:15:495] QuoteCom ¤¸¥ó±Ò°Ê1.4.1.0 [20220401]
+[11:55:15:495] P:Call Connect [Connecting:False,ConnectReady:False]
+[11:55:15:496] P:Call Connect finished
+[11:55:17:491] P:1324265
+[11:55:17:491] P:*1324265
+[11:55:17:491] P:Send<13>Subscribe:UN00180
+[11:55:17:491] Q:MT_CONNECT_READY iquotetest.kgi.com.tw:8000
+[11:55:17:492] P:Send:1502
+[11:55:17:492] P:HBThread Start
+[11:55:17:492] P:**1324265
+[11:55:17:492] P:FeedPkgThreadHB Start
+[11:55:17:563] P:MT_SUBSCRIBE Msg = UN00180
+[11:55:17:646] CBOE,CBOT,CME,CFE,COMEX,ENXT,EURX,HKEX,ICE_EU,ICE_SG,JPX,KRX,NSE,NYMEX,NYBOT,SGX,TOCOM,TFEX,
