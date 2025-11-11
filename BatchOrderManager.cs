@@ -160,8 +160,8 @@ namespace DayTradingSystem
 
                 decimal levelPrice = referencePrice * (1 + risePercent);
 
-                // 四舍五入到小数点后2位
-                levelPrice = Math.Round(levelPrice, 2);
+                // 四舍五入到小数点后2位 (台股)
+                levelPrice = Math.Round(levelPrice, 2, MidpointRounding.AwayFromZero);
 
                 // 计算这个级距的张数
                 int lotsForThisLevel;
