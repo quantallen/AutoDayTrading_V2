@@ -321,24 +321,24 @@ namespace DayTradingSystem
                 // 送出委託
                 long requestId = _tfcom.SendRequestAsync(orderRequest);
 
+                // 建立 LiveOrder 追蹤
+                var liveOrder = new LiveOrder(requestId, signal, strategySettings)
+                {
+                    ChaseAttempts = isChaseOrder ? 1 : 0
+                };
+
                 if (requestId > 0)
                 {
-                    // 建立 LiveOrder 追蹤
-                    var liveOrder = new LiveOrder(requestId, signal, strategySettings)
-                    {
-                        ChaseAttempts = isChaseOrder ? 1 : 0
-                    };
-
                     _pendingOrdersByReqId.TryAdd(requestId, liveOrder);
-
                     string actionStr = signal.Action == TradeAction.OpenShort ? "開空" : "平空";
                     string priceStr = priceFlag == PriceFlag.Market ? "市價" : $"{signal.Price:F2}";
                     OnLogMessage?.Invoke($"[交易服務] 委託已送出 - {signal.Symbol} {actionStr} {lots}張 @ {priceStr}, ReqId={requestId}");
-
                     return requestId;
                 }
                 else
                 {
+                    liveOrder.UpdateStatus(LiveOrderStatus.Failed, $"委託請求失敗, 錯誤碼: {requestId}");
+                    OnOrderUpdate?.Invoke(liveOrder);
                     OnLogMessage?.Invoke($"[交易服務] 委託送出失敗 - {signal.Symbol}, 錯誤碼={requestId}");
                     return -1;
                 }
@@ -518,8 +518,13 @@ namespace DayTradingSystem
 
             if (liveOrder == null)
             {
-                OnLogMessage?.Invoke($"[交易服務] 警告: 收到未追蹤的委託回報, CNTN={cntn}");
-                return;
+                OnLogMessage?.Invoke($"[交易服務] 警告: 收到未追蹤的委託回報, CNTN={cntn}. 將嘗試從回報中建立追蹤物件.");
+
+                // 嘗試從回報中建立新的 LiveOrder
+                liveOrder = new LiveOrder(long.TryParse(cntn, out long reqId) ? reqId : -1,
+                                          new TradeSignal { Symbol = order.StockID?.Trim() },
+                                          null); // settings 為 null，因為無法得知
+                _liveOrdersByCntn.TryAdd(cntn, liveOrder);
             }
 
             // 更新 OrderNo

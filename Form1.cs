@@ -253,15 +253,23 @@ namespace DayTradingSystem
 
         #region 行情連線處理
 
-        private void btnConnectKGI_Click(object sender, EventArgs e)
+        private async void btnConnectKGI_Click(object sender, EventArgs e)
         {
-            if (_isKgiConnected)
+            try
             {
-                DisconnectFromKGI();
+                if (_isKgiConnected)
+                {
+                    await Task.Run(() => DisconnectFromKGI());
+                }
+                else
+                {
+                    await Task.Run(() => ConnectToKGI());
+                }
             }
-            else
+            catch (Exception ex)
             {
-                ConnectToKGI();
+                WriteLog($"KGI 連線操作失敗: {ex.Message}", SystemLogLevel.Error);
+                MessageBox.Show($"操作失敗: {ex.Message}", "錯誤", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
@@ -409,15 +417,23 @@ namespace DayTradingSystem
 
         #region 交易服務處理
 
-        private void btnConnectTrade_Click(object sender, EventArgs e)
+        private async void btnConnectTrade_Click(object sender, EventArgs e)
         {
-            if (_isTradeServiceConnected)
+            try
             {
-                DisconnectFromTradeService();
+                if (_isTradeServiceConnected)
+                {
+                    await Task.Run(() => DisconnectFromTradeService());
+                }
+                else
+                {
+                    await Task.Run(() => ConnectToTradeService());
+                }
             }
-            else
+            catch (Exception ex)
             {
-                ConnectToTradeService();
+                WriteLog($"交易服務連線操作失敗: {ex.Message}", SystemLogLevel.Error);
+                MessageBox.Show($"操作失敗: {ex.Message}", "錯誤", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
@@ -679,15 +695,23 @@ namespace DayTradingSystem
             };
         }
 
-        private void btnStartMonitoring_Click(object sender, EventArgs e)
+        private async void btnStartMonitoring_Click(object sender, EventArgs e)
         {
-            if (_isMonitoringStarted)
+            try
             {
-                StopMonitoring();
+                if (_isMonitoringStarted)
+                {
+                    await StopMonitoringAsync();
+                }
+                else
+                {
+                    StartMonitoring();
+                }
             }
-            else
+            catch (Exception ex)
             {
-                StartMonitoring();
+                WriteLog($"監控操作失敗: {ex.Message}", SystemLogLevel.Error);
+                MessageBox.Show($"操作失敗: {ex.Message}", "錯誤", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
@@ -705,64 +729,52 @@ namespace DayTradingSystem
                 return;
             }
 
-            try
+            // 啟動封包處理執行緒
+            _cancellationTokenSource = new CancellationTokenSource();
+            _packetProcessingTask = Task.Run(() => ProcessPacketQueue(_cancellationTokenSource.Token));
+
+            // 訂閱股票行情
+            foreach (var symbol in _watchList)
             {
-                // 啟動封包處理執行緒
-                _cancellationTokenSource = new CancellationTokenSource();
-                _packetProcessingTask = Task.Run(() => ProcessPacketQueue(_cancellationTokenSource.Token));
+                // 訂閱逐筆成交 (PI31001)
+                quoteCom.SubQuote(symbol, DT.QUOTE_STOCK_MATCH1);
 
-                // 訂閱股票行情
-                foreach (var symbol in _watchList)
-                {
-                    // 訂閱逐筆成交 (PI31001)
-                    quoteCom.SubQuote(symbol, DT.QUOTE_STOCK_MATCH1);
+                // 訂閱五檔報價 (PI31002)
+                quoteCom.SubQuote(symbol, DT.QUOTE_STOCK_DEPTH1);
 
-                    // 訂閱五檔報價 (PI31002)
-                    quoteCom.SubQuote(symbol, DT.QUOTE_STOCK_DEPTH1);
-
-                    WriteLog($"已訂閱 {symbol} 的逐筆成交和五檔報價", SystemLogLevel.Info);
-                }
-
-                _isMonitoringStarted = true;
-                UpdateMonitoringStatus(true);
-                WriteLog("監控已啟動", SystemLogLevel.Info);
+                WriteLog($"已訂閱 {symbol} 的逐筆成交和五檔報價", SystemLogLevel.Info);
             }
-            catch (Exception ex)
-            {
-                WriteLog($"啟動監控失敗: {ex.Message}", SystemLogLevel.Error);
-                MessageBox.Show($"啟動失敗: {ex.Message}", "錯誤", MessageBoxButtons.OK, MessageBoxIcon.Error);
-            }
+
+            _isMonitoringStarted = true;
+            UpdateMonitoringStatus(true);
+            WriteLog("監控已啟動", SystemLogLevel.Info);
         }
 
-        private void StopMonitoring()
+        private async Task StopMonitoringAsync()
         {
-            try
+            // 停止策略
+            foreach (var strategy in _strategyInstances.Values)
             {
-                // 停止策略
-                foreach (var strategy in _strategyInstances.Values)
-                {
-                    strategy.ResetDailyState();
-                }
-
-                // 取消訂閱
-                foreach (var symbol in _watchList)
-                {
-                    quoteCom?.UnSubQuote(symbol, DT.QUOTE_STOCK_MATCH1);
-                    quoteCom?.UnSubQuote(symbol, DT.QUOTE_STOCK_DEPTH1);
-                }
-
-                // 停止封包處理
-                _cancellationTokenSource?.Cancel();
-                _packetProcessingTask?.Wait(1000);
-
-                _isMonitoringStarted = false;
-                UpdateMonitoringStatus(false);
-                WriteLog("監控已停止", SystemLogLevel.Info);
+                strategy.ResetDailyState();
             }
-            catch (Exception ex)
+
+            // 取消訂閱
+            foreach (var symbol in _watchList)
             {
-                WriteLog($"停止監控時發生錯誤: {ex.Message}", SystemLogLevel.Error);
+                quoteCom?.UnSubQuote(symbol, DT.QUOTE_STOCK_MATCH1);
+                quoteCom?.UnSubQuote(symbol, DT.QUOTE_STOCK_DEPTH1);
             }
+
+            // 停止封包處理
+            _cancellationTokenSource?.Cancel();
+            if (_packetProcessingTask != null)
+            {
+                await _packetProcessingTask;
+            }
+
+            _isMonitoringStarted = false;
+            UpdateMonitoringStatus(false);
+            WriteLog("監控已停止", SystemLogLevel.Info);
         }
 
         private void UpdateMonitoringStatus(bool isMonitoring)
@@ -785,12 +797,10 @@ namespace DayTradingSystem
 
             try
             {
-                while (!cancellationToken.IsCancellationRequested)
+                foreach (var package in _packetQueue.GetConsumingEnumerable(cancellationToken))
                 {
-                    if (_packetQueue.TryTake(out PackageBase package, 100, cancellationToken))
-                    {
-                        ProcessPackage(package);
-                    }
+                    // 將封包處理委派回 UI 執行緒
+                    this.BeginInvoke(new Action(() => ProcessPackage(package)));
                 }
             }
             catch (OperationCanceledException)
@@ -849,39 +859,36 @@ namespace DayTradingSystem
             long.TryParse(matchData.TotalMatchQty, out long totalVolume);
 
             // 更新股票資料
-            SafeUIUpdate(() =>
+            if (matchPrice > 0)
             {
-                if (matchPrice > 0)
-                {
-                    stock.Price = matchPrice;
+                stock.Price = matchPrice;
 
-                    // 更新 OHLC
-                    if (stock.OpenPrice == 0)
-                    {
-                        stock.OpenPrice = matchPrice;
+                // 更新 OHLC
+                if (stock.OpenPrice == 0)
+                {
+                    stock.OpenPrice = matchPrice;
+                    stock.HighPrice = matchPrice;
+                    stock.LowPrice = matchPrice;
+                }
+                else
+                {
+                    if (matchPrice > stock.HighPrice)
                         stock.HighPrice = matchPrice;
+                    if (matchPrice < stock.LowPrice || stock.LowPrice == 0)
                         stock.LowPrice = matchPrice;
-                    }
-                    else
-                    {
-                        if (matchPrice > stock.HighPrice)
-                            stock.HighPrice = matchPrice;
-                        if (matchPrice < stock.LowPrice || stock.LowPrice == 0)
-                            stock.LowPrice = matchPrice;
-                    }
-
-                    stock.IsDirty = true;
                 }
 
-                stock.Volume = totalVolume;
-                stock.LastUpdateTime = DateTime.Now;
+                stock.IsDirty = true;
+            }
 
-                // 通知策略
-                if (_strategyInstances.TryGetValue(symbol, out var strategy))
-                {
-                    strategy.OnTick(stock, matchData);
-                }
-            });
+            stock.Volume = totalVolume;
+            stock.LastUpdateTime = DateTime.Now;
+
+            // 通知策略
+            if (_strategyInstances.TryGetValue(symbol, out var strategy))
+            {
+                strategy.OnTick(stock, matchData);
+            }
         }
 
         // [修正] 正確處理 PI31002 五檔報價資料
@@ -897,40 +904,37 @@ namespace DayTradingSystem
             if (!_stockDataCache.TryGetValue(symbol, out var stock))
                 return;
 
-            SafeUIUpdate(() =>
+            // 解析昨收價
+            if (decimal.TryParse(depthData.RefPrice, out decimal refPrice) && refPrice > 0)
             {
-                // 解析昨收價
-                if (decimal.TryParse(depthData.RefPrice, out decimal refPrice) && refPrice > 0)
-                {
-                    stock.ReferencePrice = refPrice;
-                }
+                stock.ReferencePrice = refPrice;
+            }
 
-                // 解析買一價量
-                if (decimal.TryParse(depthData.BestBidPrice1, out decimal bidPrice) && bidPrice > 0)
+            // 解析買一價量
+            if (decimal.TryParse(depthData.BestBidPrice1, out decimal bidPrice) && bidPrice > 0)
+            {
+                stock.BidPrice = bidPrice;
+                if (long.TryParse(depthData.BestBidQty1, out long bidQty))
                 {
-                    stock.BidPrice = bidPrice;
-                    if (long.TryParse(depthData.BestBidQty1, out long bidQty))
-                    {
-                        stock.BidVolume = bidQty;
-                    }
+                    stock.BidVolume = bidQty;
                 }
+            }
 
-                // 解析賣一價量
-                if (decimal.TryParse(depthData.BestAskPrice1, out decimal askPrice) && askPrice > 0)
+            // 解析賣一價量
+            if (decimal.TryParse(depthData.BestAskPrice1, out decimal askPrice) && askPrice > 0)
+            {
+                stock.AskPrice = askPrice;
+                if (long.TryParse(depthData.BestAskQty1, out long askQty))
                 {
-                    stock.AskPrice = askPrice;
-                    if (long.TryParse(depthData.BestAskQty1, out long askQty))
-                    {
-                        stock.AskVolume = askQty;
-                    }
+                    stock.AskVolume = askQty;
                 }
+            }
 
-                // 通知策略
-                if (_strategyInstances.TryGetValue(symbol, out var strategy))
-                {
-                    strategy.OnDepthUpdate(stock, depthData);
-                }
-            });
+            // 通知策略
+            if (_strategyInstances.TryGetValue(symbol, out var strategy))
+            {
+                strategy.OnDepthUpdate(stock, depthData);
+            }
         }
 
         #endregion
@@ -1351,13 +1355,10 @@ namespace DayTradingSystem
             {
                 if (_isMonitoringStarted)
                 {
-                    StopMonitoring();
+                    StopMonitoringAsync().GetAwaiter().GetResult();
                 }
 
                 SaveSessionState();
-
-                _cancellationTokenSource?.Cancel();
-                _packetProcessingTask?.Wait(1000);
 
                 if (_isTradeServiceConnected)
                 {

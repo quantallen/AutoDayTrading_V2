@@ -88,29 +88,36 @@ namespace DayTradingSystem
             // 確認開盤價
             if (!_isOpeningPriceConfirmed && currentTime >= new TimeSpan(9, 0, 0) && currentPrice > 0)
             {
-                _openPrice = currentPrice;
-                _isOpeningPriceConfirmed = true;
-
-                if (_openPrice >= _referencePrice)
+                if (_openPrice == 0m)
                 {
-                    _entryConditionMetForDay = true;
-                    decimal risePercent = (_openPrice - _referencePrice) / _referencePrice * 100;
-                    SendInfoSignal($"開盤價確認: {_openPrice:F2} >= 昨收: {_referencePrice:F2} ({risePercent:F2}%) ✓ | 今日允許進場");
-
-                    // 初始化批量管理器
-                    if (_config.BatchEntry.Enabled)
-                    {
-                        _batchManager = new BatchOrderManager(stockData.Symbol, _config, _tradingService);
-                        _batchManager.OnLog += (msg) => SendInfoSignal(msg);
-                        _batchManager.OnSignalGenerated += (signal) => OnSignalGenerated?.Invoke(this, signal);
-                    }
+                    _openPrice = currentPrice;
                 }
-                else
+
+                if (_openPrice > 0 && _referencePrice > 0)
                 {
-                    _entryConditionMetForDay = false;
-                    string reason = _openPrice == _referencePrice ? "平盤開" : "低開";
-                    SendInfoSignal($"開盤價確認: {_openPrice:F2} < 昨收: {_referencePrice:F2} ✗ | {reason}，今日不進場");
-                    _entryExecuted = true;
+                    _isOpeningPriceConfirmed = true;
+
+                    if (_openPrice >= _referencePrice)
+                    {
+                        _entryConditionMetForDay = true;
+                        decimal risePercent = (_openPrice - _referencePrice) / _referencePrice * 100;
+                        SendInfoSignal($"開盤價確認: {_openPrice:F2} >= 昨收: {_referencePrice:F2} ({risePercent:F2}%) ✓ | 今日允許進場");
+
+                        // 初始化批量管理器
+                        if (_config.BatchEntry.Enabled)
+                        {
+                            _batchManager = new BatchOrderManager(stockData.Symbol, _config, _tradingService);
+                            _batchManager.OnLog += (msg) => SendInfoSignal(msg);
+                            _batchManager.OnSignalGenerated += (signal) => OnSignalGenerated?.Invoke(this, signal);
+                        }
+                    }
+                    else
+                    {
+                        _entryConditionMetForDay = false;
+                        string reason = _openPrice == _referencePrice ? "平盤開" : "低開";
+                        SendInfoSignal($"開盤價確認: {_openPrice:F2} < 昨收: {_referencePrice:F2} ✗ | {reason}，今日不進場");
+                        _entryExecuted = true;
+                    }
                 }
             }
 
